@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 33,
+   "cursor": 18,
    "paginas": 32,
    "ciclos": 27
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 121
+   "ciclos": 122
   },
   "envigado": {
    "cursor": 1,
    "paginas": 2,
-   "ciclos": 121
+   "ciclos": 122
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 121
+   "ciclos": 122
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 121
+   "ciclos": 122
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 1,
-   "paginas": 287,
+   "cursor": 26,
+   "paginas": 289,
    "ciclos": 41
   },
   "envigado": {
-   "cursor": 1,
-   "paginas": 423,
+   "cursor": 26,
+   "paginas": 424,
    "ciclos": 41
   },
   "itagui": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 105,
    "ciclos": 41
   },
   "la-estrella": {
-   "cursor": 1,
-   "paginas": 53,
+   "cursor": 26,
+   "paginas": 54,
    "ciclos": 41
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 116,
    "ciclos": 20
   },
   "sabaneta": {
-   "cursor": 21,
+   "cursor": 1,
    "paginas": 36,
-   "ciclos": 60
+   "ciclos": 61
   },
   "envigado": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 48,
    "ciclos": 40
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 122,
+   "ciclos": 123,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 122,
+   "ciclos": 123,
    "paginas": 8
   }
  },
@@ -138,7 +138,7 @@
     [
      1998126,
      2000000,
-     62
+     63
     ]
    ],
    "apartaestudio/sabaneta": [
@@ -182,7 +182,7 @@
     [
      1600000,
      1799999,
-     10
+     9
     ],
     [
      1800000,
@@ -261,7 +261,7 @@
     [
      1200000,
      1499999,
-     15
+     16
     ],
     [
      1500000,
@@ -276,7 +276,7 @@
     [
      1700000,
      1749999,
-     12
+     13
     ],
     [
      1750000,
@@ -286,7 +286,7 @@
     [
      1798126,
      1800000,
-     27
+     28
     ],
     [
      1800001,
@@ -306,7 +306,7 @@
     [
      1998126,
      2000000,
-     27
+     28
     ]
    ],
    "apartaestudio/itagui": [
@@ -318,7 +318,7 @@
     [
      1200000,
      1499999,
-     13
+     14
     ],
     [
      1500000,
@@ -355,7 +355,7 @@
     [
      1698126,
      1700000,
-     21
+     23
     ],
     [
      1700001,
@@ -392,14 +392,14 @@
    ]
   },
   "inicio": 0,
-  "peticiones": 60,
-  "ciclos": 95
+  "peticiones": 57,
+  "ciclos": 96
  },
  "espaciourbano": {
   "listas": {
    "10001-1": {
     "paginas": 30,
-    "max": 1825833
+    "max": 1825900
    },
    "10001-4": {
     "paginas": 2,
@@ -407,7 +407,7 @@
    },
    "10005-1": {
     "paginas": 25,
-    "max": 1825867
+    "max": 1825929
    },
    "10005-4": {
     "paginas": 1,
@@ -431,14 +431,14 @@
    },
    "10000-1": {
     "paginas": 110,
-    "max": 1825860
+    "max": 1825941
    },
    "10000-4": {
     "paginas": 13,
-    "max": 1825835
+    "max": 1825906
    }
   },
-  "ciclos": 97,
+  "ciclos": 98,
   "cursor": [
    0,
    1
@@ -2717,16 +2717,16 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796157756,
+  "ultima_descarga": 1796167006,
   "inicializado": true
  },
  "doomos": {
   "fechas": {
    "2026-11-14": 33,
-   "2026-11-13": 49,
-   "2026-11-12": 34,
-   "2026-11-11": 82,
-   "2026-11-10": 27,
+   "2026-11-13": 50,
+   "2026-11-12": 35,
+   "2026-11-11": 85,
+   "2026-11-10": 28,
    "2026-11-09": 36,
    "2026-11-06": 1,
    "2026-11-05": 3,
@@ -3415,7 +3415,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 97
+  "corridas": 98
  },
  "softinm": {
   "ok": true
@@ -3809,6 +3809,14 @@
      "lo": -75.56457369999998,
      "t": "573332610414",
      "w": "573332610414"
+    },
+    "9616101": {
+     "b": "La Mina",
+     "e": 2,
+     "la": 6.1618003,
+     "lo": -75.5845851,
+     "t": "573124618334",
+     "w": "573124618334"
     }
    },
    "urve": {
@@ -8387,6 +8395,7 @@
    "16225",
    "16228",
    "16229",
+   "16238",
    "9334",
    "9434",
    "9442"
