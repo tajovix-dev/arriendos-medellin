@@ -281,34 +281,28 @@
     "barrio": "El Pedrero",
     "sector": {
      "nombre": null,
-     "via": "Calle 87A Sur",
-     "referencias": [
-      "Colegio Comfama (296 m)"
-     ],
-     "quebradas": [
-      "Quebrada Grande (113 m)"
-     ],
-     "celda": "6.152,-75.652"
+     "via": null,
+     "referencias": [],
+     "quebradas": [],
+     "celda": null
     },
     "sector_en_texto": null,
     "texto_dice_otro_barrio": null,
     "pin_en_otro_barrio": null,
-    "conjunto": "Felicity",
-    "conjunto_origen": "anuncio",
-    "disponible": false,
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": true,
     "publicado": "2026-11-17",
     "modificado": null,
     "en_pagina_desde": "2026-11-17",
-    "video": true,
-    "videos": [
-     "https://youtu.be/CeKeR8qf2Ew"
-    ],
+    "video": null,
+    "videos": [],
     "tour": null,
     "versiones": [
      {
       "fuente": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-pedrero-la-estrella-3949084",
-      "disponible": false,
+      "disponible": true,
       "publicado": "2026-11-17",
       "modificado": null,
       "anunciante": "ALQUIVENTAS  S A S",
@@ -316,132 +310,69 @@
      }
     ],
     "rasgos": {
-     "porteria": true,
-     "vigilancia": true,
+     "porteria": false,
+     "vigilancia": false,
      "unidad_cerrada": false,
      "en_casa": false,
      "ascensor": false,
-     "piscina": true,
-     "parqueadero": true,
+     "piscina": false,
+     "parqueadero": false,
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción Apartamento en Arriendo – Urbanización Felicity, La Estrella (Piso 19) Apartamento de 55 m², ubicado en la Urbanización Felicity, cerca de Comfama La Estrella, en un sector residencial con fácil acceso a comercio, transporte público y servicios esenciales.Cuenta con sala comedor, cocina semintegral con red de gas, 3 habitaciones, 3 clósets, 2 baños cabinados, calentador, , zona de ropas y balcón, ofreciendo espacios cómodos y bien distribuidos, ideales para disfrutar en familia.Además, dispone de parqueadero comú y la urbanización cuenta con excelentes zonas comunes, como piscina, salón social y parque infantil, junto con portería y vigilancia las 24 horas, brindando seguridad, c",
-    "codigos": [
-     "7164"
-    ],
-    "alias": [
-     [
-      "cc-3949084",
-      "lw-estrella-7164"
-     ]
-    ],
+    "desc": "",
+    "codigos": [],
+    "alias": [],
     "ubicacion": {
-     "tipo": "de la ficha",
-     "lat": 6.152503,
-     "lon": -75.651875,
-     "osm": {
-      "barrio": null,
-      "via": "Calle 87A Sur",
-      "municipio": "La Estrella"
-     }
+     "tipo": "punto general del barrio",
+     "lat": 6.1529,
+     "lon": -75.65189
     },
     "metro": {
      "estacion": "La Estrella",
-     "m_linea_recta": 2824
+     "m_linea_recta": 2825
     },
-    "recorridos": [
-     {
-      "lugar": "Metro La Estrella",
-      "linea_recta_km": 2.8,
-      "pie_km": 3.6,
-      "pie_min": 48,
-      "carro_km": 4.1,
-      "carro_min": 8
-     },
-     {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 4.0,
-      "carro_km": 5.4,
-      "carro_min": 9
-     },
-     {
-      "lugar": "Parque principal de La Estrella",
-      "linea_recta_km": 1.1,
-      "pie_km": 1.3,
-      "pie_min": 18,
-      "carro_km": 1.3,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Centro Comercial Venecia",
-      "linea_recta_km": 1.2,
-      "pie_km": 1.6,
-      "pie_min": 22,
-      "carro_km": 1.6,
-      "carro_min": 4
-     },
-     {
-      "lugar": "Hospital La Estrella",
-      "linea_recta_km": 0.9,
-      "pie_km": 1.2,
-      "pie_min": 17,
-      "carro_km": 1.4,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 14.3,
-      "carro_km": 17.8,
-      "carro_min": 23
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 10.5,
-      "carro_km": 13.2,
-      "carro_min": 17
-     }
-    ],
+    "recorridos": null,
     "cerca": {
      "supermercados": [],
      "centros_comerciales": [
       {
        "nombre": "Centro Comercial Venecia",
-       "m": 1247
+       "m": 1220
       }
      ],
      "salud": [
       {
        "nombre": "Hospital La Estrella",
-       "m": 920
+       "m": 907
       },
       {
        "nombre": "CIS Comfama La Estrella",
-       "m": 1040
+       "m": 1026
       },
       {
        "nombre": "IPS Comfama Sura",
-       "m": 1103
+       "m": 1086
       },
       {
        "nombre": "Cis La Estrella Edificio Fuente Clara",
-       "m": 1105
+       "m": 1088
       }
      ],
      "colegios": [
       {
        "nombre": "Colegio Comfama",
-       "m": 296
+       "m": 282
       },
       {
        "nombre": "Colegio Antonino",
-       "m": 553
+       "m": 521
       }
      ],
      "parques": [
       {
        "nombre": "La María",
-       "m": 743
+       "m": 771
       }
      ],
      "paraderos": 0,
@@ -450,7 +381,7 @@
      "quebradas": [
       {
        "nombre": "Quebrada Grande",
-       "m": 113
+       "m": 146
       }
      ]
     },
@@ -461,11 +392,11 @@
       1650000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
-     "Ya no está disponible en ninguna de sus páginas.",
-     "La Quebrada Grande pasa a 113 m: pregunta si el edificio ha tenido problemas con crecientes.",
-     "Al Metro La Estrella son 48 min a pie (3.6 km): toca bus o carro."
+     "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "El metro más cercano (La Estrella) está a 2.8 km en línea recta."
     ]
    }
   },
@@ -94195,560 +94126,6 @@
     "fecha": "2026-11-24T12:03-05:00"
    }
   },
-  "dm-896681": {
-   "huella": "dm-896681|1800000",
-   "exp": {
-    "ids": [
-     "dm-896681"
-    ],
-    "precio": 1800000,
-    "hab": 3,
-    "banos": 1,
-    "area": 70,
-    "estrato": null,
-    "municipio": "Itagüí",
-    "barrio_portal": "San Gabriel",
-    "v": 6,
-    "barrio": "San Gabriel",
-    "sector": {
-     "nombre": null,
-     "via": "Carrera 45",
-     "referencias": [
-      "Centro Educativo Mi Mundo De Colores (189 m)",
-      "Jardín Infantil Cachorritos (232 m)",
-      "Institución Educativa Juan Numero Cadavid (239 m)"
-     ],
-     "quebradas": [],
-     "celda": "6.168,-75.612"
-    },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
-    "conjunto": null,
-    "conjunto_origen": null,
-    "disponible": false,
-    "publicado": "2026-11-20",
-    "modificado": null,
-    "en_pagina_desde": "2026-11-21",
-    "video": null,
-    "videos": [],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Doomos",
-      "url": "https://www.doomos.com.co/propiedad/apartamento-arriendo-san-gabriel-itagui-896681",
-      "disponible": false,
-      "publicado": "2026-11-20",
-      "modificado": null,
-      "anunciante": null,
-      "tel": null
-     }
-    ],
-    "rasgos": {
-     "porteria": false,
-     "vigilancia": false,
-     "unidad_cerrada": false,
-     "en_casa": false,
-     "ascensor": false,
-     "piscina": false,
-     "parqueadero": false,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "",
-    "codigos": [],
-    "alias": [],
-    "ubicacion": {
-     "tipo": "de la ficha",
-     "lat": 6.1674375,
-     "lon": -75.61061,
-     "osm": {
-      "barrio": null,
-      "via": "Carrera 45",
-      "municipio": "Itagüí"
-     }
-    },
-    "metro": {
-     "estacion": "Itagüí",
-     "m_linea_recta": 657
-    },
-    "recorridos": [
-     {
-      "lugar": "Metro Itagüí",
-      "linea_recta_km": 0.7,
-      "pie_km": 1.3,
-      "pie_min": 17,
-      "carro_km": 1.2,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 1.2,
-      "pie_km": 1.7,
-      "pie_min": 22,
-      "carro_km": 2.6,
-      "carro_min": 5
-     },
-     {
-      "lugar": "Parque principal de Itagüí",
-      "linea_recta_km": 0.6,
-      "pie_km": 0.8,
-      "pie_min": 10,
-      "carro_km": 0.8,
-      "carro_min": 2
-     },
-     {
-      "lugar": "Mall Itagüí",
-      "linea_recta_km": 0.7,
-      "pie_km": 0.9,
-      "pie_min": 12,
-      "carro_km": 1.2,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Clínica Antioquia",
-      "linea_recta_km": 0.4,
-      "pie_km": 0.4,
-      "pie_min": 6,
-      "carro_km": 0.7,
-      "carro_min": 2
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 10.4,
-      "carro_km": 12.2,
-      "carro_min": 15
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 6.2,
-      "carro_km": 7.6,
-      "carro_min": 9
-     }
-    ],
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "D1",
-       "m": 752
-      },
-      {
-       "nombre": "La Gran Esquina",
-       "m": 763
-      },
-      {
-       "nombre": "La economia",
-       "m": 777
-      },
-      {
-       "nombre": "El gran punto",
-       "m": 785
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "AGAVAL",
-       "m": 514
-      },
-      {
-       "nombre": "Éxito",
-       "m": 618
-      },
-      {
-       "nombre": "Mall Itagüí",
-       "m": 619
-      },
-      {
-       "nombre": "Centro Comercial Itagüí",
-       "m": 638
-      },
-      {
-       "nombre": "Quimicos antioquia",
-       "m": 647
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "Salud total",
-       "m": 319
-      },
-      {
-       "nombre": "Clínica Antioquia",
-       "m": 352
-      },
-      {
-       "nombre": "HOSPITAL",
-       "m": 517
-      },
-      {
-       "nombre": "CIS Comfama Itagüí",
-       "m": 935
-      },
-      {
-       "nombre": "Centro Especializado Sabana",
-       "m": 1162
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Centro Educativo Mi Mundo De Colores",
-       "m": 189
-      },
-      {
-       "nombre": "Jardín Infantil Cachorritos",
-       "m": 232
-      },
-      {
-       "nombre": "Institución Educativa Juan Numero Cadavid",
-       "m": 239
-      },
-      {
-       "nombre": "Colegio Paula Montal",
-       "m": 242
-      },
-      {
-       "nombre": "Centro Educativo Cent Edu Afventista del Sur",
-       "m": 264
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Parque Obrero",
-       "m": 503
-      },
-      {
-       "nombre": "Parque Principal Itagüí",
-       "m": 566
-      }
-     ],
-     "paraderos": 0,
-     "carcel": null,
-     "nombres_cercanos": [],
-     "quebradas": []
-    },
-    "barrio_ficha": {
-     "nombre": "San Gabriel",
-     "seguridad": "media",
-     "recomendacion": "con precaución",
-     "terreno": "ondulado",
-     "razon": "Buen entorno según las guías, pero las menciones policiales de un grupo y de hurtos aconsejan verificar la zona antes.",
-     "negativos": [
-      "Un comunicado policial sin fecha clara menciona capturas de un grupo delincuencial llamado 'San Gabriel' y hurtos en el sector",
-      "Hay poca información reciente y verificable"
-     ],
-     "positivos": [
-      "Fincaraiz lo incluye, junto con Ditaires, en el corredor residencial fuerte de la Comuna 3",
-      "Cerca de los parques y del comercio de Ditaires"
-     ]
-    },
-    "hist": [
-     [
-      "2026-11-21",
-      1800000
-     ]
-    ],
-    "fecha": "2026-12-01T04:16-05:00",
-    "alertas": [
-     "Ya no está disponible en ninguna de sus páginas.",
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
-    ]
-   },
-   "opinion": {
-    "id": "dm-896681",
-    "veredicto": "con reservas",
-    "puntaje": 5,
-    "frase": "Unidad con portería y piscina, pero barrio con seguridad media y riesgo de quebrada.",
-    "resumen": "El apartamento está en una unidad cerrada con portería y piscina. Sin embargo, el barrio San Gabriel tiene seguridad media y ha tenido menciones policiales de un grupo delincuencial. Además, el sector ha sufrido inundaciones por la Quebrada Doña María.",
-    "a_favor": [
-     "Unidad cerrada con portería y piscina",
-     "3 habitaciones (cumple requisito)",
-     "Cerca a comercio y servicios"
-    ],
-    "en_contra": [
-     "Barrio con seguridad media y menciones policiales de grupo delincuencial",
-     "Sector con historial de inundaciones por Quebrada Doña María",
-     "Metro La Estrella a 3 km (52 min a pie)"
-    ],
-    "preguntar": [
-     "¿El edificio ha tenido problemas con la Quebrada Doña María?",
-     "¿Hay rutas de bus directas y frecuentes al metro?",
-     "¿Hay información reciente sobre la seguridad en el sector?"
-    ],
-    "transporte": "El sector está bien conectado por diversas rutas de autobús que permiten el acceso a las estaciones de metro de Sabaneta e Itagüí. La estación La Estrella del Metro está a 52 minutos a pie.",
-    "fecha": "2026-11-21T03:05-05:00"
-   }
-  },
-  "dm-896736": {
-   "huella": "dm-896736|1750000",
-   "exp": {
-    "ids": [
-     "dm-896736"
-    ],
-    "precio": 1750000,
-    "hab": 2,
-    "banos": 1,
-    "area": 60,
-    "estrato": null,
-    "municipio": "Itagüí",
-    "barrio_portal": "San Gabriel",
-    "v": 6,
-    "barrio": "San Gabriel",
-    "sector": {
-     "nombre": null,
-     "via": "Glorieta Pilsen",
-     "referencias": [
-      "Institución Educativa San José (30 m)",
-      "Dollarcity (98 m)",
-      "Plaza Arrayanes (139 m)"
-     ],
-     "quebradas": [],
-     "celda": "6.168,-75.620"
-    },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
-    "conjunto": null,
-    "conjunto_origen": null,
-    "disponible": true,
-    "publicado": "2026-11-20",
-    "modificado": "2026-11-26",
-    "en_pagina_desde": "2026-11-21",
-    "video": null,
-    "videos": [],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Doomos",
-      "url": "https://www.doomos.com.co/propiedad/apartamento-en-arriendo-en-territorio-verde-itagui-1",
-      "disponible": true,
-      "publicado": "2026-11-20",
-      "modificado": "2026-11-26",
-      "anunciante": null,
-      "tel": null
-     }
-    ],
-    "rasgos": {
-     "porteria": true,
-     "vigilancia": false,
-     "unidad_cerrada": false,
-     "en_casa": false,
-     "ascensor": true,
-     "piscina": true,
-     "parqueadero": false,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "Descripción Apartamento disponible en territorio verde cuenta con 3 alcobas, 2 closet, 1 baño, sala comedor, balcon, cocina integral, zona de ropas.Porteria 24 hrs, ascensor, salon social, piscina, parque infantil.Para mayor informacion con la asesora: camila ramirez. Características y amenidades elevator Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 60 m² Habitaciones 2 Baños 1 Año de construcción 2019 Precio por m² $ 29.167 Zona San gabriel ID de propiedad # 896736 Ubicación San gabriel Itagüí, Departamento de Antioquia Coordenadas: 6.168291 , -75.618796 Cómo llegar Hablar con el anunciante M Maria Camila Teléfono WhatsApp Contactar Pregúntale a la IA ",
-    "codigos": [],
-    "alias": [],
-    "ubicacion": {
-     "tipo": "de la ficha",
-     "lat": 6.1682915,
-     "lon": -75.6187956,
-     "osm": {
-      "barrio": null,
-      "via": "Glorieta Pilsen",
-      "municipio": "Itagüí"
-     }
-    },
-    "metro": {
-     "estacion": "Sabaneta",
-     "m_linea_recta": 1210
-    },
-    "recorridos": [
-     {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 1.2,
-      "pie_km": 1.5,
-      "pie_min": 21,
-      "carro_km": 2.5,
-      "carro_min": 4
-     },
-     {
-      "lugar": "Metro Itagüí",
-      "linea_recta_km": 1.5,
-      "pie_km": 2.4,
-      "pie_min": 31,
-      "carro_km": 2.4,
-      "carro_min": 4
-     },
-     {
-      "lugar": "Parque principal de Itagüí",
-      "linea_recta_km": 1.1,
-      "pie_km": 1.2,
-      "pie_min": 16,
-      "carro_km": 1.5,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Plaza Arrayanes",
-      "linea_recta_km": 0.1,
-      "pie_km": 0.3,
-      "pie_min": 4,
-      "carro_km": 0.4,
-      "carro_min": 2
-     },
-     {
-      "lugar": "HOSPITAL",
-      "linea_recta_km": 0.4,
-      "pie_km": 0.5,
-      "pie_min": 6,
-      "carro_km": 0.5,
-      "carro_min": 1
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 10.7,
-      "carro_km": 12.9,
-      "carro_min": 16
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 6.6,
-      "carro_km": 8.3,
-      "carro_min": 10
-     }
-    ],
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "Dollarcity",
-       "m": 98
-      },
-      {
-       "nombre": "La Gran Esquina",
-       "m": 240
-      },
-      {
-       "nombre": "D1",
-       "m": 319
-      },
-      {
-       "nombre": "Olímpica San Pío",
-       "m": 390
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "Plaza Arrayanes",
-       "m": 139
-      },
-      {
-       "nombre": "Éxito",
-       "m": 318
-      },
-      {
-       "nombre": "Quimicos antioquia",
-       "m": 350
-      },
-      {
-       "nombre": "Deposito san pio",
-       "m": 372
-      },
-      {
-       "nombre": "Tienda D1",
-       "m": 620
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "HOSPITAL",
-       "m": 434
-      },
-      {
-       "nombre": "Hospital del sur",
-       "m": 445
-      },
-      {
-       "nombre": "Hospital Del Sur",
-       "m": 518
-      },
-      {
-       "nombre": "Clínica Antioquia",
-       "m": 689
-      },
-      {
-       "nombre": "Salud total",
-       "m": 914
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Institución Educativa San José",
-       "m": 30
-      },
-      {
-       "nombre": "I.E Avelino Saldarriaga Gaviria",
-       "m": 228
-      },
-      {
-       "nombre": "Institución Ieantonio José de Sucre",
-       "m": 283
-      },
-      {
-       "nombre": "Escuela Malta Cervunion",
-       "m": 395
-      },
-      {
-       "nombre": "Kinder Garden Beatifull Guys",
-       "m": 427
-      }
-     ],
-     "parques": [],
-     "paraderos": 0,
-     "carcel": null,
-     "nombres_cercanos": [],
-     "quebradas": []
-    },
-    "barrio_ficha": {
-     "nombre": "San Gabriel",
-     "seguridad": "media",
-     "recomendacion": "con precaución",
-     "terreno": "ondulado",
-     "razon": "Buen entorno según las guías, pero las menciones policiales de un grupo y de hurtos aconsejan verificar la zona antes.",
-     "negativos": [
-      "Un comunicado policial sin fecha clara menciona capturas de un grupo delincuencial llamado 'San Gabriel' y hurtos en el sector",
-      "Hay poca información reciente y verificable"
-     ],
-     "positivos": [
-      "Fincaraiz lo incluye, junto con Ditaires, en el corredor residencial fuerte de la Comuna 3",
-      "Cerca de los parques y del comercio de Ditaires"
-     ]
-    },
-    "hist": [
-     [
-      "2026-11-21",
-      1750000
-     ]
-    ],
-    "fecha": "2026-12-01T04:16-05:00",
-    "alertas": []
-   },
-   "opinion": {
-    "id": "dm-896736",
-    "veredicto": "recomendable",
-    "puntaje": 7,
-    "frase": "Conjunto con portería y piscina, cerca a comercio y transporte.",
-    "resumen": "El apartamento está en un conjunto con portería 24 horas, ascensor y piscina. Está muy cerca de comercio, servicios y transporte público. El barrio San Gabriel tiene seguridad media, pero el sector es muy céntrico.",
-    "a_favor": [
-     "Conjunto con portería 24 horas y piscina",
-     "Muy cerca de comercio y servicios (Dollarcity, Plaza Arrayanes)",
-     "Excelente transporte público y cercanía al metro"
-    ],
-    "en_contra": [
-     "Barrio con seguridad media y menciones policiales de grupo delincuencial",
-     "Solo 1 baño (el perfil busca 2)",
-     "No se menciona vigilancia explícitamente, solo portería"
-    ],
-    "preguntar": [
-     "¿Hay vigilancia además de la portería 24 horas?",
-     "¿Hay información reciente sobre la seguridad en el sector?",
-     "¿El apartamento tiene 2 o 3 alcobas? (La descripción es contradictoria)"
-    ],
-    "transporte": "El sector tiene excelente transporte público, con rutas de bus frecuentes y las estaciones Metro Sabaneta e Itagüí a 21 y 31 minutos a pie respectivamente, o 4 minutos en carro.",
-    "fecha": "2026-11-21T03:05-05:00"
-   }
-  },
   "cc-3939911": {
    "huella": "cc-3939911|1900000",
    "exp": {
@@ -132487,301 +131864,6 @@
      "¿Hay rutas de bus directas y frecuentes al metro?"
     ],
     "transporte": "El metro Envigado está a 4.7 km en carro (9 min), no es caminable. El centro de Medellín está a 17 min en carro.",
-    "fecha": "2026-11-21T11:40-05:00"
-   }
-  },
-  "cc-3950540": {
-   "huella": "cc-3950540|1150000",
-   "exp": {
-    "ids": [
-     "cc-3950540"
-    ],
-    "precio": 1150000,
-    "hab": 1,
-    "banos": 1,
-    "area": 30,
-    "estrato": 3,
-    "municipio": "Medellín",
-    "barrio_portal": "San Antonio de Prado",
-    "v": 6,
-    "barrio": "San Antonio de Prado",
-    "sector": {
-     "nombre": "Corazón de Jesús",
-     "via": "Calle 46",
-     "referencias": [
-      "Oasis de la Moda (206 m)"
-     ],
-     "quebradas": [
-      "Río Medellín (162 m)",
-      "Quebrada La Hueso (201 m)"
-     ],
-     "celda": "6.248,-75.576"
-    },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
-    "conjunto": null,
-    "conjunto_origen": null,
-    "disponible": true,
-    "publicado": "2026-11-18",
-    "modificado": null,
-    "en_pagina_desde": "2026-11-21",
-    "video": false,
-    "videos": [],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Ciencuadras",
-      "url": "https://www.ciencuadras.com/inmueble/apartaestudio-en-arriendo-en-medellin-medellin-3950540",
-      "disponible": true,
-      "publicado": "2026-11-18",
-      "modificado": null,
-      "anunciante": "Conaltura Inmobiliaria",
-      "tel": "3122402222"
-     }
-    ],
-    "rasgos": {
-     "porteria": false,
-     "vigilancia": false,
-     "unidad_cerrada": false,
-     "en_casa": false,
-     "ascensor": false,
-     "piscina": false,
-     "parqueadero": true,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "Descripción ID 03074 Conaltura Inmobiliaria ofrece apartamento tipo apartaestudio en arriendo en Barichara, en una zona residencial. Cuenta con un área privada de 30 m², una habitación y un baño social. Dispone de cocina integral con gas natural, muebles superiores e inferiores, zona de ropas y pisos en cerámica. Está ubicado en primer piso, pertenece al estrato 3 y no cuenta con parqueadero, Servicios incluidos!. Zonas comunes Zona lavanderia Explorar cercanías directions_bus Transporte público shopping_bag Centros comerciales shopping_cart Supermercados school Educación medical_services Salud park Parques Estacion cisneros Estadio Suramericana San antonio Universidad de antioquia ¿Aún tien",
-    "codigos": [],
-    "alias": [],
-    "ubicacion": {
-     "tipo": "de la ficha",
-     "lat": 6.249923,
-     "lon": -75.577946,
-     "osm": {
-      "barrio": "Corazón de Jesús",
-      "via": "Calle 46",
-      "municipio": "Perímetro Urbano Medellín"
-     }
-    },
-    "metro": {
-     "estacion": "Cisneros",
-     "m_linea_recta": 328
-    },
-    "recorridos": [
-     {
-      "lugar": "Metro Cisneros",
-      "linea_recta_km": 0.3,
-      "pie_km": 0.5,
-      "pie_min": 6,
-      "carro_km": 1.9,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Metro Suramericana",
-      "linea_recta_km": 0.6,
-      "pie_km": 1.4,
-      "pie_min": 19,
-      "carro_km": 2.3,
-      "carro_min": 4
-     },
-     {
-      "lugar": "Parque principal de San Antonio de Prado",
-      "linea_recta_km": 11.3,
-      "carro_km": 18.5,
-      "carro_min": 26
-     },
-     {
-      "lugar": "Centro Comercial Gran Plaza",
-      "linea_recta_km": 0.7,
-      "pie_km": 1.0,
-      "pie_min": 14,
-      "carro_km": 1.6,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Clínica Orlant",
-      "linea_recta_km": 1.1,
-      "pie_km": 1.5,
-      "pie_min": 21,
-      "carro_km": 1.9,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 1.1,
-      "pie_km": 1.4,
-      "pie_min": 19,
-      "carro_km": 1.9,
-      "carro_min": 3
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 4.2,
-      "carro_km": 7.3,
-      "carro_min": 8
-     }
-    ],
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "Vegetable shop",
-       "m": 773
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "Oasis de la Moda",
-       "m": 206
-      },
-      {
-       "nombre": "Dolarcity",
-       "m": 544
-      },
-      {
-       "nombre": "Homecenter",
-       "m": 666
-      },
-      {
-       "nombre": "Centro Comercial Gran Plaza",
-       "m": 697
-      },
-      {
-       "nombre": "Centro Comercial El Hueco #1",
-       "m": 716
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "Fundación Medico Preventiva",
-       "m": 564
-      },
-      {
-       "nombre": "Coopsana Sura",
-       "m": 750
-      },
-      {
-       "nombre": "Metrosalud Guayaquil",
-       "m": 1062
-      },
-      {
-       "nombre": "Clínica Orlant",
-       "m": 1076
-      },
-      {
-       "nombre": "Coosalud EPS",
-       "m": 1137
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Universidad Autónoma Latinoamericana",
-       "m": 444
-      },
-      {
-       "nombre": "Universidad Autonoma Latinoaméricana",
-       "m": 499
-      },
-      {
-       "nombre": "Colegio Salesiano El Sufragio",
-       "m": 554
-      },
-      {
-       "nombre": "Universidad Autonoma Latinoaméricana (UNAULA)",
-       "m": 581
-      },
-      {
-       "nombre": "universidad Autónoma Latinoamericana",
-       "m": 622
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Parque Suramericana",
-       "m": 476
-      },
-      {
-       "nombre": "Parque de la Vida",
-       "m": 477
-      },
-      {
-       "nombre": "Parque Zona Verde",
-       "m": 567
-      },
-      {
-       "nombre": "Parque de Los Pies Descalzos",
-       "m": 595
-      },
-      {
-       "nombre": "Zona Verde",
-       "m": 618
-      }
-     ],
-     "paraderos": 3,
-     "carcel": null,
-     "nombres_cercanos": [],
-     "quebradas": [
-      {
-       "nombre": "Río Medellín",
-       "m": 162
-      },
-      {
-       "nombre": "Quebrada La Hueso",
-       "m": 201
-      }
-     ]
-    },
-    "barrio_ficha": {
-     "nombre": "San Antonio de Prado",
-     "seguridad": "media",
-     "recomendacion": "con precaución",
-     "terreno": "lomas fuertes",
-     "razon": "Es económico y sin violencia recurrente, pero el acceso es su gran problema: en enero de 2026 hubo trayectos de más de 3 horas por el cierre de una vía.",
-     "negativos": [
-      "Lejos del centro y con trancones en la vía de acceso",
-      "Crecimiento urbano acelerado y construcción ilegal",
-      "Homicidios sicariales puntuales"
-     ],
-     "positivos": [
-      "Arriendos bajos y unidades nuevas",
-      "Ambiente de pueblo",
-      "Pocos homicidios en general (el primero de 2025 fue a finales de febrero)"
-     ]
-    },
-    "hist": [
-     [
-      "2026-11-21",
-      1150000
-     ]
-    ],
-    "fecha": "2026-12-01T12:36-05:00",
-    "alertas": [
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
-    ]
-   },
-   "opinion": {
-    "id": "cc-3950540",
-    "veredicto": "no recomendable",
-    "puntaje": 2,
-    "frase": "Apartaestudio sin portería, barrio con problemas de acceso y seguridad.",
-    "resumen": "El apartamento es un apartaestudio de 1 habitación, no cumple con el requisito de 2 o más habitaciones. Además, no tiene portería y el barrio San Antonio de Prado tiene problemas de acceso y seguridad.",
-    "a_favor": [
-     "Cerca de comercio y servicios",
-     "Servicios incluidos",
-     "Cerca al metro Cisneros (328 m en línea recta)"
-    ],
-    "en_contra": [
-     "Solo 1 habitación (se buscan 2 o más)",
-     "No menciona portería ni vigilancia",
-     "Barrio con seguridad media y problemas de acceso (trancones)",
-     "Descripción del anuncio es de apartaestudio en Barichara, no San Antonio de Prado"
-    ],
-    "preguntar": [
-     "¿El edificio cuenta con portería o vigilancia?",
-     "¿La descripción del anuncio es correcta para este apartamento?",
-     "¿Cuál es la dirección exacta del apartamento?"
-    ],
-    "transporte": "El metro Cisneros está a 0.5 km a pie (6 min). El centro de Medellín está a 1.9 km en carro (3 min).",
     "fecha": "2026-11-21T11:40-05:00"
    }
   },
@@ -209867,7 +208949,7 @@
       900000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Aguas Frías pasa a 44 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -210157,7 +209239,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -210441,7 +209523,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -210664,7 +209746,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Al Metro La Estrella son 49 min a pie (3.7 km): toca bus o carro.",
      "Barrio La Inmaculada: seguridad media-baja, no recomendado."
@@ -210953,7 +210035,7 @@
       1350000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Es un apartamento en una casa (no en conjunto).",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -211147,7 +210229,7 @@
       1750000
      ]
     ],
-    "fecha": "2026-11-27T03:06-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro La Estrella queda a 4.6 km por vía: no es caminable."
@@ -211355,7 +210437,7 @@
       1400000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "La descripción lo ubica en «Estrella», que es otro barrio distinto de «La Tablaza». Pide la dirección.",
      "La Quebrada La Culebra pasa a 36 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -211656,7 +210738,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Alta Vista pasa a 12 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -211916,7 +210998,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «Rodeo Alto», pero el pin cae en el barrio «Belén».",
      "Al Metro Aguacatala son 45 min a pie (3.3 km): toca bus o carro."
@@ -212430,7 +211512,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -212715,7 +211797,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «San Rafael».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -212998,7 +212080,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «San Rafael».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -213282,7 +212364,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -213566,7 +212648,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -213850,7 +212932,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -214134,7 +213216,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -214418,7 +213500,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -214702,7 +213784,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -214985,7 +214067,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «San Rafael».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -215269,7 +214351,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -215553,7 +214635,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -215836,7 +214918,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «San Rafael».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -216120,7 +215202,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -216381,7 +215463,7 @@
       1400000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -216657,7 +215739,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «Gualandayes».",
      "La descripción lo ubica en «dorado», que es otro barrio distinto de «Gualandayes». Pide la dirección.",
@@ -216934,7 +216016,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «Gualandayes».",
      "La descripción lo ubica en «el dorado», que es otro barrio distinto de «Gualandayes». Pide la dirección.",
@@ -217584,7 +216666,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada La Guayabala pasa a 17 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -217772,7 +216854,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada La Guayabala pasa a 17 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -218069,7 +217151,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Alta Vista pasa a 89 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -218364,7 +217446,7 @@
       1750000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -218668,7 +217750,7 @@
       1290000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Aguas Frías pasa a 28 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -219128,7 +218210,7 @@
       1500000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -219337,7 +218419,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Al Metro La Estrella son 43 min a pie (3.2 km): toca bus o carro.",
      "Barrio La Inmaculada: seguridad media-baja, no recomendado."
@@ -220576,7 +219658,7 @@
       1100000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 52 min a pie (3.9 km): toca bus o carro.",
@@ -220866,7 +219948,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -221378,7 +220460,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Hay una cárcel a 567 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
      "Al Metro La Estrella son 40 min a pie (3.0 km): toca bus o carro."
@@ -221815,7 +220897,7 @@
       1750000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Al Metro La Estrella son 50 min a pie (3.8 km): toca bus o carro.",
      "Barrio La Inmaculada: seguridad media-baja, no recomendado."
@@ -222077,7 +221159,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -222659,7 +221741,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Es un apartamento en una casa (no en conjunto).",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -222959,7 +222041,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Industriales son 38 min a pie (2.9 km): toca bus o carro."
@@ -223256,7 +222338,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -223428,7 +222510,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Sabaneta queda a 4.8 km por vía: no es caminable."
@@ -223713,7 +222795,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -223776,9 +222858,9 @@
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
-    "disponible": true,
+    "disponible": false,
     "publicado": "2026-11-21",
-    "modificado": "2026-11-26",
+    "modificado": null,
     "en_pagina_desde": "2026-11-22",
     "video": null,
     "videos": [],
@@ -223787,9 +222869,9 @@
      {
       "fuente": "Doomos",
       "url": "https://www.doomos.com.co/propiedad/comodo-apartaestudio-en-belen-buenavista-cod2100",
-      "disponible": true,
+      "disponible": false,
       "publicado": "2026-11-21",
-      "modificado": "2026-11-26",
+      "modificado": null,
       "anunciante": null,
       "tel": null
      }
@@ -223805,10 +222887,8 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción RENTAKASA RENTAApartaestudio en Belén Buenavista Codigo 2100 Primer piso 1 Habitación 1 Baño Cocina Zona de ropas$ 1.100,000 Santiago Medina? [contacto: usa el botón]www.RentaKasaInmobilIaria.com? @rentakasainmobiliaria Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Habitaciones 1 Baños 1 Año de construcción 2000 Zona Belén ID de propiedad # 897679 Ubicación Belén Medellín, Departamento de Antioquia Coordenadas: 6.222644 , -75.610566 Cómo llegar Hablar con el anunciante N Natalia Teléfono WhatsApp Contactar Pregúntale a la IA sobre esta propiedad ChatGPT Gemini Grok 0 visitas 21 de noviembre de 2026 5 días en el mercado · actualizado ayer Favorito Copiar",
-    "codigos": [
-     "2100"
-    ],
+    "desc": "",
+    "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "exacta",
@@ -223966,8 +223046,9 @@
       1100000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
+     "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Poblado queda a 7.2 km por vía: no es caminable."
     ]
@@ -224029,9 +223110,9 @@
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
-    "disponible": true,
+    "disponible": false,
     "publicado": "2026-11-21",
-    "modificado": "2026-11-26",
+    "modificado": null,
     "en_pagina_desde": "2026-11-22",
     "video": null,
     "videos": [],
@@ -224040,9 +223121,9 @@
      {
       "fuente": "Doomos",
       "url": "https://www.doomos.com.co/propiedad/hermoso-apartamento-en-belen-altavista-cod2101",
-      "disponible": true,
+      "disponible": false,
       "publicado": "2026-11-21",
-      "modificado": "2026-11-26",
+      "modificado": null,
       "anunciante": null,
       "tel": null
      }
@@ -224058,10 +223139,8 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción RENTAKASA ARRIENDAHermoso apartamento en Belen Altavista Codigo 2101 Primer piso 2 Habitaciones Baño Cocina Zona de ropas$ 1.700.000 Santiago Medina? [contacto: usa el botón]www.RentaKasaInmobilIaria.com? @rentakasainmobiliaria Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Habitaciones 2 Baños 1 Año de construcción 2000 Zona Belén ID de propiedad # 897738 Ubicación Belén Medellín, Departamento de Antioquia Coordenadas: 6.225932 , -75.605096 Cómo llegar Hablar con el anunciante N Natalia Teléfono WhatsApp Contactar Pregúntale a la IA sobre esta propiedad ChatGPT Gemini Grok 0 visitas 21 de noviembre de 2026 5 días en el mercado · actualizado ayer Favorit",
-    "codigos": [
-     "2101"
-    ],
+    "desc": "",
+    "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "exacta",
@@ -224256,8 +223335,9 @@
       1700000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
+     "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Poblado queda a 6.5 km por vía: no es caminable."
     ]
@@ -224476,7 +223556,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -224717,7 +223797,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «Loma San José», pero el pin cae en el barrio «Cañaveralejo».",
      "La descripción lo ubica en «San jose», que es otro barrio distinto de «Cañaveralejo». Pide la dirección.",
@@ -225165,7 +224245,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro La Estrella queda a 5.7 km por vía: no es caminable.",
@@ -225763,7 +224843,7 @@
       1200000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Aguas Frías pasa a 54 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -226272,7 +225352,7 @@
       1000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Sabaneta queda a 7.1 km por vía: no es caminable."
@@ -226543,7 +225623,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Ayurá son 31 min a pie (2.3 km): toca bus o carro.",
@@ -226811,7 +225891,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -227026,7 +226106,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 35 min a pie (2.6 km): toca bus o carro."
@@ -227315,7 +226395,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -227566,7 +226646,7 @@
       700000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Santa Lucía queda a 5.0 km por vía: no es caminable."
@@ -227817,7 +226897,7 @@
       700000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Santa Lucía queda a 5.0 km por vía: no es caminable."
@@ -228116,7 +227196,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -228392,7 +227472,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "La descripción lo ubica en «el Dorado», que es otro barrio distinto de «La Paz». Pide la dirección."
     ]
@@ -228591,7 +227671,7 @@
       1300000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada La Chocha pasa a 37 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -228881,7 +227961,7 @@
       1200000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -229170,7 +228250,7 @@
       1200000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -229459,7 +228539,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -229748,7 +228828,7 @@
       1400000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -230037,7 +229117,7 @@
       1500000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -230326,7 +229406,7 @@
       1450000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -230615,7 +229695,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -230904,7 +229984,7 @@
       1350000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -231193,7 +230273,7 @@
       1400000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -231425,7 +230505,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Ayurá son 46 min a pie (3.4 km): toca bus o carro."
@@ -231630,7 +230710,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Envigado son 37 min a pie (2.8 km): toca bus o carro."
@@ -231920,7 +231000,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -232115,7 +231195,7 @@
       850000
      ]
     ],
-    "fecha": "2026-11-27T05:48-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Honda pasa a 98 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -432884,6 +431964,29 @@
     ],
     "fecha": "2026-11-29T12:00-05:00",
     "alertas": []
+   },
+   "opinion": {
+    "id": "m2-MC7053090",
+    "veredicto": "recomendable",
+    "puntaje": 7,
+    "frase": "Amplio apartamento en unidad cerrada en Suramérica, excelente zona pero supera el presupuesto.",
+    "resumen": "Ofrece gran espacio (85 m²), 3 habitaciones, 2 baños y seguridad de unidad cerrada. Su único punto en contra es que el precio asciende a $2.000.000.",
+    "a_favor": [
+     "Unidad cerrada con excelentes zonas comunes",
+     "Excelente sector residencial y seguro",
+     "Amplios espacios (3 habitaciones y 2 baños)"
+    ],
+    "en_contra": [
+     "Supera el presupuesto máximo establecido ($2.000.000 vs $1.700.000)",
+     "Tráfico pesado en horas pico en Suramérica"
+    ],
+    "preguntar": [
+     "¿El precio es negociable?",
+     "¿La administración está incluida en los dos millones?",
+     "¿Cuenta con parqueadero cubierto?"
+    ],
+    "transporte": "Muy buena conectividad vial y cercanía a la estación Sabaneta del metro mediante rutas frecuentes o corta distancia en carro.",
+    "fecha": "2026-12-02T07:00-05:00"
    }
   },
   "rt-p06af8e": {
@@ -444178,6 +443281,29 @@
     "alertas": [
      "Al Metro La Estrella son 48 min a pie (3.6 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "rt-pe44e3b",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Unidad completa con piscina y vigilancia en sector tranquilo de La Estrella.",
+    "resumen": "Reúne todas las condiciones solicitadas: 2 habitaciones, 2 baños, presupuesto de 1.6M, portería y vigilancia 24 horas, además de zonas húmedas.",
+    "a_favor": [
+     "Portería y vigilancia 24 horas",
+     "Precio dentro del presupuesto ($1.600.000)",
+     "Zonas comunes completas (piscina, gimnasio)"
+    ],
+    "en_contra": [
+     "Distancia al metro exige uso de transporte alimentador",
+     "Topografía con pendiente en el sector"
+    ],
+    "preguntar": [
+     "¿El valor incluye administración?",
+     "¿El parqueadero comunal es de fácil asignación?",
+     "¿Qué tan frecuentes son los buses hacia la estación La Estrella desde el conjunto?"
+    ],
+    "transporte": "Conectado por varias rutas de bus que comunican con la Estación La Estrella del Metro en trayectos cortos.",
+    "fecha": "2026-12-02T07:00-05:00"
    }
   },
   "rt-pe86266": {
@@ -455611,11 +454737,13 @@
    }
   },
   "cc-3937478": {
-   "huella": "cc-3937478|fr-194505438|rt-pddcdc7|1920000",
+   "huella": "cc-3937478|fr-194505438|rt-p591d09|rt-pddcdc7|sfm-survivienda-4713|1920000",
    "exp": {
     "ids": [
      "fr-194505438",
      "cc-3937478",
+     "sfm-survivienda-4713",
+     "rt-p591d09",
      "rt-pddcdc7"
     ],
     "precio": 1920000,
@@ -455670,6 +454798,15 @@
       "modificado": null,
       "anunciante": "Inmobiliairia Survivienda",
       "tel": "3016706110"
+     },
+     {
+      "fuente": "Survivienda",
+      "url": "https://www.survivienda.com/inmueble/4713",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Survivienda",
+      "tel": "6044489240"
      }
     ],
     "rasgos": {
@@ -455687,12 +454824,7 @@
     "codigos": [
      "4713"
     ],
-    "alias": [
-     [
-      "fr-194505438",
-      "sfm-survivienda-4713"
-     ]
-    ],
+    "alias": [],
     "ubicacion": {
      "tipo": "exacta",
      "lat": 6.1732043,
@@ -455891,7 +455023,7 @@
       1920000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Doña María pasa a 109 m: pregunta si el edificio ha tenido problemas con crecientes."
@@ -520035,12 +519167,11 @@
    }
   },
   "cc-3938873": {
-   "huella": "cc-3938873|lw-estrella-9738|m2-21136-M7224184|1650000",
+   "huella": "cc-3938873|lw-estrella-9738|1650000",
    "exp": {
     "ids": [
      "cc-3938873",
-     "lw-estrella-9738",
-     "m2-21136-M7224184"
+     "lw-estrella-9738"
     ],
     "precio": 1650000,
     "hab": 2,
@@ -520094,15 +519225,6 @@
       "modificado": null,
       "anunciante": "Inmobiliaria La Estrella",
       "tel": "6042500646"
-     },
-     {
-      "fuente": "Metrocuadrado",
-      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-2-habitaciones-2-banos/21136-M7224184",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria",
-      "tel": null
      }
     ],
     "rasgos": {
@@ -520118,7 +519240,6 @@
     },
     "desc": "Descripción Apartamento Interno en Arriendo – Edificio Venecia, La Estrella (Piso 5) Apartamento interno de aproximadamente 52 m², ubicado en el Edificio Venecia, en La Estrella, en un sector residencial tranquilo y con fácil acceso a comercio, transporte público y servicios esenciales. Cuenta con sala comedor, cocina integral con red de gas, 2 alcobas,2 closet, 1 baño cabinado,1 baño social, zona de ropas, ofreciendo espacios cómodos y bien distribuidos, ideales para disfrutar en familia. El edificio cuenta con ascensor, brindando mayor comodidad y facilidad de acceso al apartamento. Nota: El apartamento no cuenta con parqueadero. Apartamento con opción a venta. CODIGO: 9738 Zonas comunes N",
     "codigos": [
-     "21136",
      "9738"
     ],
     "alias": [],
@@ -520299,7 +519420,7 @@
       1650000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Hay una cárcel a 1164 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
@@ -520308,25 +519429,27 @@
    },
    "opinion": {
     "id": "cc-3938873",
-    "veredicto": "no recomendable",
-    "puntaje": 4,
-    "frase": "Sin portería confirmada y con seguridad media-baja en la zona general.",
-    "resumen": "Aunque está muy bien ubicado en comercio y cerca de servicios, el anuncio no menciona portería ni vigilancia, y el barrio Centro ha presentado operativos recientes contra el microtráfico.",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Apartamento céntrico, con ascensor y parqueadero, pero sin portería explícita.",
+    "resumen": "Ubicado en el centro de La Estrella con buen comercio y cercanía a servicios, cumple con habitaciones, baños y presupuesto. Sin embargo, no menciona portería 24 horas y el sector ha presentado operativos policiales.",
     "a_favor": [
-     "Cerca a comercio, supermercados y colegios",
-     "Tiene ascensor y parqueadero"
+     "Cerca a comercio y transporte",
+     "Ascensor y parqueadero privado",
+     "Cumple presupuesto y distribución"
     ],
     "en_contra": [
-     "Anuncio sin mención de portería o vigilancia",
-     "Seguridad del barrio afectada por microtráfico reciente"
+     "El anuncio no confirma portería ni vigilancia",
+     "Inseguridad menor reportada en el barrio",
+     "Distancia considerable al metro (exige bus)"
     ],
     "preguntar": [
-     "¿El edificio cuenta con servicio de portería o vigilancia privada?",
-     "Existen problemas de ruido o seguridad en el edificio?",
-     "¿El valor incluye administración?"
+     "¿El edificio cuenta con servicio de portería o vigilancia?",
+     "¿Se pagan costos adicionales de administración?",
+     "¿Cuentan con tanques de reserva ante racionamientos de agua?"
     ],
-    "transporte": "Rutas de bus frecuentes conectan con la Estación La Estrella a corta distancia, con tiempos de viaje razonables.",
-    "fecha": "2026-12-02T04:21-05:00"
+    "transporte": "Varias rutas integradas y alimentadoras hacia la Estación La Estrella del Metro, tardando pocos minutos en bus.",
+    "fecha": "2026-12-02T07:00-05:00"
    }
   },
   "cc-3961198": {
@@ -529908,7 +529031,7 @@
       1650000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -530113,7 +529236,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -530349,7 +529472,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -530522,7 +529645,7 @@
       1850000
      ]
     ],
-    "fecha": "2026-11-27T05:47-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -536969,11 +536092,10 @@
    }
   },
   "lw-estrella-9769": {
-   "huella": "lw-estrella-9769|m2-21136-M7261826|1800000",
+   "huella": "lw-estrella-9769|1800000",
    "exp": {
     "ids": [
-     "lw-estrella-9769",
-     "m2-21136-M7261826"
+     "lw-estrella-9769"
     ],
     "precio": 1800000,
     "hab": 3,
@@ -537018,15 +536140,6 @@
       "modificado": null,
       "anunciante": "Inmobiliaria La Estrella",
       "tel": "6042500646"
-     },
-     {
-      "fuente": "Metrocuadrado",
-      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-medellin-san-antonio-de-prado-3-habitaciones-2-banos-1-garajes/21136-M7261826",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria",
-      "tel": null
      }
     ],
     "rasgos": {
@@ -537040,9 +536153,8 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Acerca de este inmueble Apartamento en Arriendo – Urbanización Entreprados, San Antonio de Prado Piso 3 Apartamento de aproximadamente 65 m², ubicado en la Urbanización Entreprados de San Antonio de Prado, en un sector residencial con fácil acceso a comercio, transporte público y servicios esenciales. Ideal para quienes buscan comodidad y espacios funcionales para disfrutar en familia.El inmueble cuenta con sala-comedor, cocina semintegral, 3 habitaciones, 2 clósets, 2 baños, balcón, zona de ropas y parqueadero privado. Nota No se paga servicio de agua. CODIGO 9769 Ver mas INMOBILIARIA LA ESTRELLA Antigüedad: Entre 0 y 5 años Barrio común: San Antonio De Prado Código: 21136-M7261826 Reportar",
+    "desc": "<strong>Apartamento en Arriendo – Urbanización Entreprados, San Antonio de Prado (Piso 3)</strong><br>Apartamento de aproximadamente 65 m², ubicado en la Urbanización Entreprados de San Antonio de Prado, en un sector residencial con fácil acceso a comercio, transporte público y servicios esenciales. Ideal para quienes buscan comodidad y espacios funcionales para disfrutar en familia.El inmueble cuenta con sala-comedor, cocina semintegral, 3 habitaciones, 2 clósets, 2 baños, balcón, zona de ropas y parqueadero privado.<br><br><strong>Nota: No se paga servicio de agua.</strong><br><br><strong>CODIGO: 9769</strong>",
     "codigos": [
-     "21136",
      "9769"
     ],
     "alias": [],
@@ -537183,7 +536295,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Hay una cárcel a 1128 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
@@ -564802,10 +563914,11 @@
    }
   },
   "cc-3944288": {
-   "huella": "cc-3944288|lw-estrella-8052|1000000",
+   "huella": "cc-3944288|lw-estrella-8052|m2-21136-M7236473|1000000",
    "exp": {
     "ids": [
      "lw-estrella-8052",
+     "m2-21136-M7236473",
      "cc-3944288"
     ],
     "precio": 1000000,
@@ -564835,8 +563948,10 @@
     "publicado": "2026-11-11",
     "modificado": null,
     "en_pagina_desde": "2026-11-26",
-    "video": false,
-    "videos": [],
+    "video": true,
+    "videos": [
+     "https://youtu.be/UgOLEaujrZw"
+    ],
     "tour": null,
     "versiones": [
      {
@@ -564847,6 +563962,15 @@
       "modificado": null,
       "anunciante": "Inmobiliaria La Estrella",
       "tel": "6042500646"
+     },
+     {
+      "fuente": "Metrocuadrado",
+      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-2-habitaciones-1-banos/21136-M7236473",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Inmobiliaria",
+      "tel": null
      },
      {
       "fuente": "Ciencuadras",
@@ -564871,6 +563995,7 @@
     },
     "desc": "Descripción Apartamento en Arriendo – Sector La Bermejala, Vía a La Tablaza, La Estrella (Piso 3) (Empalme) Apartamento de 38 m², ubicado en el sector La Bermejala , vía a La Tablaza, en La Estrella. Se encuentra en un tercer piso interno, en una zona residencial tranquila y con fácil acceso a comercio, transporte público y servicios esenciales. Cuenta con sala comedor, cocina integral que funciona con pipeta de gas, 2 habitaciones con clóset, 1 baño y zona de ropas, ofreciendo espacios cómodos y funcionales, ideales para disfrutar en familia.Una excelente opción para quienes buscan comodidad, tranquilidad y buena ubicación. Nota: Disponible para empalme. Se permite máximo una mascota. CODIG",
     "codigos": [
+     "21136",
      "8052"
     ],
     "alias": [],
@@ -564973,7 +564098,7 @@
       1000000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro La Estrella queda a 4.1 km por vía: no es caminable."
@@ -577464,11 +576589,12 @@
    }
   },
   "cc-3963545": {
-   "huella": "cc-3963545|lw-estrella-8540|rt-p4723b7|1800000",
+   "huella": "cc-3963545|lw-estrella-8540|m2-21136-M7265486|rt-p4723b7|1800000",
    "exp": {
     "ids": [
      "cc-3963545",
      "lw-estrella-8540",
+     "m2-21136-M7265486",
      "rt-p4723b7"
     ],
     "precio": 1800000,
@@ -577524,6 +576650,15 @@
       "modificado": null,
       "anunciante": "Inmobiliaria La Estrella",
       "tel": "6042500646"
+     },
+     {
+      "fuente": "Metrocuadrado",
+      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-3-habitaciones-1-banos/21136-M7265486",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Inmobiliaria",
+      "tel": null
      }
     ],
     "rasgos": {
@@ -577539,6 +576674,7 @@
     },
     "desc": "Descripción Apartamento en Arriendo – Urbanización Villa Campestre, La Estrella (Piso 2) Apartamento de 65 m², ubicado en la urbanización Villa Campestre de La Estrella, en un sector residencial tranquilo, con fácil acceso a comercio, transporte público y servicios esenciales. Ideal para quienes buscan comodidad, tranquilidad y espacios para disfrutar en familia.El inmueble cuenta con sala comedor, cocina semintegral con red de gas,3 alcobas, 1 clóset,1 baño cabinado, zona de ropas y parqueadero común.La unidad residencial ofrece zonas verdes, piscina y portería 24 horas, brindando espacios para el descanso, la recreación y la tranquilidad de sus residentes. CODIGO: 8540 Zonas comunes 24 hor",
     "codigos": [
+     "21136",
      "8540"
     ],
     "alias": [],
@@ -577690,8 +576826,31 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": []
+   },
+   "opinion": {
+    "id": "cc-3963545",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Unidad cerrada con piscina, portería 24 horas y excelente cercanía al metro.",
+    "resumen": "Cumple perfectamente con las prioridades de seguridad al estar en unidad cerrada con vigilancia y portería. Su precio se ajusta al presupuesto y ofrece 3 habitaciones y 2 baños.",
+    "a_favor": [
+     "Portería y vigilancia 24 horas",
+     "Unidad cerrada con piscina y juegos",
+     "Cercanía aceptable al Metro de La Estrella"
+    ],
+    "en_contra": [
+     "Área social y parqueaderos comunes",
+     "Noticias aisladas de predios en el sector históricamente"
+    ],
+    "preguntar": [
+     "¿El valor del arriendo incluye la administración?",
+     "¿El parqueadero asignado es cubierto?",
+     "¿Hay restricciones para mascotas en la copropiedad?"
+    ],
+    "transporte": "A unos 16 minutos a pie o pocos minutos en bus integrado hacia la Estación La Estrella del Metro.",
+    "fecha": "2026-12-02T07:00-05:00"
    }
   },
   "cc-3957812": {
@@ -598681,10 +597840,11 @@
    }
   },
   "fr-194688309": {
-   "huella": "fr-194688309|1900000",
+   "huella": "fr-194688309|rt-p420765|1900000",
    "exp": {
     "ids": [
-     "fr-194688309"
+     "fr-194688309",
+     "rt-p420765"
     ],
     "precio": 1900000,
     "hab": 2,
@@ -598843,11 +598003,34 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-01T15:50-05:00",
+    "fecha": "2026-12-02T06:58-05:00",
     "alertas": [
      "El portal dice barrio «Loma San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 41 min a pie (3.1 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "fr-194688309",
+    "veredicto": "recomendable",
+    "puntaje": 7,
+    "frase": "Apartamento moderno en unidad cerrada con portería, vigilancia y excelentes acabados.",
+    "resumen": "Ubicado en la Loma de San José en Sabaneta, cumple con la exigencia de portería y vigilancia, además de tener 2 habitaciones y 2 baños dentro del presupuesto.",
+    "a_favor": [
+     "Portería y vigilancia 24 horas",
+     "Unidad cerrada con piscina",
+     "Cerca a zonas comerciales del sur"
+    ],
+    "en_contra": [
+     "Ubicado en zona de loma pronunciada",
+     "Dependencia vehicular o de bus para trayectos largos"
+    ],
+    "preguntar": [
+     "¿El valor de la administración está incluido en el canon?",
+     "¿El parqueadero es independiente o cubierto?",
+     "¿Qué rutas de transporte pasan directamente al frente?"
+    ],
+    "transporte": "Requiere uso de transporte integrado o carro para conectar con las estaciones de metro cercanas debido a la pendiente.",
+    "fecha": "2026-12-02T07:00-05:00"
    }
   },
   "fr-194688481": {
@@ -603335,295 +602518,6 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
     ]
-   }
-  },
-  "fr-194689412": {
-   "huella": "fr-194689412|2000000",
-   "exp": {
-    "ids": [
-     "fr-194689412"
-    ],
-    "precio": 2000000,
-    "hab": 2,
-    "banos": 1,
-    "area": 45,
-    "estrato": 3,
-    "municipio": "Sabaneta",
-    "barrio_portal": "Restrepo Naranjo",
-    "v": 6,
-    "barrio": "San Isidro",
-    "sector": {
-     "nombre": null,
-     "via": "Carrera 44A",
-     "referencias": [
-      "D1 (58 m)",
-      "Parque Celeste (87 m)",
-      "Parque Restrepo Naranjo (153 m)"
-     ],
-     "quebradas": [],
-     "celda": "6.156,-75.612"
-    },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": "San Isidro",
-    "conjunto": "Edifico San Telmo",
-    "conjunto_origen": "mapa (a menos de 90 m del pin)",
-    "disponible": true,
-    "publicado": "2026-12-01",
-    "modificado": "2026-12-01",
-    "en_pagina_desde": "2026-12-01",
-    "video": false,
-    "videos": [],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Fincaraíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-restrepo-naranjo-sabaneta/194689412",
-      "disponible": true,
-      "publicado": "2026-12-01",
-      "modificado": "2026-12-01",
-      "anunciante": "NURENT",
-      "tel": null
-     }
-    ],
-    "rasgos": {
-     "porteria": false,
-     "vigilancia": false,
-     "unidad_cerrada": false,
-     "en_casa": false,
-     "ascensor": true,
-     "piscina": false,
-     "parqueadero": false,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "Descripción 45 m² Apartamento en Arriendo – Restrepo Naranjo, SabanetaEste cómodo apartamento se encuentra ubicado en el sector de Restrepo Naranjo, Sabaneta, una zona residencial tranquila, con fácil acceso al transporte público y cercanía a la estación del Metro. Su ubicación estratégica permite una excelente conexión con las avenidas Las Vegas y El Poblado.Con un área de 45 m², ubicado en el piso 4, cuenta con 2 habitaciones con clóset, sala comedor, balcón, cocina integral y baño cabinado. Se destaca por sus acabados modernos, buena iluminación natural y una distribución funcional que permite aprovechar cada espacio.Características del edificio:Ascensor.Shut de basuras.Tres apartamentos ",
-    "codigos": [],
-    "alias": [],
-    "ubicacion": {
-     "tipo": "exacta",
-     "lat": 6.1553776,
-     "lon": -75.6111841,
-     "osm": {
-      "barrio": "San Isidro",
-      "via": "Carrera 44A",
-      "municipio": "Sabaneta"
-     }
-    },
-    "metro": {
-     "estacion": "Sabaneta",
-     "m_linea_recta": 607
-    },
-    "recorridos": [
-     {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 0.7,
-      "pie_km": 1.1,
-      "pie_min": 15,
-      "carro_km": 1.3,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Metro Itagüí",
-      "linea_recta_km": 1.0,
-      "pie_km": 1.6,
-      "pie_min": 22,
-      "carro_km": 3.5,
-      "carro_min": 7
-     },
-     {
-      "lugar": "Parque principal de Sabaneta",
-      "linea_recta_km": 0.6,
-      "pie_km": 0.6,
-      "pie_min": 8,
-      "carro_km": 0.6,
-      "carro_min": 2
-     },
-     {
-      "lugar": "Centro Comercial Sabaneta Plaza",
-      "linea_recta_km": 0.6,
-      "pie_km": 0.7,
-      "pie_min": 9,
-      "carro_km": 0.7,
-      "carro_min": 2
-     },
-     {
-      "lugar": "Hospital Venancio Díaz Díaz",
-      "linea_recta_km": 1.4,
-      "pie_km": 1.6,
-      "pie_min": 22,
-      "carro_km": 2.5,
-      "carro_min": 5
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 11.7,
-      "carro_km": 13.0,
-      "carro_min": 16
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 7.3,
-      "carro_km": 8.7,
-      "carro_min": 10
-     }
-    ],
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "D1",
-       "m": 58
-      },
-      {
-       "nombre": "Autoservicio Alcantara",
-       "m": 232
-      },
-      {
-       "nombre": "MerkaTodo",
-       "m": 273
-      },
-      {
-       "nombre": "Tienda Donde Clara",
-       "m": 331
-      },
-      {
-       "nombre": "Justo Bueno",
-       "m": 389
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "Centro Comercial Sabaneta Plaza",
-       "m": 628
-      },
-      {
-       "nombre": "FÁBRICAS UNIDAS",
-       "m": 899
-      },
-      {
-       "nombre": "Flamingo",
-       "m": 911
-      },
-      {
-       "nombre": "Centro Comercial Outlet Mayorca Etapa I",
-       "m": 930
-      },
-      {
-       "nombre": "Centro Comercial Outlet Mayorca Etapa II",
-       "m": 930
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "Centro Especializado Sabana",
-       "m": 456
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Centro Educativo Mi Pequeño Mundo",
-       "m": 238
-      },
-      {
-       "nombre": "Jardin Infantil Corazoncitos Felices",
-       "m": 307
-      },
-      {
-       "nombre": "C I Nanas Sabaneat Sas",
-       "m": 350
-      },
-      {
-       "nombre": "Jardin Infantil Mis Pequeños Imaginarios Sas",
-       "m": 363
-      },
-      {
-       "nombre": "Centro Educativo Cantos y Sonrisas Kids",
-       "m": 397
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Parque Celeste",
-       "m": 87
-      },
-      {
-       "nombre": "Parque Restrepo Naranjo",
-       "m": 153
-      },
-      {
-       "nombre": "Parque Lila",
-       "m": 213
-      },
-      {
-       "nombre": "Las Aliadas",
-       "m": 283
-      },
-      {
-       "nombre": "Parque de los 4 elementos",
-       "m": 326
-      }
-     ],
-     "paraderos": 1,
-     "carcel": null,
-     "nombres_cercanos": [
-      "Edifico San Telmo",
-      "Mayorca Flats"
-     ],
-     "quebradas": []
-    },
-    "barrio_ficha": {
-     "nombre": "San Isidro",
-     "seguridad": "media",
-     "recomendacion": "con precaución",
-     "terreno": "lomas fuertes",
-     "razon": "Riesgo de deslizamiento documentado, lejanía de servicios y un operativo antidrogas en el barrio.",
-     "negativos": [
-      "Tragedia por deslizamiento y creciente en mayo 2025 (5 muertos)",
-      "Riesgo geotécnico en lluvias",
-      "Lejos del metro y con poco transporte",
-      "Operativo contra microtráfico de El Trianón en el barrio"
-     ],
-     "positivos": [
-      "Entorno rural y verde",
-      "Vistas y clima fresco",
-      "Arriendos posiblemente más bajos"
-     ]
-    },
-    "hist": [
-     [
-      "2026-12-01",
-      2000000
-     ]
-    ],
-    "fecha": "2026-12-01T18:22-05:00",
-    "alertas": [
-     "El portal dice barrio «Restrepo Naranjo», pero el pin cae en el barrio «San Isidro».",
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
-    ]
-   },
-   "opinion": {
-    "id": "fr-194689412",
-    "veredicto": "no recomendable",
-    "puntaje": 4,
-    "frase": "Cerca del metro, pero sin vigilancia y barrio con riesgo de deslizamiento.",
-    "resumen": "Apartamento en San Isidro, Sabaneta, cerca de la estación del Metro Sabaneta. Sin embargo, no menciona portería ni vigilancia y el barrio tuvo una tragedia por deslizamiento en 2025.",
-    "a_favor": [
-     "Cercanía a la estación del Metro Sabaneta (0.7 km, 15 min a pie).",
-     "Cercanía a supermercados, parques y colegios.",
-     "Apartamento con ascensor."
-    ],
-    "en_contra": [
-     "No menciona portería, vigilancia ni unidad cerrada.",
-     "Barrio San Isidro con seguridad media y tragedia por deslizamiento en 2025.",
-     "El portal dice barrio «Restrepo Naranjo», pero el pin cae en el barrio «San Isidro», lo que genera confusión."
-    ],
-    "preguntar": [
-     "¿El edificio cuenta con portería o vigilancia?",
-     "¿Cuál es la dirección exacta del apartamento?",
-     "¿Se han tomado medidas para mitigar el riesgo de deslizamientos en el sector?"
-    ],
-    "transporte": "El sector está bien conectado con la estación del Metro Sabaneta, con tiempos de viaje cortos a pie. También cuenta con transporte público frecuente.",
-    "fecha": "2026-12-01T18:26-05:00"
    }
   },
   "fr-194689184": {
@@ -612438,314 +611332,21 @@
     ]
    }
   },
-  "m2-21136-M7265486": {
-   "huella": "m2-21136-M7265486|1800000",
+  "rt-pd2bcbd": {
+   "huella": "rt-pd2bcbd|1200000",
    "exp": {
     "ids": [
-     "m2-21136-M7265486"
+     "rt-pd2bcbd"
     ],
-    "precio": 1800000,
-    "hab": 3,
-    "banos": 1,
-    "area": 65,
-    "estrato": 3,
-    "municipio": "La Estrella",
-    "barrio_portal": null,
-    "v": 6,
-    "barrio": null,
-    "sector": {
-     "nombre": null,
-     "via": null,
-     "referencias": [],
-     "quebradas": [],
-     "celda": null
-    },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
-    "conjunto": "Villa Campestre",
-    "conjunto_origen": "anuncio",
-    "disponible": true,
-    "publicado": null,
-    "modificado": null,
-    "en_pagina_desde": "2026-11-30",
-    "video": true,
-    "videos": [
-     "https://youtu.be/llmsFj2T8j8"
-    ],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Metrocuadrado",
-      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-3-habitaciones-1-banos/21136-M7265486",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria",
-      "tel": null
-     }
-    ],
-    "rasgos": {
-     "porteria": true,
-     "vigilancia": false,
-     "unidad_cerrada": true,
-     "en_casa": false,
-     "ascensor": false,
-     "piscina": true,
-     "parqueadero": true,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "Acerca de este inmueble Apartamento en Arriendo – Urbanización Villa Campestre, La Estrella Piso 2 Apartamento de 65 m², ubicado en la urbanización Villa Campestre de La Estrella, en un sector residencial tranquilo, con fácil acceso a comercio, transporte público y servicios esenciales. Ideal para quienes buscan comodidad, tranquilidad y espacios para disfrutar en familia.El inmueble cuenta con sala comedor, cocina semintegral con red de gas,3 alcobas, 1 clóset,1 baño cabinado, zona de ropas y parqueadero común.La unidad residencial ofrece zonas verdes, piscina y portería 24 horas, brindando espacios para el descanso, la recreación y la tranquilidad de sus residentes. CODIGO 8540 Ver mas INM",
-    "codigos": [
-     "21136",
-     "8540"
-    ],
-    "alias": [
-     [
-      "m2-21136-M7265486",
-      "lw-estrella-8540"
-     ]
-    ],
-    "ubicacion": {
-     "tipo": "punto genérico (lo usan varias inmobiliarias)",
-     "lat": 6.1546044,
-     "lon": -75.63379
-    },
-    "metro": {
-     "estacion": "La Estrella",
-     "m_linea_recta": 849
-    },
-    "recorridos": null,
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "D1",
-       "m": 611
-      },
-      {
-       "nombre": "Abarrotes La 80",
-       "m": 750
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "Mall Bavaria",
-       "m": 675
-      },
-      {
-       "nombre": "Plaza 77",
-       "m": 800
-      },
-      {
-       "nombre": "Éxito",
-       "m": 807
-      },
-      {
-       "nombre": "Centro Comercial Venecia",
-       "m": 1187
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "Cis La Estrella Edificio Fuente Clara",
-       "m": 1033
-      },
-      {
-       "nombre": "IPS Comfama Sura",
-       "m": 1037
-      },
-      {
-       "nombre": "CIS Comfama La Estrella",
-       "m": 1038
-      },
-      {
-       "nombre": "Hospital La Estrella",
-       "m": 1140
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Colegio Lizardy Montoya",
-       "m": 349
-      },
-      {
-       "nombre": "Colegio Concejo Municipal de la Estrella",
-       "m": 744
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Parque Pitriza",
-       "m": 335
-      }
-     ],
-     "paraderos": 0,
-     "carcel": null,
-     "nombres_cercanos": [],
-     "quebradas": [
-      {
-       "nombre": "Quebrada La Llorona",
-       "m": 289
-      }
-     ]
-    },
-    "barrio_ficha": null,
-    "hist": [
-     [
-      "2026-11-30",
-      1800000
-     ]
-    ],
-    "fecha": "2026-12-02T04:18-05:00",
-    "alertas": [
-     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta."
-    ]
-   }
-  },
-  "m2-21136-M7236473": {
-   "huella": "m2-21136-M7236473|1000000",
-   "exp": {
-    "ids": [
-     "m2-21136-M7236473"
-    ],
-    "precio": 1000000,
+    "precio": 1200000,
     "hab": 2,
-    "banos": 1,
+    "banos": null,
     "area": 38,
-    "estrato": 2,
-    "municipio": "La Estrella",
+    "estrato": null,
+    "municipio": "Sabaneta",
     "barrio_portal": null,
     "v": 6,
     "barrio": null,
-    "sector": {
-     "nombre": "La Bermejala",
-     "via": null,
-     "referencias": [],
-     "quebradas": [],
-     "celda": null
-    },
-    "sector_en_texto": "La Bermejala",
-    "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
-    "conjunto": null,
-    "conjunto_origen": null,
-    "disponible": true,
-    "publicado": null,
-    "modificado": null,
-    "en_pagina_desde": "2026-11-26",
-    "video": true,
-    "videos": [
-     "https://youtu.be/UgOLEaujrZw"
-    ],
-    "tour": null,
-    "versiones": [
-     {
-      "fuente": "Metrocuadrado",
-      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-2-habitaciones-1-banos/21136-M7236473",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria",
-      "tel": null
-     }
-    ],
-    "rasgos": {
-     "porteria": false,
-     "vigilancia": false,
-     "unidad_cerrada": false,
-     "en_casa": false,
-     "ascensor": false,
-     "piscina": false,
-     "parqueadero": false,
-     "loma": false,
-     "dice_venta": false
-    },
-    "desc": "Acerca de este inmueble Apartamento en Arriendo – Sector La Bermejala, Vía a La Tablaza, La Estrella Piso 3 Empalme Apartamento de 38 m², ubicado en el sector La Bermejala , vía a La Tablaza, en La Estrella. Se encuentra en un tercer piso interno, en una zona residencial tranquila y con fácil acceso a comercio, transporte público y servicios esenciales. Cuenta con sala comedor, cocina integral que funciona con pipeta de gas, 2 habitaciones con clóset, 1 baño y zona de ropas, ofreciendo espacios cómodos y funcionales, ideales para disfrutar en familia.Una excelente opción para quienes buscan comodidad, tranquilidad y buena ubicación. Nota Disponible para empalme. Se permite máximo una mascota",
-    "codigos": [
-     "21136",
-     "8052"
-    ],
-    "alias": [
-     [
-      "m2-21136-M7236473",
-      "lw-estrella-8052"
-     ]
-    ],
-    "ubicacion": {
-     "tipo": "punto genérico (lo usan varias inmobiliarias)",
-     "lat": 6.1337595,
-     "lon": -75.637764
-    },
-    "metro": {
-     "estacion": "La Estrella",
-     "m_linea_recta": 2463
-    },
-    "recorridos": null,
-    "cerca": {
-     "supermercados": [
-      {
-       "nombre": "D1",
-       "m": 404
-      }
-     ],
-     "centros_comerciales": [],
-     "salud": [],
-     "colegios": [
-      {
-       "nombre": "La Inmaculada",
-       "m": 270
-      },
-      {
-       "nombre": "Colegio Canadiense",
-       "m": 522
-      },
-      {
-       "nombre": "Colegio Gimn Cantabria",
-       "m": 735
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Coliseo",
-       "m": 568
-      }
-     ],
-     "paraderos": 0,
-     "carcel": null,
-     "nombres_cercanos": [],
-     "quebradas": []
-    },
-    "barrio_ficha": null,
-    "hist": [
-     [
-      "2026-11-26",
-      1000000
-     ]
-    ],
-    "fecha": "2026-12-02T04:18-05:00",
-    "alertas": [
-     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
-    ]
-   }
-  },
-  "rt-p591d09": {
-   "huella": "rt-p591d09|sfm-survivienda-4713|1920000",
-   "exp": {
-    "ids": [
-     "sfm-survivienda-4713",
-     "rt-p591d09"
-    ],
-    "precio": 1920000,
-    "hab": 3,
-    "banos": 1,
-    "area": 70,
-    "estrato": 3,
-    "municipio": "Itagüí",
-    "barrio_portal": "Santa María la Nueva",
-    "v": 6,
-    "barrio": "Santa María",
     "sector": {
      "nombre": null,
      "via": null,
@@ -612758,24 +611359,14 @@
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
-    "disponible": true,
+    "disponible": null,
     "publicado": null,
     "modificado": null,
-    "en_pagina_desde": "2026-11-14",
+    "en_pagina_desde": "2026-12-02",
     "video": null,
     "videos": [],
     "tour": null,
-    "versiones": [
-     {
-      "fuente": "Survivienda",
-      "url": "https://www.survivienda.com/inmueble/4713",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Survivienda",
-      "tel": "6044489240"
-     }
-    ],
+    "versiones": [],
     "rasgos": {
      "porteria": false,
      "vigilancia": false,
@@ -612791,13 +611382,1234 @@
     "codigos": [],
     "alias": [],
     "ubicacion": {
-     "tipo": "sin",
-     "lat": null,
-     "lon": null
+     "tipo": "punto general del barrio",
+     "lat": 6.15153,
+     "lon": -75.61537
     },
-    "metro": null,
+    "metro": {
+     "estacion": "Sabaneta",
+     "m_linea_recta": 696
+    },
     "recorridos": null,
-    "cerca": null,
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "Merkepaisa Sabaneta",
+       "m": 108
+      },
+      {
+       "nombre": "Mundo Huevo Sabaneta",
+       "m": 284
+      },
+      {
+       "nombre": "Justo Bueno",
+       "m": 408
+      },
+      {
+       "nombre": "Mercadería Justo & Bueno",
+       "m": 492
+      },
+      {
+       "nombre": "D1",
+       "m": 573
+      }
+     ],
+     "centros_comerciales": [
+      {
+       "nombre": "Centro Comercial Sabaneta Plaza",
+       "m": 69
+      },
+      {
+       "nombre": "Centro Comercial Aves Maria",
+       "m": 347
+      },
+      {
+       "nombre": "Éxito",
+       "m": 364
+      },
+      {
+       "nombre": "Mall Zona Sur",
+       "m": 798
+      },
+      {
+       "nombre": "FÁBRICAS UNIDAS",
+       "m": 1257
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "Centro Especializado Sabana",
+       "m": 697
+      },
+      {
+       "nombre": "Hospital Venancio Díaz Díaz",
+       "m": 813
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Centro Educativo Cent Inf Cariñositos",
+       "m": 65
+      },
+      {
+       "nombre": "Unidad Educativa Del Sur Las Orugas",
+       "m": 158
+      },
+      {
+       "nombre": "Secretaria de Educacion",
+       "m": 204
+      },
+      {
+       "nombre": "Colegio Padre Ramón Arcila Ramirez",
+       "m": 247
+      },
+      {
+       "nombre": "Jardin Infantil Mis Pequeños Imaginarios Sas",
+       "m": 267
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque Principal Sabaneta",
+       "m": 8
+      },
+      {
+       "nombre": "Parque Sabaneta",
+       "m": 9
+      },
+      {
+       "nombre": "Plazoleta Central Inteligente",
+       "m": 105
+      },
+      {
+       "nombre": "Parque Erato Aves Maria",
+       "m": 315
+      },
+      {
+       "nombre": "Parque de los 4 elementos",
+       "m": 331
+      }
+     ],
+     "paraderos": 1,
+     "carcel": null,
+     "nombres_cercanos": [],
+     "quebradas": []
+    },
+    "barrio_ficha": null,
+    "hist": [
+     [
+      "2026-12-02",
+      1200000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+    ]
+   }
+  },
+  "dm-905722": {
+   "huella": "dm-905722|1800000",
+   "exp": {
+    "ids": [
+     "dm-905722"
+    ],
+    "precio": 1800000,
+    "hab": 1,
+    "banos": 1,
+    "area": 36,
+    "estrato": null,
+    "municipio": "Sabaneta",
+    "barrio_portal": "Restrepo Naranjo",
+    "v": 6,
+    "barrio": "San Isidro",
+    "sector": {
+     "nombre": null,
+     "via": "Calle 64 Sur",
+     "referencias": [
+      "Parque Restrepo Naranjo (74 m)",
+      "D1 (87 m)",
+      "Parque Celeste (148 m)"
+     ],
+     "quebradas": [],
+     "celda": "6.156,-75.612"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": "San Isidro",
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/36m2-apartaestudio-sabaneta-restrepo-naranjo",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": false,
+     "parqueadero": false,
+     "loma": true,
+     "dice_venta": false
+    },
+    "desc": "Descripción 36 m² Apartaestudio en Arriendo SabanetaDescubre la comodidad de vivir en este acogedor apartaestudio ubicado en Sabaneta, ideal para personas solteras o parejas que buscan un espacio moderno, funcional y con excelente ubicación.Con un área de 36 m², cuenta con habitación independiente, cocina integral, zona de ropas y balcón privado, ofreciendo ambientes cómodos y bien distribuidos para disfrutar de privacidad y tranquilidad.Su ubicación permite acceder fácilmente a tiendas, restaurantes, establecimientos comerciales y rutas de transporte público, facilitando la movilidad y las actividades del día a día.Disponibilidad: 13 de enero.Una excelente opción para quienes buscan comodid",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "exacta",
+     "lat": 6.1543273,
+     "lon": -75.6117464,
+     "osm": {
+      "barrio": "San Isidro",
+      "via": "Calle 64 Sur",
+      "municipio": "Sabaneta"
+     }
+    },
+    "metro": {
+     "estacion": "Sabaneta",
+     "m_linea_recta": 616
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 0.6,
+      "pie_km": 1.1,
+      "pie_min": 14,
+      "carro_km": 1.2,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 1.1,
+      "pie_km": 1.8,
+      "pie_min": 24,
+      "carro_km": 3.4,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Parque principal de Sabaneta",
+      "linea_recta_km": 0.5,
+      "pie_km": 0.5,
+      "pie_min": 7,
+      "carro_km": 0.5,
+      "carro_min": 1
+     },
+     {
+      "lugar": "Centro Comercial Sabaneta Plaza",
+      "linea_recta_km": 0.5,
+      "pie_km": 0.5,
+      "pie_min": 7,
+      "carro_km": 0.5,
+      "carro_min": 1
+     },
+     {
+      "lugar": "Hospital Venancio Díaz Díaz",
+      "linea_recta_km": 1.3,
+      "pie_km": 1.5,
+      "pie_min": 20,
+      "carro_km": 2.4,
+      "carro_min": 5
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 11.8,
+      "carro_km": 12.9,
+      "carro_min": 16
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 7.4,
+      "carro_km": 8.6,
+      "carro_min": 10
+     }
+    ],
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "D1",
+       "m": 87
+      },
+      {
+       "nombre": "Autoservicio Alcantara",
+       "m": 192
+      },
+      {
+       "nombre": "Justo Bueno",
+       "m": 268
+      },
+      {
+       "nombre": "MerkaTodo",
+       "m": 338
+      },
+      {
+       "nombre": "Tienda Donde Clara",
+       "m": 416
+      }
+     ],
+     "centros_comerciales": [
+      {
+       "nombre": "Centro Comercial Sabaneta Plaza",
+       "m": 512
+      },
+      {
+       "nombre": "Centro Comercial Aves Maria",
+       "m": 846
+      },
+      {
+       "nombre": "Éxito",
+       "m": 870
+      },
+      {
+       "nombre": "FÁBRICAS UNIDAS",
+       "m": 987
+      },
+      {
+       "nombre": "Flamingo",
+       "m": 1030
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "Centro Especializado Sabana",
+       "m": 490
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Centro Educativo Mi Pequeño Mundo",
+       "m": 188
+      },
+      {
+       "nombre": "Jardin Infantil Corazoncitos Felices",
+       "m": 236
+      },
+      {
+       "nombre": "Jardin Infantil Mis Pequeños Imaginarios Sas",
+       "m": 240
+      },
+      {
+       "nombre": "C I Nanas Sabaneat Sas",
+       "m": 261
+      },
+      {
+       "nombre": "Institución Educativa Adelaida Correa Estrada",
+       "m": 294
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque Restrepo Naranjo",
+       "m": 74
+      },
+      {
+       "nombre": "Parque Celeste",
+       "m": 148
+      },
+      {
+       "nombre": "Parque de los 4 elementos",
+       "m": 194
+      },
+      {
+       "nombre": "Las Aliadas",
+       "m": 218
+      },
+      {
+       "nombre": "Parque Lila",
+       "m": 330
+      }
+     ],
+     "paraderos": 1,
+     "carcel": null,
+     "nombres_cercanos": [],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "San Isidro",
+     "seguridad": "media",
+     "recomendacion": "con precaución",
+     "terreno": "lomas fuertes",
+     "razon": "Riesgo de deslizamiento documentado, lejanía de servicios y un operativo antidrogas en el barrio.",
+     "negativos": [
+      "Tragedia por deslizamiento y creciente en mayo 2025 (5 muertos)",
+      "Riesgo geotécnico en lluvias",
+      "Lejos del metro y con poco transporte",
+      "Operativo contra microtráfico de El Trianón en el barrio"
+     ],
+     "positivos": [
+      "Entorno rural y verde",
+      "Vistas y clima fresco",
+      "Arriendos posiblemente más bajos"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-02",
+      1800000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "El portal dice barrio «Restrepo Naranjo», pero el pin cae en el barrio «San Isidro».",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+    ]
+   }
+  },
+  "dm-906323": {
+   "huella": "dm-906323|1900000",
+   "exp": {
+    "ids": [
+     "dm-906323"
+    ],
+    "precio": 1900000,
+    "hab": 3,
+    "banos": 2,
+    "area": 60,
+    "estrato": null,
+    "municipio": "Sabaneta",
+    "barrio_portal": "Vereda San José",
+    "v": 6,
+    "barrio": "Cañaveralejo",
+    "sector": {
+     "nombre": null,
+     "via": "Calle 78 Sur",
+     "referencias": [],
+     "quebradas": [],
+     "celda": "6.136,-75.620"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": "Cañaveralejo",
+    "conjunto": "Aires del Bosque",
+    "conjunto_origen": "mapa (a menos de 90 m del pin)",
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/apartamento-en-sabaneta-sector-san-jose-20",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": true,
+     "vigilancia": true,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": true,
+     "parqueadero": false,
+     "loma": true,
+     "dice_venta": false
+    },
+    "desc": "Descripción Apartamento para alquiler en loma de san jose cuenta con: tres habitaciones, dos baños, salon comedor, balcon, red de gas, calentador, cocina integral transporte integrado del metro pasa al frente de la unidad.Vigilancia 24 horas piscina, gimnasio, salon social, cancha, juegos infantiles etc ASESOR : EDWIN MONSALVE [contacto: usa el botón] Leer más Características y amenidades elevator Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 60 m² Habitaciones 3 Baños 2 Año de construcción 2021 Precio por m² $ 31.667 Zona Vereda san jose ID de propiedad # 906323 Ubicación Vereda san jose Sabaneta, Departamento de Antioquia Coordenadas: 6.134310 , -75.61",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "de la ficha",
+     "lat": 6.1343096,
+     "lon": -75.6192697,
+     "osm": {
+      "barrio": "Cañaveralejo",
+      "via": "Calle 78 Sur",
+      "municipio": "Sabaneta"
+     }
+    },
+    "metro": {
+     "estacion": "La Estrella",
+     "m_linea_recta": 2197
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro La Estrella",
+      "linea_recta_km": 2.2,
+      "pie_km": 2.6,
+      "pie_min": 34,
+      "carro_km": 5.4,
+      "carro_min": 9
+     },
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 2.6,
+      "pie_km": 3.1,
+      "pie_min": 41,
+      "carro_km": 3.3,
+      "carro_min": 7
+     },
+     {
+      "lugar": "Parque principal de Sabaneta",
+      "linea_recta_km": 2.0,
+      "pie_km": 2.3,
+      "pie_min": 31,
+      "carro_km": 2.6,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Mall Zona Sur",
+      "linea_recta_km": 1.3,
+      "pie_km": 1.4,
+      "pie_min": 18,
+      "carro_km": 1.4,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Hospital Venancio Díaz Díaz",
+      "linea_recta_km": 1.5,
+      "pie_km": 1.8,
+      "pie_min": 24,
+      "carro_km": 3.5,
+      "carro_min": 7
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 14.1,
+      "carro_km": 15.8,
+      "carro_min": 21
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 9.8,
+      "carro_km": 11.2,
+      "carro_min": 15
+     }
+    ],
+    "cerca": {
+     "supermercados": [],
+     "centros_comerciales": [
+      {
+       "nombre": "Mall Zona Sur",
+       "m": 1264
+      }
+     ],
+     "salud": [],
+     "colegios": [
+      {
+       "nombre": "Centro Educativo Jardín de Los Niños",
+       "m": 702
+      },
+      {
+       "nombre": "Pompitas de Color Jardín Inf",
+       "m": 703
+      }
+     ],
+     "parques": [],
+     "paraderos": 0,
+     "carcel": null,
+     "nombres_cercanos": [
+      "Aires del Bosque",
+      "Aires del Campo",
+      "T-Razzo"
+     ],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "Cañaveralejo",
+     "seguridad": "media-alta",
+     "recomendacion": "recomendado",
+     "terreno": "ondulado",
+     "razon": "Sector residencial estrato 4 sin noticias negativas y con acceso razonable a servicios, aunque conviene verificar en persona por la poca información.",
+     "negativos": [
+      "Información casi solo de anuncios inmobiliarios",
+      "Construcción y tráfico en horas pico",
+      "Partes en ladera"
+     ],
+     "positivos": [
+      "Zona residencial estrato 4 con mucha oferta de apartamentos nuevos",
+      "Cerca de comercio, supermercados y vías principales del sur",
+      "Hospital del Sur a ~1 km según anuncios"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-02",
+      1900000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
+     "Al Metro La Estrella son 34 min a pie (2.6 km): toca bus o carro."
+    ]
+   },
+   "opinion": {
+    "id": "dm-906323",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Apartamento en unidad cerrada con vigilancia 24h, piscina y excelente transporte en la puerta.",
+    "resumen": "Se ajusta perfectamente a las prioridades: portería y vigilancia, 3 habitaciones, 2 baños y presupuesto de $1.900.000 (ligeramente por encima de los 1.7M ideales, pero muy completo).",
+    "a_favor": [
+     "Vigilancia 24 horas y portería",
+     "Piscina, gimnasio y zonas infantiles",
+     "Ruta integrada pasa al frente de la unidad"
+    ],
+    "en_contra": [
+     "Precio ligeramente superior al límite base de 1.7 millones",
+     "Ubicación en loma"
+    ],
+    "preguntar": [
+     "¿El canon de $1.900.000 incluye la administración?",
+     "¿El apartamento incluye parqueadero privado?",
+     "¿Cómo es la frecuencia real de la ruta integrada frente a la unidad?"
+    ],
+    "transporte": "Rutas de bus integradas al metro pasan directamente frente a la unidad, facilitando la conexión con la red férrea.",
+    "fecha": "2026-12-02T07:00-05:00"
+   }
+  },
+  "dm-906385": {
+   "huella": "dm-906385|2000000",
+   "exp": {
+    "ids": [
+     "dm-906385"
+    ],
+    "precio": 2000000,
+    "hab": 3,
+    "banos": 2,
+    "area": 60,
+    "estrato": null,
+    "municipio": "Sabaneta",
+    "barrio_portal": "Vereda San José",
+    "v": 6,
+    "barrio": "Cañaveralejo",
+    "sector": {
+     "nombre": null,
+     "via": "Calle 78 Sur",
+     "referencias": [],
+     "quebradas": [],
+     "celda": "6.136,-75.620"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": "Cañaveralejo",
+    "conjunto": "Aires del Bosque",
+    "conjunto_origen": "mapa (a menos de 90 m del pin)",
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/apartamento-en-sabaneta-sector-san-jose-21",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": true,
+     "vigilancia": true,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": true,
+     "parqueadero": true,
+     "loma": true,
+     "dice_venta": false
+    },
+    "desc": "Descripción HERMOSO APTO PARA ALQUILER EN SABANETA EN EL SECTOR DE LA LOMA DE SAN JOSE, CUENTA CON : 3 HABITACIONES , DOS BAÑOS , SALON COMEDOR , BALCON , RED DE GAS , PARQUEADERO PRIVADO , 60 MTS ETC .UNIDAD CON : VIGILANCIA LAS 24 HORAS ,PISCINA CLIMATIZADA ,SALON SOCIAL , CANCHA ,JUEGOS INFANTILES , ETCASESOR EDWIN MONSALVE [contacto: usa el botón] Leer más Características y amenidades elevator Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 60 m² Habitaciones 3 Baños 2 Estacionamientos 1 Año de construcción 2024 Precio por m² $ 33.333 Zona Vereda san jose ID de propiedad # 906385 Ubicación Vereda san jose Sabaneta, Departamento de Antioquia Coordenadas",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "de la ficha",
+     "lat": 6.1343096,
+     "lon": -75.6192697,
+     "osm": {
+      "barrio": "Cañaveralejo",
+      "via": "Calle 78 Sur",
+      "municipio": "Sabaneta"
+     }
+    },
+    "metro": {
+     "estacion": "La Estrella",
+     "m_linea_recta": 2197
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro La Estrella",
+      "linea_recta_km": 2.2,
+      "pie_km": 2.6,
+      "pie_min": 34,
+      "carro_km": 5.4,
+      "carro_min": 9
+     },
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 2.6,
+      "pie_km": 3.1,
+      "pie_min": 41,
+      "carro_km": 3.3,
+      "carro_min": 7
+     },
+     {
+      "lugar": "Parque principal de Sabaneta",
+      "linea_recta_km": 2.0,
+      "pie_km": 2.3,
+      "pie_min": 31,
+      "carro_km": 2.6,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Mall Zona Sur",
+      "linea_recta_km": 1.3,
+      "pie_km": 1.4,
+      "pie_min": 18,
+      "carro_km": 1.4,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Hospital Venancio Díaz Díaz",
+      "linea_recta_km": 1.5,
+      "pie_km": 1.8,
+      "pie_min": 24,
+      "carro_km": 3.5,
+      "carro_min": 7
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 14.1,
+      "carro_km": 15.8,
+      "carro_min": 21
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 9.8,
+      "carro_km": 11.2,
+      "carro_min": 15
+     }
+    ],
+    "cerca": {
+     "supermercados": [],
+     "centros_comerciales": [
+      {
+       "nombre": "Mall Zona Sur",
+       "m": 1264
+      }
+     ],
+     "salud": [],
+     "colegios": [
+      {
+       "nombre": "Centro Educativo Jardín de Los Niños",
+       "m": 702
+      },
+      {
+       "nombre": "Pompitas de Color Jardín Inf",
+       "m": 703
+      }
+     ],
+     "parques": [],
+     "paraderos": 0,
+     "carcel": null,
+     "nombres_cercanos": [
+      "Aires del Bosque",
+      "Aires del Campo",
+      "T-Razzo"
+     ],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "Cañaveralejo",
+     "seguridad": "media-alta",
+     "recomendacion": "recomendado",
+     "terreno": "ondulado",
+     "razon": "Sector residencial estrato 4 sin noticias negativas y con acceso razonable a servicios, aunque conviene verificar en persona por la poca información.",
+     "negativos": [
+      "Información casi solo de anuncios inmobiliarios",
+      "Construcción y tráfico en horas pico",
+      "Partes en ladera"
+     ],
+     "positivos": [
+      "Zona residencial estrato 4 con mucha oferta de apartamentos nuevos",
+      "Cerca de comercio, supermercados y vías principales del sur",
+      "Hospital del Sur a ~1 km según anuncios"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-02",
+      2000000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
+     "Al Metro La Estrella son 34 min a pie (2.6 km): toca bus o carro."
+    ]
+   }
+  },
+  "dm-906908": {
+   "huella": "dm-906908|fr-194689412|2000000",
+   "exp": {
+    "ids": [
+     "fr-194689412",
+     "dm-906908"
+    ],
+    "precio": 2000000,
+    "hab": 2,
+    "banos": 1,
+    "area": 45,
+    "estrato": 3,
+    "municipio": "Sabaneta",
+    "barrio_portal": "Restrepo Naranjo",
+    "v": 6,
+    "barrio": "San Isidro",
+    "sector": {
+     "nombre": null,
+     "via": "Carrera 44A",
+     "referencias": [
+      "D1 (58 m)",
+      "Parque Celeste (87 m)",
+      "Parque Restrepo Naranjo (153 m)"
+     ],
+     "quebradas": [],
+     "celda": "6.156,-75.612"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": "San Isidro",
+    "conjunto": "Edifico San Telmo",
+    "conjunto_origen": "mapa (a menos de 90 m del pin)",
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-01",
+    "video": false,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Fincaraíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-restrepo-naranjo-sabaneta/194689412",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-01",
+      "anunciante": "NURENT",
+      "tel": null
+     },
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/45m2-apartamento-en-restrepo-naranjo-sabaneta",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": true,
+     "piscina": false,
+     "parqueadero": false,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Descripción 45 m² Apartamento en Arriendo – Restrepo Naranjo, SabanetaEste cómodo apartamento se encuentra ubicado en el sector de Restrepo Naranjo, Sabaneta, una zona residencial tranquila, con fácil acceso al transporte público y cercanía a la estación del Metro. Su ubicación estratégica permite una excelente conexión con las avenidas Las Vegas y El Poblado.Con un área de 45 m², ubicado en el piso 4, cuenta con 2 habitaciones con clóset, sala comedor, balcón, cocina integral y baño cabinado. Se destaca por sus acabados modernos, buena iluminación natural y una distribución funcional que permite aprovechar cada espacio.Características del edificio:Ascensor.Shut de basuras.Tres apartamentos ",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "exacta",
+     "lat": 6.1553776,
+     "lon": -75.6111841,
+     "osm": {
+      "barrio": "San Isidro",
+      "via": "Carrera 44A",
+      "municipio": "Sabaneta"
+     }
+    },
+    "metro": {
+     "estacion": "Sabaneta",
+     "m_linea_recta": 607
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 0.7,
+      "pie_km": 1.1,
+      "pie_min": 15,
+      "carro_km": 1.3,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 1.0,
+      "pie_km": 1.6,
+      "pie_min": 22,
+      "carro_km": 3.5,
+      "carro_min": 7
+     },
+     {
+      "lugar": "Parque principal de Sabaneta",
+      "linea_recta_km": 0.6,
+      "pie_km": 0.6,
+      "pie_min": 8,
+      "carro_km": 0.6,
+      "carro_min": 2
+     },
+     {
+      "lugar": "Centro Comercial Sabaneta Plaza",
+      "linea_recta_km": 0.6,
+      "pie_km": 0.7,
+      "pie_min": 9,
+      "carro_km": 0.7,
+      "carro_min": 2
+     },
+     {
+      "lugar": "Hospital Venancio Díaz Díaz",
+      "linea_recta_km": 1.4,
+      "pie_km": 1.6,
+      "pie_min": 22,
+      "carro_km": 2.5,
+      "carro_min": 5
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 11.7,
+      "carro_km": 13.0,
+      "carro_min": 16
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 7.3,
+      "carro_km": 8.7,
+      "carro_min": 10
+     }
+    ],
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "D1",
+       "m": 58
+      },
+      {
+       "nombre": "Autoservicio Alcantara",
+       "m": 232
+      },
+      {
+       "nombre": "MerkaTodo",
+       "m": 273
+      },
+      {
+       "nombre": "Tienda Donde Clara",
+       "m": 331
+      },
+      {
+       "nombre": "Justo Bueno",
+       "m": 389
+      }
+     ],
+     "centros_comerciales": [
+      {
+       "nombre": "Centro Comercial Sabaneta Plaza",
+       "m": 628
+      },
+      {
+       "nombre": "FÁBRICAS UNIDAS",
+       "m": 899
+      },
+      {
+       "nombre": "Flamingo",
+       "m": 911
+      },
+      {
+       "nombre": "Centro Comercial Outlet Mayorca Etapa I",
+       "m": 930
+      },
+      {
+       "nombre": "Centro Comercial Outlet Mayorca Etapa II",
+       "m": 930
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "Centro Especializado Sabana",
+       "m": 456
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Centro Educativo Mi Pequeño Mundo",
+       "m": 238
+      },
+      {
+       "nombre": "Jardin Infantil Corazoncitos Felices",
+       "m": 307
+      },
+      {
+       "nombre": "C I Nanas Sabaneat Sas",
+       "m": 350
+      },
+      {
+       "nombre": "Jardin Infantil Mis Pequeños Imaginarios Sas",
+       "m": 363
+      },
+      {
+       "nombre": "Centro Educativo Cantos y Sonrisas Kids",
+       "m": 397
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque Celeste",
+       "m": 87
+      },
+      {
+       "nombre": "Parque Restrepo Naranjo",
+       "m": 153
+      },
+      {
+       "nombre": "Parque Lila",
+       "m": 213
+      },
+      {
+       "nombre": "Las Aliadas",
+       "m": 283
+      },
+      {
+       "nombre": "Parque de los 4 elementos",
+       "m": 326
+      }
+     ],
+     "paraderos": 1,
+     "carcel": null,
+     "nombres_cercanos": [
+      "Edifico San Telmo",
+      "Mayorca Flats"
+     ],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "San Isidro",
+     "seguridad": "media",
+     "recomendacion": "con precaución",
+     "terreno": "lomas fuertes",
+     "razon": "Riesgo de deslizamiento documentado, lejanía de servicios y un operativo antidrogas en el barrio.",
+     "negativos": [
+      "Tragedia por deslizamiento y creciente en mayo 2025 (5 muertos)",
+      "Riesgo geotécnico en lluvias",
+      "Lejos del metro y con poco transporte",
+      "Operativo contra microtráfico de El Trianón en el barrio"
+     ],
+     "positivos": [
+      "Entorno rural y verde",
+      "Vistas y clima fresco",
+      "Arriendos posiblemente más bajos"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-01",
+      2000000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "El portal dice barrio «Restrepo Naranjo», pero el pin cae en el barrio «San Isidro».",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+    ]
+   }
+  },
+  "dm-905721": {
+   "huella": "dm-905721|1300000",
+   "exp": {
+    "ids": [
+     "dm-905721"
+    ],
+    "precio": 1300000,
+    "hab": null,
+    "banos": 1,
+    "area": 16,
+    "estrato": null,
+    "municipio": "Itagüí",
+    "barrio_portal": "Santa María",
+    "v": 6,
+    "barrio": "Santa María",
+    "sector": {
+     "nombre": null,
+     "via": null,
+     "referencias": [],
+     "quebradas": [],
+     "celda": null
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": null,
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/apartaestudio-para-renta-itagui-santa-maria-1",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": false,
+     "parqueadero": false,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Descripción Aptartaestudio para Renta en itagui Santa Maria, 16mts2, closet, cocina integral, baño, para estrenar, cerca al centro de la moda, buen sistema de transporte, excelente ubicacion. Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 16 m² Baños 1 Precio por m² $ 81.250 Zona Santa Maria ID de propiedad # 905721 Ubicación Santa Maria Itagüí, Departamento de Antioquia Coordenadas: 6.188342 , -75.594916 Cómo llegar Hablar con el anunciante S STAR GROUP Teléfono WhatsApp Contactar Pregúntale a la IA sobre esta propiedad ChatGPT Gemini Grok 0 visitas 1 de diciembre de 2026 Publicado hoy · actualizado hoy Favorito Copiar Enviar Compartir Twitter Cuídate de",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "punto genérico (lo usan varias inmobiliarias)",
+     "lat": 6.1883424,
+     "lon": -75.5949165
+    },
+    "metro": {
+     "estacion": "Ayurá",
+     "m_linea_recta": 1009
+    },
+    "recorridos": null,
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "Olimpica",
+       "m": 249
+      },
+      {
+       "nombre": "Central Mayorista",
+       "m": 465
+      },
+      {
+       "nombre": "minimercado",
+       "m": 482
+      },
+      {
+       "nombre": "D1 El Carmelo",
+       "m": 493
+      },
+      {
+       "nombre": "Supermercado Maxioferta Sede Mayorista",
+       "m": 612
+      }
+     ],
+     "centros_comerciales": [
+      {
+       "nombre": "Centro comercial la torre",
+       "m": 159
+      },
+      {
+       "nombre": "La Torre",
+       "m": 197
+      },
+      {
+       "nombre": "Super centro de la moda",
+       "m": 207
+      },
+      {
+       "nombre": "Platino Plaza Centro Comercial",
+       "m": 319
+      },
+      {
+       "nombre": "Complex las Vegas",
+       "m": 1235
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "Cemev IPS Itagüí",
+       "m": 143
+      },
+      {
+       "nombre": "Hospital del sur",
+       "m": 538
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Escuela La Providencia",
+       "m": 78
+      },
+      {
+       "nombre": "Centro Educativo Nubes de Colores",
+       "m": 214
+      },
+      {
+       "nombre": "Escuela Arnulfo Florez Zuleta",
+       "m": 382
+      },
+      {
+       "nombre": "Institución Educativa Oreste Síndici",
+       "m": 448
+      },
+      {
+       "nombre": "Preescolar Cent de Dificultades Coquito",
+       "m": 533
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque Las Chimeneas",
+       "m": 509
+      },
+      {
+       "nombre": "zona verde viviendas",
+       "m": 516
+      },
+      {
+       "nombre": "parque de viviendas",
+       "m": 520
+      },
+      {
+       "nombre": "parque el porvenir",
+       "m": 755
+      }
+     ],
+     "paraderos": 0,
+     "carcel": null,
+     "nombres_cercanos": [],
+     "quebradas": []
+    },
     "barrio_ficha": {
      "nombre": "Santa María",
      "seguridad": "media",
@@ -612817,13 +612629,808 @@
     },
     "hist": [
      [
-      "2026-11-24",
-      1920000
+      "2026-12-02",
+      1300000
      ]
     ],
-    "fecha": "2026-12-02T04:18-05:00",
+    "fecha": "2026-12-02T06:57-05:00",
     "alertas": [
+     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+    ]
+   }
+  },
+  "dm-906826": {
+   "huella": "dm-906826|1800000",
+   "exp": {
+    "ids": [
+     "dm-906826"
+    ],
+    "precio": 1800000,
+    "hab": 3,
+    "banos": 1,
+    "area": 72,
+    "estrato": null,
+    "municipio": "Itagüí",
+    "barrio_portal": "Ferrara",
+    "v": 6,
+    "barrio": "Santa María",
+    "sector": {
+     "nombre": null,
+     "via": "Calle 65",
+     "referencias": [
+      "Institución Educativa Ciudad Itagüí (84 m)",
+      "Preescolar Pintando El Mañana (255 m)",
+      "Institución Educativa Carlos Enrique Cortes Herrera (299 m)"
+     ],
+     "quebradas": [],
+     "celda": "6.184,-75.604"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": null,
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/apartamento-en-arriendo-itagui-ferrara-1",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": true,
+     "ascensor": false,
+     "piscina": false,
+     "parqueadero": true,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Descripción Apartamento en arriendo Itagüí es un segundo piso con sala comedor cocina red de gas zona de ropas tres habitaciones un solo baño escalas descansadas es en edificio cerca al sena de calatrava rutas de transporte a una cuadra colegios Iglesias de viva envigado está a 10 minutos un poco más arriba del Parque del artista no cuenta con parqueadero para carro en la parte de abajo puedes ubicar solo una moto Leer más Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 72 m² Habitaciones 3 Baños 1 Año de construcción 1992 Precio por m² $ 25.000 Zona Ferrara ID de propiedad # 906826 Ubicación Ferrara Itagüí, Departamento de Antioquia Coordenadas: 6.182130 ",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "de la ficha",
+     "lat": 6.1821295,
+     "lon": -75.6050207,
+     "osm": {
+      "barrio": "Santa María",
+      "via": "Calle 65",
+      "municipio": "Itagüí"
+     }
+    },
+    "metro": {
+     "estacion": "Envigado",
+     "m_linea_recta": 1207
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro Envigado",
+      "linea_recta_km": 1.2,
+      "pie_km": 1.6,
+      "pie_min": 22,
+      "carro_km": 2.9,
+      "carro_min": 5
+     },
+     {
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 2.1,
+      "pie_km": 2.8,
+      "pie_min": 38,
+      "carro_km": 3.3,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Parque principal de Itagüí",
+      "linea_recta_km": 1.1,
+      "pie_km": 1.5,
+      "pie_min": 20,
+      "carro_km": 1.7,
+      "carro_min": 4
+     },
+     {
+      "lugar": "Centro Comercial Itagüí",
+      "linea_recta_km": 1.1,
+      "pie_km": 1.3,
+      "pie_min": 18,
+      "carro_km": 1.4,
+      "carro_min": 4
+     },
+     {
+      "lugar": "Hospital del sur",
+      "linea_recta_km": 0.9,
+      "pie_km": 1.1,
+      "pie_min": 15,
+      "carro_km": 1.2,
+      "carro_min": 4
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 8.7,
+      "carro_km": 11.6,
+      "carro_min": 14
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 4.5,
+      "carro_km": 7.0,
+      "carro_min": 8
+     }
+    ],
+    "cerca": {
+     "supermercados": [],
+     "centros_comerciales": [
+      {
+       "nombre": "Platino Plaza Centro Comercial",
+       "m": 1041
+      },
+      {
+       "nombre": "Centro Comercial Itagüí",
+       "m": 1109
+      },
+      {
+       "nombre": "Mall Itagüí",
+       "m": 1165
+      },
+      {
+       "nombre": "La Torre",
+       "m": 1186
+      },
+      {
+       "nombre": "Centro comercial la torre",
+       "m": 1206
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "CIS Comfama Itagüí",
+       "m": 815
+      },
+      {
+       "nombre": "Hospital del sur",
+       "m": 816
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Institución Educativa Ciudad Itagüí",
+       "m": 84
+      },
+      {
+       "nombre": "Preescolar Pintando El Mañana",
+       "m": 255
+      },
+      {
+       "nombre": "Institución Educativa Carlos Enrique Cortes Herrera",
+       "m": 299
+      },
+      {
+       "nombre": "Escuela Urbano El Tablazo",
+       "m": 356
+      },
+      {
+       "nombre": "Centro Educativo Campestre Tilintilan",
+       "m": 377
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque del Artista",
+       "m": 471
+      },
+      {
+       "nombre": "Parque Simón Bolivar",
+       "m": 786
+      }
+     ],
+     "paraderos": 0,
+     "carcel": null,
+     "nombres_cercanos": [],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "Santa María",
+     "seguridad": "media",
+     "recomendacion": "con precaución",
+     "terreno": "plano",
+     "razon": "Bien ubicado y económico, pero en 2026 hubo homicidios ligados a bandas y hay riesgo documentado de inundación cerca de la quebrada. Conviene evitar los edificios a orillas de la Doña María.",
+     "negativos": [
+      "En 2026 hubo homicidios en el barrio: un venezolano asesinado el 13 de junio y otro hombre baleado dentro de una vivienda. El Colombiano relaciona los hechos en Santa María y El Rosario con la disputa de El Ajizal",
+      "En mayo de 2025 la quebrada Doña María se desbordó en Santa María 2 (carrera 48 entre la calle 72 y la carrera 49) y dañó vehículos",
+      "Mucha actividad comercial y de bodegas, con tráfico y ruido"
+     ],
+     "positivos": [
+      "Sector comercial con el Centro de la Moda y la Central Mayorista cerca, y transporte frecuente",
+      "Precios más contenidos que en Ditaires o Suramérica",
+      "Telemedellín lo menciona entre los barrios destacados por su desarrollo y servicios (esa lista se hizo con IA)"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-02",
+      1800000
+     ]
+    ],
+    "fecha": "2026-12-02T06:57-05:00",
+    "alertas": [
+     "Es un apartamento en una casa (no en conjunto).",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+    ]
+   }
+  },
+  "dm-905740": {
+   "huella": "dm-905740|1400000",
+   "exp": {
+    "ids": [
+     "dm-905740"
+    ],
+    "precio": 1400000,
+    "hab": 2,
+    "banos": 1,
+    "area": 60,
+    "estrato": null,
+    "municipio": "Medellín",
+    "barrio_portal": "San Antonio de Prado",
+    "v": 6,
+    "barrio": "San Antonio de Prado",
+    "sector": {
+     "nombre": null,
+     "via": "Calle 38 Sur",
+     "referencias": [
+      "supermercado maxioferta prado 3 (169 m)",
+      "supermercadoo maxioferta prado 3 (170 m)",
+      "Parque Principal San Antonio de Prado (233 m)"
+     ],
+     "quebradas": [],
+     "celda": "6.188,-75.656"
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": null,
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": true,
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-02",
+    "en_pagina_desde": "2026-12-02",
+    "video": null,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Doomos",
+      "url": "https://www.doomos.com.co/propiedad/arriendo-apartamento-san-antonio-de-prado-sector-san-lorenzo",
+      "disponible": true,
+      "publicado": "2026-12-01",
+      "modificado": "2026-12-02",
+      "anunciante": null,
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": false,
+     "parqueadero": false,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Descripción SUR BIENES ARRIENDAHermoso Apartamento en San Antonio de Prado - Sector San Lorenzo Área 60 mt2? 2 Alcobas? 2 Closets? 1 baño? Sala? Cocina sencilla? Balcon? Zona de ropas ¡Apartamento en sector central, cerca al cementerio San Lorenzo! $1.000.000Contáctame ahora para mas información.‍Sebastián Molina Muñoz[contacto: usa el botón]@sur_bienes Leer más Detalles de la propiedad Operación Arriendo Tipo de inmueble Apartamento Área total 60 m² Habitaciones 2 Baños 1 Precio por m² $ 23.333 ID de propiedad # 905740 Ubicación Medellín Medellín, Departamento de Antioquia Coordenadas: 6.187057 , -75.657129 Cómo llegar Hablar con el anunciante S Sebastián Molina Teléfono WhatsApp Contactar ",
+    "codigos": [],
+    "alias": [],
+    "ubicacion": {
+     "tipo": "exacta",
+     "lat": 6.187057,
+     "lon": -75.657129,
+     "osm": {
+      "barrio": null,
+      "via": "Calle 38 Sur",
+      "municipio": "Medellín"
+     }
+    },
+    "metro": {
+     "estacion": "La Estrella",
+     "m_linea_recta": 5111
+    },
+    "recorridos": [
+     {
+      "lugar": "Metro La Estrella",
+      "linea_recta_km": 5.1,
+      "carro_km": 7.6,
+      "carro_min": 15
+     },
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 5.6,
+      "carro_km": 8.5,
+      "carro_min": 16
+     },
+     {
+      "lugar": "Parque principal de San Antonio de Prado",
+      "linea_recta_km": 0.2,
+      "pie_km": 0.3,
+      "pie_min": 4,
+      "carro_km": 0.4,
+      "carro_min": 1
+     },
+     {
+      "lugar": "Centro Comercial Venecia",
+      "linea_recta_km": 3.4,
+      "carro_km": 4.5,
+      "carro_min": 9
+     },
+     {
+      "lugar": "Hospital La Estrella",
+      "linea_recta_km": 3.8,
+      "carro_km": 5.2,
+      "carro_min": 11
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 12.1,
+      "carro_km": 18.9,
+      "carro_min": 28
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 9.2,
+      "carro_km": 14.3,
+      "carro_min": 22
+     }
+    ],
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "supermercado maxioferta prado 3",
+       "m": 169
+      },
+      {
+       "nombre": "supermercadoo maxioferta prado 3",
+       "m": 170
+      },
+      {
+       "nombre": "maxioferta prado 1",
+       "m": 282
+      },
+      {
+       "nombre": "supermercado maxioferta prado 1",
+       "m": 284
+      },
+      {
+       "nombre": "Merque Paisa",
+       "m": 290
+      }
+     ],
+     "centros_comerciales": [],
+     "salud": [],
+     "colegios": [
+      {
+       "nombre": "Institución Educativa Manuel J Betancur",
+       "m": 301
+      },
+      {
+       "nombre": "Institución Educativa San Antonio de Prado",
+       "m": 319
+      },
+      {
+       "nombre": "Institución Educativa Manuel J. Betancur",
+       "m": 387
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque Principal San Antonio de Prado",
+       "m": 233
+      }
+     ],
+     "paraderos": 3,
+     "carcel": null,
+     "nombres_cercanos": [],
+     "quebradas": []
+    },
+    "barrio_ficha": {
+     "nombre": "San Antonio de Prado",
+     "seguridad": "media",
+     "recomendacion": "con precaución",
+     "terreno": "lomas fuertes",
+     "razon": "Es económico y sin violencia recurrente, pero el acceso es su gran problema: en enero de 2026 hubo trayectos de más de 3 horas por el cierre de una vía.",
+     "negativos": [
+      "Lejos del centro y con trancones en la vía de acceso",
+      "Crecimiento urbano acelerado y construcción ilegal",
+      "Homicidios sicariales puntuales"
+     ],
+     "positivos": [
+      "Arriendos bajos y unidades nuevas",
+      "Ambiente de pueblo",
+      "Pocos homicidios en general (el primero de 2025 fue a finales de febrero)"
+     ]
+    },
+    "hist": [
+     [
+      "2026-12-02",
+      1400000
+     ]
+    ],
+    "fecha": "2026-12-02T06:58-05:00",
+    "alertas": [
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "El Metro La Estrella queda a 7.6 km por vía: no es caminable."
+    ]
+   }
+  },
+  "m2-21136-M7261826": {
+   "huella": "m2-21136-M7261826|1800000",
+   "exp": {
+    "ids": [
+     "m2-21136-M7261826"
+    ],
+    "precio": 1800000,
+    "hab": 3,
+    "banos": 2,
+    "area": 65,
+    "estrato": 2,
+    "municipio": "Medellín",
+    "barrio_portal": "San Antonio de Prado",
+    "v": 6,
+    "barrio": "San Antonio de Prado",
+    "sector": {
+     "nombre": null,
+     "via": null,
+     "referencias": [],
+     "quebradas": [],
+     "celda": null
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": null,
+    "conjunto": "Entreprados",
+    "conjunto_origen": "anuncio",
+    "disponible": true,
+    "publicado": null,
+    "modificado": null,
+    "en_pagina_desde": "2026-11-27",
+    "video": true,
+    "videos": [
+     "https://youtu.be/EBgHBzmbJUg"
+    ],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Metrocuadrado",
+      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-medellin-san-antonio-de-prado-3-habitaciones-2-banos-1-garajes/21136-M7261826",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Inmobiliaria",
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": false,
+     "piscina": false,
+     "parqueadero": true,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Acerca de este inmueble Apartamento en Arriendo – Urbanización Entreprados, San Antonio de Prado Piso 3 Apartamento de aproximadamente 65 m², ubicado en la Urbanización Entreprados de San Antonio de Prado, en un sector residencial con fácil acceso a comercio, transporte público y servicios esenciales. Ideal para quienes buscan comodidad y espacios funcionales para disfrutar en familia.El inmueble cuenta con sala-comedor, cocina semintegral, 3 habitaciones, 2 clósets, 2 baños, balcón, zona de ropas y parqueadero privado. Nota No se paga servicio de agua. CODIGO 9769 Ver mas INMOBILIARIA LA ESTRELLA Antigüedad: Entre 0 y 5 años Barrio común: San Antonio De Prado Código: 21136-M7261826 Reportar",
+    "codigos": [
+     "21136",
+     "9769"
+    ],
+    "alias": [
+     [
+      "m2-21136-M7261826",
+      "lw-estrella-9769"
+     ]
+    ],
+    "ubicacion": {
+     "tipo": "punto genérico (lo usan varias inmobiliarias)",
+     "lat": 6.1784954,
+     "lon": -75.6503
+    },
+    "metro": {
+     "estacion": "La Estrella",
+     "m_linea_recta": 3898
+    },
+    "recorridos": null,
+    "cerca": {
+     "supermercados": [],
+     "centros_comerciales": [],
+     "salud": [
+      {
+       "nombre": "Centro de Salud del Limonar",
+       "m": 686
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Escuela Gustavo Rodas Isaza",
+       "m": 385
+      },
+      {
+       "nombre": "Colegio Empresarial",
+       "m": 579
+      },
+      {
+       "nombre": "Fe y Alegría Limonar - Ventanitas",
+       "m": 716
+      },
+      {
+       "nombre": "Institución Educativa Ramón Giraldo Ceballos",
+       "m": 739
+      },
+      {
+       "nombre": "Jardín Infantil Capullos de Seda",
+       "m": 751
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque El Paraíso",
+       "m": 431
+      }
+     ],
+     "paraderos": 0,
+     "carcel": {
+      "nombre": "Carcel de Máxima Seguridad de Itagüí (EPC La Paz)",
+      "m": 1128
+     },
+     "nombres_cercanos": [
+      "Urbanización Reservas del Prado Etapa II"
+     ],
+     "quebradas": [
+      {
+       "nombre": "Quebrada La Manguala",
+       "m": 275
+      }
+     ]
+    },
+    "barrio_ficha": {
+     "nombre": "San Antonio de Prado",
+     "seguridad": "media",
+     "recomendacion": "con precaución",
+     "terreno": "lomas fuertes",
+     "razon": "Es económico y sin violencia recurrente, pero el acceso es su gran problema: en enero de 2026 hubo trayectos de más de 3 horas por el cierre de una vía.",
+     "negativos": [
+      "Lejos del centro y con trancones en la vía de acceso",
+      "Crecimiento urbano acelerado y construcción ilegal",
+      "Homicidios sicariales puntuales"
+     ],
+     "positivos": [
+      "Arriendos bajos y unidades nuevas",
+      "Ambiente de pueblo",
+      "Pocos homicidios en general (el primero de 2025 fue a finales de febrero)"
+     ]
+    },
+    "hist": [
+     [
+      "2026-11-27",
+      1800000
+     ]
+    ],
+    "fecha": "2026-12-02T06:58-05:00",
+    "alertas": [
+     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "Hay una cárcel a 1128 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
+     "El metro más cercano (La Estrella) está a 3.9 km en línea recta."
+    ]
+   }
+  },
+  "m2-21136-M7224184": {
+   "huella": "m2-21136-M7224184|1650000",
+   "exp": {
+    "ids": [
+     "m2-21136-M7224184"
+    ],
+    "precio": 1650000,
+    "hab": 2,
+    "banos": 2,
+    "area": 52,
+    "estrato": 3,
+    "municipio": "La Estrella",
+    "barrio_portal": null,
+    "v": 6,
+    "barrio": null,
+    "sector": {
+     "nombre": null,
+     "via": null,
+     "referencias": [],
+     "quebradas": [],
+     "celda": null
+    },
+    "sector_en_texto": null,
+    "texto_dice_otro_barrio": null,
+    "pin_en_otro_barrio": null,
+    "conjunto": "Venecia",
+    "conjunto_origen": "anuncio",
+    "disponible": true,
+    "publicado": null,
+    "modificado": null,
+    "en_pagina_desde": "2026-11-26",
+    "video": false,
+    "videos": [],
+    "tour": null,
+    "versiones": [
+     {
+      "fuente": "Metrocuadrado",
+      "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-la-estrella-la-estrella-2-habitaciones-2-banos/21136-M7224184",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Inmobiliaria",
+      "tel": null
+     }
+    ],
+    "rasgos": {
+     "porteria": false,
+     "vigilancia": false,
+     "unidad_cerrada": false,
+     "en_casa": false,
+     "ascensor": true,
+     "piscina": false,
+     "parqueadero": true,
+     "loma": false,
+     "dice_venta": false
+    },
+    "desc": "Acerca de este inmueble Apartamento Interno en Arriendo – Edificio Venecia, La Estrella Piso 5 Apartamento interno de aproximadamente 52 m², ubicado en el Edificio Venecia, en La Estrella, en un sector residencial tranquilo y con fácil acceso a comercio, transporte público y servicios esenciales. Cuenta con sala comedor, cocina integral con red de gas, 2 alcobas,2 closet, 1 baño cabinado,1 baño social, zona de ropas, ofreciendo espacios cómodos y bien distribuidos, ideales para disfrutar en familia. El edificio cuenta con ascensor, brindando mayor comodidad y facilidad de acceso al apartamento. Nota El apartamento no cuenta con parqueadero. Apartamento con opción a venta. CODIGO 9738 Ver mas",
+    "codigos": [
+     "21136",
+     "9738"
+    ],
+    "alias": [
+     [
+      "m2-21136-M7224184",
+      "lw-estrella-9738"
+     ]
+    ],
+    "ubicacion": {
+     "tipo": "punto genérico (lo usan varias inmobiliarias)",
+     "lat": 6.1597342,
+     "lon": -75.64331
+    },
+    "metro": {
+     "estacion": "La Estrella",
+     "m_linea_recta": 2030
+    },
+    "recorridos": null,
+    "cerca": {
+     "supermercados": [
+      {
+       "nombre": "Tienda Ara",
+       "m": 204
+      },
+      {
+       "nombre": "Tienda D1",
+       "m": 209
+      },
+      {
+       "nombre": "Supermercado Maxioferta Estrella Parque",
+       "m": 310
+      },
+      {
+       "nombre": "Abarrotes La 80",
+       "m": 473
+      },
+      {
+       "nombre": "D1",
+       "m": 768
+      }
+     ],
+     "centros_comerciales": [
+      {
+       "nombre": "Centro Comercial Venecia",
+       "m": 10
+      },
+      {
+       "nombre": "Mall Bavaria",
+       "m": 693
+      }
+     ],
+     "salud": [
+      {
+       "nombre": "IPS Comfama Sura",
+       "m": 326
+      },
+      {
+       "nombre": "Cis La Estrella Edificio Fuente Clara",
+       "m": 330
+      },
+      {
+       "nombre": "CIS Comfama La Estrella",
+       "m": 432
+      },
+      {
+       "nombre": "Hospital La Estrella",
+       "m": 492
+      }
+     ],
+     "colegios": [
+      {
+       "nombre": "Escuela Rafael Pombo",
+       "m": 120
+      },
+      {
+       "nombre": "Centro Educativo Trotamundo",
+       "m": 136
+      },
+      {
+       "nombre": "Centro Educativo Manantial",
+       "m": 164
+      },
+      {
+       "nombre": "Centro Educativo Siderense",
+       "m": 330
+      },
+      {
+       "nombre": "Manuela Beltran",
+       "m": 390
+      }
+     ],
+     "parques": [
+      {
+       "nombre": "Parque La Estrella",
+       "m": 236
+      },
+      {
+       "nombre": "Parque Villa Mira",
+       "m": 425
+      },
+      {
+       "nombre": "Quebrada La Ospina",
+       "m": 430
+      },
+      {
+       "nombre": "Parque El Romeral",
+       "m": 508
+      }
+     ],
+     "paraderos": 1,
+     "carcel": {
+      "nombre": "Carcel de Máxima Seguridad de Itagüí (EPC La Paz)",
+      "m": 1164
+     },
+     "nombres_cercanos": [],
+     "quebradas": [
+      {
+       "nombre": "Quebrada La Llorona",
+       "m": 217
+      }
+     ]
+    },
+    "barrio_ficha": null,
+    "hist": [
+     [
+      "2026-11-26",
+      1650000
+     ]
+    ],
+    "fecha": "2026-12-02T06:58-05:00",
+    "alertas": [
+     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "Hay una cárcel a 1164 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz))."
     ]
    }
   }
@@ -626702,11 +627309,41 @@
    "noticias": [],
    "resumen": "No se encontró información sobre el conjunto residencial Ceiba Azul en La Estrella, Antioquia.",
    "fecha": "2026-12-02T04:20-05:00"
+  },
+  "Sabaneta|edifico san telmo": {
+   "encontrado": false,
+   "direccion": null,
+   "calificacion": null,
+   "a_favor": [],
+   "quejas": [],
+   "noticias": [],
+   "resumen": "No se encontró información del conjunto o edificio residencial \"Edifico San Telmo\" en San Isidro Sabaneta.",
+   "fecha": "2026-12-02T06:58-05:00"
+  },
+  "Itagüí|urbanizacion vegas de bariloche": {
+   "encontrado": false,
+   "direccion": null,
+   "calificacion": null,
+   "a_favor": [],
+   "quejas": [],
+   "noticias": [],
+   "resumen": null,
+   "fecha": "2026-12-02T06:59-05:00"
+  },
+  "Medellín|edificio maria fernanda": {
+   "encontrado": false,
+   "direccion": null,
+   "calificacion": null,
+   "a_favor": [],
+   "quejas": [],
+   "noticias": [],
+   "resumen": "No se encontró información sobre el conjunto residencial \"Edificio Maria Fernanda\" en Belén, Medellín.",
+   "fecha": "2026-12-02T06:59-05:00"
   }
  },
  "uso_ia": {
   "fecha": "2026-12-02",
-  "n": 9
+  "n": 13
  },
  "sectores": {
   "Medellín|celda|6.216,-75.604": {
