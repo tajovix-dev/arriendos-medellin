@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 33,
+   "cursor": 19,
    "paginas": 32,
    "ciclos": 27
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 127
+   "ciclos": 128
   },
   "envigado": {
    "cursor": 1,
-   "paginas": 3,
-   "ciclos": 127
+   "paginas": 2,
+   "ciclos": 128
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 127
+   "ciclos": 128
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 127
+   "ciclos": 128
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 289,
    "ciclos": 43
   },
   "envigado": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 426,
    "ciclos": 43
   },
   "itagui": {
-   "cursor": 1,
-   "paginas": 106,
+   "cursor": 26,
+   "paginas": 105,
    "ciclos": 43
   },
   "la-estrella": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 54,
    "ciclos": 43
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 116,
    "ciclos": 21
   },
   "sabaneta": {
-   "cursor": 21,
+   "cursor": 1,
    "paginas": 35,
-   "ciclos": 63
+   "ciclos": 64
   },
   "envigado": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 48,
    "ciclos": 42
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 128,
+   "ciclos": 129,
    "paginas": 7
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 128,
+   "ciclos": 129,
    "paginas": 8
   }
  },
@@ -118,12 +118,12 @@
     [
      1800000,
      1800000,
-     34
+     36
     ],
     [
      1800001,
      1899999,
-     14
+     13
     ],
     [
      1900000,
@@ -155,7 +155,7 @@
     [
      1700000,
      1700000,
-     13
+     15
     ],
     [
      1700001,
@@ -177,7 +177,7 @@
     [
      1270000,
      1599999,
-     14
+     15
     ],
     [
      1600000,
@@ -192,7 +192,7 @@
     [
      1900000,
      1970000,
-     15
+     16
     ],
     [
      1970001,
@@ -202,14 +202,14 @@
     [
      1998126,
      2000000,
-     25
+     23
     ]
    ],
    "apartaestudio/envigado": [
     [
      300000,
      1269999,
-     13
+     12
     ],
     [
      1270000,
@@ -256,7 +256,7 @@
     [
      300000,
      1199999,
-     8
+     9
     ],
     [
      1200000,
@@ -266,7 +266,7 @@
     [
      1500000,
      1599999,
-     14
+     16
     ],
     [
      1600000,
@@ -276,7 +276,7 @@
     [
      1700000,
      1749999,
-     14
+     15
     ],
     [
      1750000,
@@ -286,7 +286,7 @@
     [
      1798126,
      1800000,
-     27
+     26
     ],
     [
      1800001,
@@ -306,14 +306,14 @@
     [
      1998126,
      2000000,
-     28
+     29
     ]
    ],
    "apartaestudio/itagui": [
     [
      300000,
      1199999,
-     17
+     18
     ],
     [
      1200000,
@@ -340,7 +340,7 @@
     [
      1500000,
      1599999,
-     9
+     8
     ],
     [
      1600000,
@@ -355,7 +355,7 @@
     [
      1698126,
      1700000,
-     23
+     22
     ],
     [
      1700001,
@@ -387,35 +387,35 @@
     [
      300000,
      2000000,
-     7
+     6
     ]
    ]
   },
   "inicio": 0,
   "peticiones": 57,
-  "ciclos": 101
+  "ciclos": 102
  },
  "espaciourbano": {
   "listas": {
    "10001-1": {
     "paginas": 30,
-    "max": 1826018
+    "max": 1826115
    },
    "10001-4": {
     "paginas": 2,
-    "max": 1825691
+    "max": 1826031
    },
    "10005-1": {
     "paginas": 25,
-    "max": 1826027
+    "max": 1826129
    },
    "10005-4": {
     "paginas": 1,
-    "max": 1826007
+    "max": 1826100
    },
    "10002-1": {
     "paginas": 6,
-    "max": 1826013
+    "max": 1826130
    },
    "10002-4": {
     "paginas": 1,
@@ -431,14 +431,14 @@
    },
    "10000-1": {
     "paginas": 110,
-    "max": 1826034
+    "max": 1826122
    },
    "10000-4": {
     "paginas": 13,
-    "max": 1826035
+    "max": 1826131
    }
   },
-  "ciclos": 103,
+  "ciclos": 104,
   "cursor": [
    0,
    1
@@ -2801,15 +2801,15 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796223346,
+  "ultima_descarga": 1796233086,
   "inicializado": true
  },
  "doomos": {
   "fechas": {
    "2026-11-14": 33,
-   "2026-11-13": 55,
-   "2026-11-12": 40,
-   "2026-11-11": 99,
+   "2026-11-13": 56,
+   "2026-11-12": 41,
+   "2026-11-11": 101,
    "2026-11-10": 32,
    "2026-11-09": 37,
    "2026-11-06": 1,
@@ -2817,7 +2817,7 @@
    "2026-11-04": 5,
    "2026-11-15": 2,
    "2026-11-17": 61,
-   "2026-11-18": 63,
+   "2026-11-18": 64,
    "2026-11-19": 51,
    "2026-11-20": 64,
    "2026-11-21": 56,
@@ -3500,7 +3500,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 103
+  "corridas": 104
  },
  "softinm": {
   "ok": true
@@ -3775,14 +3775,6 @@
      "t": "573332610414",
      "w": "573332610414"
     },
-    "9488247": {
-     "b": "San Antonio de Prado",
-     "e": 3,
-     "la": 6.1695915,
-     "lo": -75.6398729,
-     "t": "573124618334",
-     "w": "573124618334"
-    },
     "9487370": {
      "b": "Manrique",
      "e": 3,
@@ -3886,6 +3878,14 @@
      "lo": -75.5845851,
      "t": "573124618334",
      "w": "573124618334"
+    },
+    "8417664": {
+     "b": "Villa Hermosa",
+     "e": 4,
+     "la": 6.2531773,
+     "lo": -75.5587594,
+     "t": "573332610414",
+     "w": "573332610414"
     }
    },
    "urve": {
@@ -3910,14 +3910,6 @@
      "e": 3,
      "la": 6.1515344,
      "lo": -75.6153715,
-     "t": "573228567219",
-     "w": "573228567219"
-    },
-    "10515092": {
-     "b": "Barrio Pilsen",
-     "e": 3,
-     "la": 6.172180491742231,
-     "lo": -75.61061848934466,
      "t": "573228567219",
      "w": "573228567219"
     }
@@ -4704,7 +4696,7 @@
      }
     ],
     "10519508": [
-     "portal",
+     "2026-10-23T19:41:44.912Z",
      "2026-10-23",
      {
       "tipo": "Apartamento",
@@ -4844,7 +4836,7 @@
      }
     ],
     "10511945": [
-     "2026-10-21T15:25:38.756Z",
+     "portal",
      "2026-10-21",
      {
       "tipo": "Apartamento",
@@ -5204,7 +5196,7 @@
      }
     ],
     "10166187": [
-     "portal",
+     "2026-12-02T13:44:23.744Z",
      "2026-07-21",
      {
       "tipo": "Apartamento",
@@ -5843,64 +5835,9 @@
       "x": false
      }
     ],
-    "10511850": [
-     "2026-10-21T14:51:52.159Z",
-     "2026-10-21",
-     {
-      "tipo": "Apartamento",
-      "precio": 3500000,
-      "admin": null,
-      "area": 72,
-      "hab": 2,
-      "banos": 2,
-      "parq": 1,
-      "lat": 6.271429,
-      "lon": -75.589409,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Robledo San Germán",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3JvYl8xNzkyNTk0MjQ5LTczMDNfMTk4LmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
-    ],
-    "10511842": [
-     "2026-10-21T14:50:05.551Z",
-     "2026-10-21",
-     null
-    ],
-    "10511825": [
-     "2026-10-21T14:41:33.180Z",
-     "2026-10-21",
-     null
-    ],
-    "10456399": [
-     "2026-12-02T13:44:41.051Z",
-     "2026-10-01",
-     null
-    ],
     "10433166": [
      "2026-12-02T13:44:37.847Z",
      "2026-09-22",
-     null
-    ],
-    "10430852": [
-     "2026-12-02T13:44:37.249Z",
-     "2026-09-21",
-     null
-    ],
-    "10430651": [
-     "2026-09-21T19:20:26.197Z",
-     "2026-09-21",
-     null
-    ],
-    "10315993": [
-     "2026-09-22T15:31:00.030Z",
-     "2026-08-24",
-     null
-    ],
-    "10273315": [
-     "2026-12-02T13:44:29.139Z",
-     "2026-08-12",
      null
     ],
     "10142995": [
@@ -5918,56 +5855,6 @@
      "2026-07-11",
      null
     ],
-    "10137886": [
-     "2026-07-29T17:46:18.804Z",
-     "2026-07-09",
-     {
-      "tipo": "Apartamento",
-      "precio": 3300000,
-      "admin": null,
-      "area": 80,
-      "hab": 3,
-      "banos": 2,
-      "parq": 1,
-      "lat": 6.149969498629492,
-      "lon": -75.62506304387806,
-      "wa": "573015513657",
-      "m": "Sabaneta",
-      "b": "Ancón Sur",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2FuY18xNzgzNjExNTY5LTcyODlfODE3NS5qcGVnIiwiZWRpdHMiOnsibm9ybWFsaXNlIjp0cnVlLCJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10137339": [
-     "2026-12-02T13:44:25.964Z",
-     "2026-07-09",
-     null
-    ],
-    "10136873": [
-     "2026-07-23T09:45:06.011Z",
-     "2026-07-08",
-     {
-      "tipo": "Apartamento",
-      "precio": 1900000,
-      "admin": null,
-      "area": 48,
-      "hab": 2,
-      "banos": 1,
-      "parq": 1,
-      "lat": 6.24805793137962,
-      "lon": -75.60941972339427,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Barrio Cristobal",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Jhcl8xNzgzNTU2NTAxLTYzMjlfMzMyOC5qcGVnIiwiZWRpdHMiOnsibm9ybWFsaXNlIjp0cnVlLCJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10135486": [
-     "2026-12-02T13:44:25.718Z",
-     "2026-07-09",
-     null
-    ],
     "10043168": [
      "2026-06-11T18:50:20.470Z",
      "",
@@ -5976,21 +5863,6 @@
     "10024723": [
      "2026-09-22T20:19:17.028Z",
      "2026-06-02",
-     null
-    ],
-    "9796672": [
-     "2026-06-11T14:21:34.668Z",
-     "2026-02-17",
-     null
-    ],
-    "9796618": [
-     "2026-06-11T14:24:10.927Z",
-     "2026-02-17",
-     null
-    ],
-    "9786416": [
-     "2026-06-11T14:33:11.010Z",
-     "2026-02-12",
      null
     ],
     "9786373": [
@@ -6113,11 +5985,6 @@
       "x": false
      }
     ],
-    "9198103": [
-     "2026-12-02T13:44:08.243Z",
-     "2025-06-10",
-     null
-    ],
     "9126800": [
      "2025-07-05T13:47:36.125Z",
      "2025-05-27",
@@ -6127,26 +5994,6 @@
      "2024-05-29T21:09:56.621Z",
      "2024-05-29",
      null
-    ],
-    "7496522": [
-     "2024-05-28T22:36:07.302Z",
-     "2024-05-28",
-     {
-      "tipo": "Apartamento",
-      "precio": 6800000,
-      "admin": null,
-      "area": 140,
-      "hab": 3,
-      "banos": 4,
-      "parq": 1,
-      "lat": 6.2493285,
-      "lon": -75.5648197,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Poblado",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfZXhjZWxlbnRlX2FwYXJ0YW1lbl8xNzE2OTA3NjAwLTY1MDlfNTE1OS5qcGciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
     ],
     "7268207": [
      "2026-06-11T15:49:39.477Z",
@@ -6198,31 +6045,6 @@
      "2023-08-15",
      null
     ],
-    "6866383": [
-     "2023-09-23T14:18:37.985Z",
-     "2023-08-14",
-     null
-    ],
-    "6865815": [
-     "2023-09-23T14:18:37.990Z",
-     "2023-08-14",
-     {
-      "tipo": "Apartamento",
-      "precio": 8950000,
-      "admin": null,
-      "area": 145,
-      "hab": 3,
-      "banos": 2,
-      "parq": 2,
-      "lat": null,
-      "lon": null,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Poblado",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfYXBhcnRhbWVudG9fZW5fcG9ibF8xNjkyMDE4NDczLTA1OTlfMzk2LmpwZyIsImVkaXRzIjp7Im5vcm1hbGlzZSI6dHJ1ZSwicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-      "x": false
-     }
-    ],
     "6590431": [
      "2024-05-30T18:57:03.650Z",
      "2023-05-16",
@@ -6246,11 +6068,6 @@
     "6555796": [
      "2024-05-29T18:56:36.866Z",
      "2023-05-02",
-     null
-    ],
-    "6547666": [
-     "2024-05-29T14:21:03.248Z",
-     "2023-04-27",
      null
     ],
     "5426442": [
@@ -6288,29 +6105,9 @@
      "",
      null
     ],
-    "5287623": [
-     "2023-09-23T14:03:13.566Z",
-     "",
-     null
-    ],
     "5112038": [
      "2023-09-23T14:03:13.698Z",
      "2022-05-11",
-     null
-    ],
-    "5095133": [
-     "2023-09-23T14:02:41.495Z",
-     "2022-04-22",
-     null
-    ],
-    "5062382": [
-     "2023-09-23T14:02:41.521Z",
-     "2022-04-11",
-     null
-    ],
-    "3860748": [
-     "2025-06-16T15:21:42.532Z",
-     "2022-12-07",
      null
     ],
     "9483233": [
@@ -6388,11 +6185,6 @@
      "",
      null
     ],
-    "9950787": [
-     "2026-10-21T15:53:10.823Z",
-     "2026-04-22",
-     null
-    ],
     "6877566": [
      "2023-09-23T14:19:25.816Z",
      "2023-08-18",
@@ -6412,66 +6204,6 @@
      "2025-07-07T21:53:00.304Z",
      "2022-07-14",
      null
-    ],
-    "10577548": [
-     "2026-11-12T15:54:43.369Z",
-     "2026-11-12",
-     null
-    ],
-    "10577545": [
-     "2026-11-12T15:52:55.760Z",
-     "2026-11-12",
-     null
-    ],
-    "10577540": [
-     "2026-11-12T15:50:39.816Z",
-     "2026-11-12",
-     null
-    ],
-    "10577528": [
-     "2026-11-12T15:49:05.064Z",
-     "2026-11-12",
-     null
-    ],
-    "10577486": [
-     "2026-11-12T15:34:57.109Z",
-     "2026-11-12",
-     {
-      "tipo": "Apartamento",
-      "precio": 1600000,
-      "admin": null,
-      "area": 50,
-      "hab": 2,
-      "banos": 2,
-      "parq": 0,
-      "lat": 6.242321,
-      "lon": -75.565481,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Centro",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Nlbl8xNzk0NDk3NTcyLTc3NzRfNDQ0NS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10577391": [
-     "2026-11-12T15:07:38.797Z",
-     "2026-11-12",
-     {
-      "tipo": "Apartamento",
-      "precio": 3200000,
-      "admin": null,
-      "area": 70,
-      "hab": 2,
-      "banos": 2,
-      "parq": 1,
-      "lat": 6.143355,
-      "lon": -75.613724,
-      "wa": "573015513657",
-      "m": "Sabaneta",
-      "b": "Las Lomitas",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhc18xNzk0NDk1OTI2LTY2MjNfODcwOC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
     ],
     "10512893": [
      "2026-10-21T20:39:53.145Z",
@@ -6515,31 +6247,6 @@
       "m": "Medellín",
       "b": "Belén Rosales",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2JlbF8xNzkyNjEyOTA0LTYyMjNfMjEyNy5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10512575": [
-     "2026-10-21T19:05:25.197Z",
-     "2026-10-21",
-     null
-    ],
-    "10511700": [
-     "2026-10-21T18:31:56.620Z",
-     "2026-10-21",
-     {
-      "tipo": "Apartamento",
-      "precio": 2300000,
-      "admin": null,
-      "area": 54,
-      "hab": 2,
-      "banos": 2,
-      "parq": 0,
-      "lat": 6.140648,
-      "lon": -75.618329,
-      "wa": "573015513657",
-      "m": "Sabaneta",
-      "b": "Loma de San José",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTUyMDIwMjYxMDIxMDEyODEyLmpwZWciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
       "x": false
      }
     ],
@@ -6691,11 +6398,6 @@
     "10043653": [
      "2026-06-12T16:09:50.134Z",
      "2026-06-11",
-     null
-    ],
-    "9950788": [
-     "2026-10-21T15:59:50.368Z",
-     "2026-04-22",
      null
     ],
     "9664746": [
@@ -6968,18 +6670,8 @@
      "2022-07-08",
      null
     ],
-    "10577929": [
-     "2026-11-12T18:34:13.162Z",
-     "2026-11-12",
-     null
-    ],
-    "10577953": [
-     "2026-11-12T18:43:16.866Z",
-     "2026-11-12",
-     null
-    ],
     "10621637": [
-     "2026-11-30T18:44:22.233Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -6999,7 +6691,7 @@
      }
     ],
     "10621628": [
-     "2026-11-30T18:40:51.785Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -7019,7 +6711,7 @@
      }
     ],
     "10621620": [
-     "2026-11-30T18:36:32.745Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -7039,7 +6731,7 @@
      }
     ],
     "10621616": [
-     "2026-11-30T18:34:31.551Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -7059,7 +6751,7 @@
      }
     ],
     "10621606": [
-     "2026-11-30T18:32:33.403Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -7079,7 +6771,7 @@
      }
     ],
     "10621386": [
-     "2026-11-30T16:55:16.322Z",
+     "portal",
      "2026-11-30",
      {
       "tipo": "Apartamento",
@@ -7095,26 +6787,6 @@
       "m": "Sabaneta",
       "b": "Loma de San José",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xvbV8xNzk2MDU3NjA3LTIyNzdfMzI5NS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10621352": [
-     "2026-11-30T16:49:41.144Z",
-     "2026-11-30",
-     {
-      "tipo": "Apartamento",
-      "precio": 5500000,
-      "admin": null,
-      "area": 93,
-      "hab": 2,
-      "banos": 3,
-      "parq": 1,
-      "lat": 6.170184,
-      "lon": -75.57046,
-      "wa": "573015513657",
-      "m": "Envigado",
-      "b": "Esmeraldal",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2VzbV8xNzk2MDU3MjIzLTE4NV85NjY0LmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
       "x": false
      }
     ],
@@ -7146,26 +6818,6 @@
     "10577979": [
      "2026-11-12T18:55:49.769Z",
      "2026-11-12",
-     null
-    ],
-    "10577976": [
-     "2026-11-12T18:54:05.486Z",
-     "2026-11-12",
-     null
-    ],
-    "10577967": [
-     "2026-11-12T18:50:24.392Z",
-     "2026-11-12",
-     null
-    ],
-    "10577959": [
-     "2026-11-12T18:45:13.562Z",
-     "2026-11-12",
-     null
-    ],
-    "10542178": [
-     "2026-11-30T18:03:15.392Z",
-     "2025-05-08",
      null
     ],
     "10513255": [
@@ -7363,26 +7015,6 @@
       "x": false
      }
     ],
-    "10621700": [
-     "2026-11-30T19:02:04.958Z",
-     "2026-11-30",
-     null
-    ],
-    "10621693": [
-     "2026-11-30T19:06:11.941Z",
-     "2026-11-30",
-     null
-    ],
-    "10621625": [
-     "2026-11-30T18:38:42.766Z",
-     "2026-11-30",
-     null
-    ],
-    "10621568": [
-     "2026-11-30T18:26:09.137Z",
-     "2026-11-30",
-     null
-    ],
     "10584556": [
      "2026-11-13T20:08:45.980Z",
      "2026-11-13",
@@ -7543,269 +7175,14 @@
      "2026-11-30",
      null
     ],
-    "10511783": [
-     "2026-10-21T14:22:35.720Z",
-     "2026-10-21",
-     null
-    ],
-    "10430239": [
-     "2026-09-21T18:47:40.658Z",
-     "2026-03-16",
-     null
-    ],
-    "10423192": [
-     "2026-12-02T13:44:37.146Z",
-     "2026-09-21",
-     null
-    ],
-    "10417308": [
-     "2026-12-02T13:44:37.048Z",
-     "2026-09-17",
-     null
-    ],
-    "10416908": [
-     "2026-12-02T13:44:36.950Z",
-     "2026-09-17",
-     null
-    ],
-    "10416065": [
-     "2026-12-02T13:44:36.849Z",
-     "2026-09-17",
-     null
-    ],
-    "10298813": [
-     "2026-09-21T18:41:43.217Z",
-     "2023-09-01",
-     null
-    ],
-    "10135416": [
-     "2026-12-02T13:44:25.624Z",
-     "2026-07-08",
-     null
-    ],
-    "10132597": [
-     "2026-07-07T16:03:24.748Z",
-     "",
-     null
-    ],
-    "10130856": [
-     "2026-12-02T13:44:25.525Z",
-     "2026-07-06",
-     null
-    ],
-    "10129739": [
-     "2026-07-06T18:26:14.286Z",
-     "2026-07-06",
-     null
-    ],
-    "10046827": [
-     "2026-12-02T13:44:23.273Z",
-     "2026-06-16",
-     {
-      "tipo": "Apartamento",
-      "precio": 1800000,
-      "admin": null,
-      "area": 41,
-      "hab": 1,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.3415677,
-      "lon": -75.5440741,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Buenos Aires",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTUxMzIwMjYwNjE2MTEwMTIzLmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
-    ],
-    "9964924": [
-     "2026-06-10T20:59:57.317Z",
-     "2026-05-04",
-     null
-    ],
-    "9956887": [
-     "2026-06-10T21:01:56.662Z",
-     "2026-04-29",
-     null
-    ],
-    "9858335": [
-     "2026-06-10T21:22:47.115Z",
-     "2026-03-13",
-     null
-    ],
-    "9833040": [
-     "2026-06-10T21:44:56.093Z",
-     "2026-03-04",
-     null
-    ],
-    "9821712": [
-     "2026-06-11T14:15:09.986Z",
-     "2026-02-28",
-     null
-    ],
-    "9820892": [
-     "2026-06-11T14:17:12.837Z",
-     "2026-02-26",
-     null
-    ],
-    "9278311": [
-     "2026-07-07T17:37:40.434Z",
-     "2025-06-28",
-     null
-    ],
-    "9122972": [
-     "2025-11-27T19:52:38.142Z",
-     "2025-05-26",
-     null
-    ],
-    "9037878": [
-     "2025-05-19T16:46:22.846Z",
-     "2025-05-16",
-     null
-    ],
-    "7493709": [
-     "2024-05-28T22:22:09.480Z",
-     "2024-05-27",
-     {
-      "tipo": "Apartamento",
-      "precio": 13000000,
-      "admin": null,
-      "area": 160,
-      "hab": 3,
-      "banos": 4,
-      "parq": 2,
-      "lat": 6.190304642273162,
-      "lon": -75.56055307388306,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Poblado",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTU1MjIwMjQwNTI3MDkzMzMzLmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
-    ],
-    "7369535": [
-     "2025-06-09T21:32:05.259Z",
-     "2024-04-04",
-     null
-    ],
-    "7248780": [
-     "2025-05-31T14:28:46.307Z",
-     "2024-02-08",
-     null
-    ],
     "6910851": [
      "2023-09-23T14:20:54.152Z",
      "2023-08-31",
      null
     ],
-    "6868585": [
-     "2023-09-23T14:18:37.914Z",
-     "2023-08-15",
-     null
-    ],
-    "6868458": [
-     "2023-09-23T14:18:37.934Z",
-     "2023-08-15",
-     null
-    ],
-    "6867009": [
-     "2023-09-23T14:18:37.965Z",
-     "2023-08-14",
-     null
-    ],
-    "6866879": [
-     "2023-09-23T14:18:37.976Z",
-     "2023-08-14",
-     {
-      "tipo": "Apartamento",
-      "precio": 7000000,
-      "admin": null,
-      "area": 156,
-      "hab": 4,
-      "banos": 3,
-      "parq": 1,
-      "lat": 6.2068343,
-      "lon": -75.5655151,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Poblado",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfYXBhcnRhbWVudG9fZW5fcG9ibF8xNjkyMDM4Mjk5LTIxNzNfMTg2MC5qcGciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
-    ],
-    "6861033": [
-     "2023-09-23T14:18:17.220Z",
-     "2023-08-11",
-     null
-    ],
-    "6838302": [
-     "2023-09-23T14:16:08.127Z",
-     "2023-08-02",
-     {
-      "tipo": "Apartamento",
-      "precio": 3000000,
-      "admin": null,
-      "area": 60,
-      "hab": 2,
-      "banos": 2,
-      "parq": 0,
-      "lat": 6.2569096,
-      "lon": -75.5988171,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Floresta",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfZXhjZWxlbnRlX2FwYXJ0YW1lbl8xNjkxMDA4Njc3LTYyM183OTE0LmpwZyIsImVkaXRzIjp7Im5vcm1hbGlzZSI6dHJ1ZSwicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-      "x": false
-     }
-    ],
-    "6836479": [
-     "2023-09-23T14:16:08.129Z",
-     "2023-08-02",
-     {
-      "tipo": "Apartamento",
-      "precio": 8950000,
-      "admin": null,
-      "area": 145,
-      "hab": 3,
-      "banos": 4,
-      "parq": 2,
-      "lat": 6.2121194,
-      "lon": -75.5663442,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Poblado",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTU1MjAyMzA4MDIwMTU1NTkuanBlZyIsImVkaXRzIjp7Im5vcm1hbGlzZSI6dHJ1ZSwicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-      "x": false
-     }
-    ],
     "6671276": [
      "2024-06-05T19:42:56.594Z",
      "2023-06-06",
-     null
-    ],
-    "6593969": [
-     "2024-05-28T16:39:32.332Z",
-     "2023-07-11",
-     null
-    ],
-    "6547236": [
-     "2024-05-28T21:46:57.297Z",
-     "2023-04-27",
-     null
-    ],
-    "6542661": [
-     "2024-05-28T20:09:50.692Z",
-     "2023-04-25",
-     null
-    ],
-    "6537646": [
-     "2024-05-28T16:40:19.692Z",
-     "2023-07-11",
-     null
-    ],
-    "6527857": [
-     "2024-05-28T13:33:05.462Z",
-     "2023-04-20",
      null
     ],
     "5941719": [
@@ -7816,46 +7193,6 @@
     "5624783": [
      "2023-09-23T14:04:43.930Z",
      "2022-09-22",
-     null
-    ],
-    "5241185": [
-     "2024-05-28T16:40:01.258Z",
-     "2023-07-11",
-     null
-    ],
-    "5095660": [
-     "2023-09-23T14:02:41.493Z",
-     "2022-04-23",
-     null
-    ],
-    "4695534": [
-     "2023-09-23T14:01:36.380Z",
-     "2021-11-17",
-     null
-    ],
-    "4695522": [
-     "2023-09-23T14:01:36.383Z",
-     "2021-11-17",
-     null
-    ],
-    "4694754": [
-     "2023-09-23T14:01:36.386Z",
-     "2021-11-16",
-     null
-    ],
-    "4215362": [
-     "2023-09-23T14:00:43.657Z",
-     "2021-07-16",
-     null
-    ],
-    "4211139": [
-     "2023-09-23T14:00:43.661Z",
-     "2021-07-14",
-     null
-    ],
-    "4134848": [
-     "2023-09-23T14:00:43.687Z",
-     "2021-08-09",
      null
     ],
     "10508470": [
@@ -7877,26 +7214,6 @@
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Jhcl8xNzkyNTA5NDkyLTcxMTNfNDA2NS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
       "x": false
      }
-    ],
-    "9980664": [
-     "2026-06-10T20:56:32.777Z",
-     "2026-05-11",
-     null
-    ],
-    "6840022": [
-     "2023-09-23T14:16:08.119Z",
-     "2023-08-03",
-     null
-    ],
-    "6527844": [
-     "2024-05-27T21:56:22.313Z",
-     "2023-04-20",
-     null
-    ],
-    "4283268": [
-     "2023-09-23T14:00:43.636Z",
-     "2021-08-01",
-     null
     ],
     "10623784": [
      "2026-12-01T16:00:37.493Z",
@@ -8302,6 +7619,676 @@
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfYXBhcnRhbWVudG9fYW1vYmxhZF8xNjYzNjIxMjE1LTgyOTJfNDU1My5qcGciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
       "x": false
      }
+    ],
+    "10626366": [
+     "2026-12-02T16:15:29.890Z",
+     "2026-12-02",
+     {
+      "tipo": "Apartamento",
+      "precio": 1500000,
+      "admin": null,
+      "area": 35,
+      "hab": 2,
+      "banos": 1,
+      "parq": 0,
+      "lat": 6.245508,
+      "lon": -75.554343,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Boston",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Jvc18xNzk2MjI3ODM3LTA5MTZfMjA2NC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10626283": [
+     "2026-12-02T15:43:35.088Z",
+     "2026-12-02",
+     {
+      "tipo": "Apartamento",
+      "precio": 1900000,
+      "admin": null,
+      "area": 50,
+      "hab": 3,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.243124,
+      "lon": -75.559575,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Centro",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Nlbl8xNzk2MjI2MDg2LTU1MjNfNjMyNi5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10626170": [
+     "2026-12-02T15:11:07.675Z",
+     "2026-12-02",
+     {
+      "tipo": "Apartamento",
+      "precio": 1800000,
+      "admin": null,
+      "area": 55,
+      "hab": 3,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.286839,
+      "lon": -75.609537,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Robledo Pajarito",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3JvYl8xNzk2MjIzOTUyLTE0ODRfNDc5OC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10626287": [
+     "2026-12-02T15:46:37.869Z",
+     "2026-12-02",
+     null
+    ],
+    "10626236": [
+     "2026-12-02T15:27:51.609Z",
+     "2026-12-02",
+     null
+    ],
+    "10626228": [
+     "2026-12-02T15:26:14.707Z",
+     "2026-12-02",
+     {
+      "tipo": "Apartamento",
+      "precio": 2400000,
+      "admin": null,
+      "area": 76,
+      "hab": 2,
+      "banos": 1,
+      "parq": 0,
+      "lat": 6.251694,
+      "lon": -75.610783,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Santa Mónica",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3Nhbl8xNzk2MjI1MDU0LTAzMDhfOTczNi5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10626217": [
+     "2026-12-02T15:22:36.712Z",
+     "2026-12-02",
+     {
+      "tipo": "Apartamento",
+      "precio": 2800000,
+      "admin": null,
+      "area": 110,
+      "hab": 4,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.249525,
+      "lon": -75.562848,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Centro",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Nlbl8xNzk2MjI0ODM1LTA3NzhfNTQyNy5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10626205": [
+     "2026-12-02T15:19:51.918Z",
+     "2026-12-02",
+     null
+    ],
+    "10626197": [
+     "2026-12-02T15:16:28.474Z",
+     "2026-12-02",
+     null
+    ],
+    "10626192": [
+     "2026-12-02T15:14:00.316Z",
+     "2026-12-02",
+     null
+    ],
+    "10626046": [
+     "2026-12-02T15:37:56.869Z",
+     "2026-12-02",
+     null
+    ],
+    "10597587": [
+     "2026-12-02T14:52:58.139Z",
+     "2026-11-18",
+     {
+      "tipo": "Apartamento",
+      "precio": 3500000,
+      "admin": null,
+      "area": 73,
+      "hab": 2,
+      "banos": 2,
+      "parq": 1,
+      "lat": 6.258698,
+      "lon": -75.593288,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Estadio",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhdV8xNzk1MDI2MTYxLTM3MzRfODU0LmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "10594988": [
+     "2026-11-17T20:56:07.120Z",
+     "2026-11-17",
+     null
+    ],
+    "10594816": [
+     "2026-11-17T20:12:53.882Z",
+     "2026-11-17",
+     {
+      "tipo": "Apartamento",
+      "precio": 2100000,
+      "admin": null,
+      "area": 72,
+      "hab": 3,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.243137,
+      "lon": -75.552392,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Caicedo",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2NhaV8xNzk0OTQ2Mjc0LTE2MTlfODU1NC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10594804": [
+     "2026-11-17T20:10:30.067Z",
+     "2026-11-17",
+     {
+      "tipo": "Apartamento",
+      "precio": 3300000,
+      "admin": null,
+      "area": 94,
+      "hab": 3,
+      "banos": 3,
+      "parq": 0,
+      "lat": 6.144827,
+      "lon": -75.610702,
+      "wa": "573015513657",
+      "m": "Sabaneta",
+      "b": "Las Lomitas",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhc18xNzk0OTQ2MTA1LTU2NTJfMzA1MS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10594792": [
+     "2026-11-17T20:07:29.253Z",
+     "2026-11-17",
+     null
+    ],
+    "10594781": [
+     "2026-11-17T20:04:47.443Z",
+     "2026-11-17",
+     null
+    ],
+    "10594478": [
+     "2026-11-17T18:16:04.985Z",
+     "2026-11-17",
+     null
+    ],
+    "10593783": [
+     "2026-11-17T14:56:04.871Z",
+     "2026-11-17",
+     null
+    ],
+    "10593693": [
+     "2026-11-17T14:15:42.214Z",
+     "2026-11-17",
+     {
+      "tipo": "Apartamento",
+      "precio": 3400000,
+      "admin": null,
+      "area": 80,
+      "hab": 3,
+      "banos": 2,
+      "parq": 1,
+      "lat": 6.144636,
+      "lon": -75.611139,
+      "wa": "573015513657",
+      "m": "Sabaneta",
+      "b": "Las Lomitas",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhc18xNzk0OTI0Nzg1LTMzNDZfOTUwMi5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "10524073": [
+     "2026-10-26T14:59:33.973Z",
+     "2026-10-26",
+     {
+      "tipo": "Apartamento",
+      "precio": 890000,
+      "admin": null,
+      "area": 50,
+      "hab": 2,
+      "banos": 1,
+      "parq": 0,
+      "lat": 6.242454,
+      "lon": -75.563991,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "El Salvador",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2VsXzE3OTMwMjY2NTktNTA1Nl81MTY4LmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "10524000": [
+     "2026-10-26T14:29:00.956Z",
+     "2026-10-26",
+     {
+      "tipo": "Apartamento",
+      "precio": 2800000,
+      "admin": null,
+      "area": 100,
+      "hab": 4,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.151291,
+      "lon": -75.621676,
+      "wa": "573015513657",
+      "m": "Sabaneta",
+      "b": "Calle Larga",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2NhbF8xNzkzMDI0ODczLTQ4NjhfMTE1LmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "10523977": [
+     "2026-10-26T14:23:39.845Z",
+     "2026-10-26",
+     null
+    ],
+    "10523919": [
+     "2026-10-26T13:49:38.331Z",
+     "2026-10-26",
+     null
+    ],
+    "10521900": [
+     "2026-10-24T16:57:05.634Z",
+     "2026-10-24",
+     null
+    ],
+    "10521890": [
+     "2026-10-24T16:53:27.988Z",
+     "2026-10-24",
+     null
+    ],
+    "10521886": [
+     "2026-10-24T16:50:12.554Z",
+     "2026-10-24",
+     null
+    ],
+    "10521633": [
+     "2026-10-24T14:30:13.599Z",
+     "2026-10-24",
+     null
+    ],
+    "10438487": [
+     "2026-12-02T13:44:38.687Z",
+     "2026-09-23",
+     null
+    ],
+    "10437948": [
+     "2026-09-23T21:27:17.763Z",
+     "2026-09-23",
+     null
+    ],
+    "10437917": [
+     "2026-09-23T20:32:30.248Z",
+     "",
+     null
+    ],
+    "10430716": [
+     "2026-09-24T13:09:18.227Z",
+     "2026-09-23",
+     null
+    ],
+    "10402708": [
+     "2026-12-02T13:44:36.157Z",
+     "2026-09-12",
+     null
+    ],
+    "10402707": [
+     "2026-12-02T13:44:35.930Z",
+     "2026-09-12",
+     null
+    ],
+    "10402706": [
+     "2026-12-02T13:44:35.832Z",
+     "2026-09-12",
+     null
+    ],
+    "10402705": [
+     "2026-12-02T13:44:36.030Z",
+     "2026-09-23",
+     null
+    ],
+    "10402704": [
+     "2026-12-02T13:44:35.729Z",
+     "2026-09-12",
+     null
+    ],
+    "10402703": [
+     "2026-12-02T13:44:35.598Z",
+     "2026-09-12",
+     null
+    ],
+    "10334010": [
+     "2026-11-17T19:54:51.939Z",
+     "2026-04-14",
+     null
+    ],
+    "10207049": [
+     "2026-07-22T16:12:13.005Z",
+     "",
+     null
+    ],
+    "10201679": [
+     "2026-07-25T17:49:28.537Z",
+     "2026-07-19",
+     null
+    ],
+    "10201184": [
+     "2026-12-02T13:44:26.827Z",
+     "2026-07-18",
+     {
+      "tipo": "Apartamento",
+      "precio": 4500000,
+      "admin": null,
+      "area": 90,
+      "hab": 3,
+      "banos": 2,
+      "parq": 1,
+      "lat": 6.242426576720038,
+      "lon": -75.60286366370713,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Laureles",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhdV8xNzg0NDI0MzA1LTYyOV82NTkyLmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "10200409": [
+     "2026-07-18T13:25:35.223Z",
+     "",
+     null
+    ],
+    "10200407": [
+     "2026-07-18T13:25:32.343Z",
+     "",
+     null
+    ],
+    "10198929": [
+     "2026-12-02T13:44:26.716Z",
+     "2026-07-17",
+     {
+      "tipo": "Apartamento",
+      "precio": 3400000,
+      "admin": null,
+      "area": 70,
+      "hab": 3,
+      "banos": 2,
+      "parq": 0,
+      "lat": 6.240719339471834,
+      "lon": -75.60514352068469,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "La Castellana",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhXzE3ODQzNDUyMzEtMzcwNV85Mjc5LmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "10197294": [
+     "2026-07-30T09:45:23.619Z",
+     "2026-07-17",
+     null
+    ],
+    "10173778": [
+     "2026-12-02T13:44:26.630Z",
+     "2026-07-15",
+     null
+    ],
+    "10120081": [
+     "2026-12-02T13:44:25.102Z",
+     "2026-07-18",
+     null
+    ],
+    "10071907": [
+     "2026-06-20T14:48:14.020Z",
+     "2026-06-19",
+     null
+    ],
+    "10029031": [
+     "2026-11-17T16:18:20.689Z",
+     "2026-06-04",
+     null
+    ],
+    "10022971": [
+     "2026-10-24T16:32:40.341Z",
+     "2026-06-02",
+     null
+    ],
+    "9385675": [
+     "2025-08-16T14:40:29.970Z",
+     "2025-08-14",
+     {
+      "tipo": "Apartamento",
+      "precio": 3000000,
+      "admin": null,
+      "area": 74,
+      "hab": 3,
+      "banos": 2,
+      "parq": 1,
+      "lat": 6.157857465905726,
+      "lon": -75.59761973639924,
+      "wa": "573015513657",
+      "m": "Envigado",
+      "b": "La Cuenca",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhXzE3NTUxODkwNDctNzI5Ml8yMTc0LmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "9385484": [
+     "2025-08-14T16:07:39.145Z",
+     "2025-08-14",
+     null
+    ],
+    "9385412": [
+     "2025-12-27T13:44:25.880Z",
+     "2025-08-14",
+     null
+    ],
+    "9383351": [
+     "2025-08-15T14:26:47.568Z",
+     "2025-08-13",
+     null
+    ],
+    "9382360": [
+     "2025-08-19T19:35:12.386Z",
+     "2025-08-13",
+     {
+      "tipo": "Apartamento",
+      "precio": 4500000,
+      "admin": null,
+      "area": 130,
+      "hab": 3,
+      "banos": 2,
+      "parq": 2,
+      "lat": 6.1523148373836,
+      "lon": -75.61174037524991,
+      "wa": "573015513657",
+      "m": "Sabaneta",
+      "b": "Alto las Flores",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2FsdF8xNzU1MTAwNjQ1LTA2MjZfMzEyMC5qcGVnIiwiZWRpdHMiOnsibm9ybWFsaXNlIjp0cnVlLCJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+      "x": false
+     }
+    ],
+    "9370378": [
+     "2025-08-14T14:07:01.982Z",
+     "2025-08-14",
+     null
+    ],
+    "9363566": [
+     "2025-08-06T20:09:12.008Z",
+     "2025-08-06",
+     null
+    ],
+    "9362781": [
+     "2025-08-08T13:44:11.682Z",
+     "2025-06-12",
+     null
+    ],
+    "9276717": [
+     "2025-08-11T20:00:32.196Z",
+     "2025-07-03",
+     null
+    ],
+    "9165725": [
+     "2026-12-02T13:44:07.376Z",
+     "2025-06-05",
+     null
+    ],
+    "9165659": [
+     "2026-12-02T13:44:07.258Z",
+     "2025-06-04",
+     null
+    ],
+    "8987744": [
+     "2026-12-02T13:44:07.500Z",
+     "2025-04-11",
+     null
+    ],
+    "8307279": [
+     "2026-12-02T13:44:07.954Z",
+     "2024-12-03",
+     {
+      "tipo": "Apartamento",
+      "precio": 3200000,
+      "admin": null,
+      "area": 106,
+      "hab": 0,
+      "banos": 1,
+      "parq": 0,
+      "lat": 6.242425631201676,
+      "lon": -75.5671218710579,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "San Diego",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfbG9jYWxfZW5fZWxfc2VjdG9yXzE3MzMyNDQ2NzQtNzg2M18yMzUzLmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "8299981": [
+     "2026-12-02T13:44:07.849Z",
+     "2024-11-29",
+     null
+    ],
+    "8133317": [
+     "2026-12-02T13:44:07.732Z",
+     "2024-09-30",
+     null
+    ],
+    "7515464": [
+     "2024-06-06T14:38:09.352Z",
+     "2024-06-05",
+     {
+      "tipo": "Apartamento",
+      "precio": 1950000,
+      "admin": null,
+      "area": 57,
+      "hab": 2,
+      "banos": 1,
+      "parq": 0,
+      "lat": 6.151584634798452,
+      "lon": -75.63961386680604,
+      "wa": "573015513657",
+      "m": "La Estrella",
+      "b": "Quintas de la Quinta",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTU2MjAyNDA2MDUwMzA1MTguanBlZyIsImVkaXRzIjp7Im5vcm1hbGlzZSI6dHJ1ZSwicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+      "x": false
+     }
+    ],
+    "7492479": [
+     "2026-12-02T13:44:07.150Z",
+     "2024-05-29",
+     null
+    ],
+    "7432454": [
+     "2026-11-17T18:40:14.877Z",
+     "2024-04-30",
+     null
+    ],
+    "7293859": [
+     "2026-12-02T13:44:06.245Z",
+     "2024-02-22",
+     null
+    ],
+    "7272656": [
+     "2026-12-02T13:44:06.389Z",
+     "2024-02-14",
+     null
+    ],
+    "6970278": [
+     "2023-09-23T14:22:38.424Z",
+     "2023-09-21",
+     null
+    ],
+    "6962379": [
+     "2023-09-23T14:22:17.759Z",
+     "2023-09-19",
+     {
+      "tipo": "Apartamento",
+      "precio": 4300000,
+      "admin": null,
+      "area": 150,
+      "hab": 4,
+      "banos": 3,
+      "parq": 2,
+      "lat": 6.242627000000001,
+      "lon": -75.6009922,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Laureles",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FycmVuZGFtb3NfZXhjZWxlbnRlX2Nhc2FfZW5fZV8xNjk1MTI5MDM0LTk0NDdfNDc1MS5qcGciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "6957195": [
+     "2023-09-23T14:22:18.141Z",
+     "2023-09-18",
+     {
+      "tipo": "Apartamento",
+      "precio": 4000000,
+      "admin": null,
+      "area": 85,
+      "hab": 3,
+      "banos": 2,
+      "parq": 1,
+      "lat": 6.195467095897195,
+      "lon": -75.57658195495607,
+      "wa": "573015513657",
+      "m": "Medellín",
+      "b": "Poblado",
+      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTUxMDIwMjMwOTE4MDgyOTI1LmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
+      "x": false
+     }
+    ],
+    "6949361": [
+     "2023-09-23T14:21:56.756Z",
+     "2023-09-14",
+     null
+    ],
+    "6938823": [
+     "2023-09-23T14:21:37.300Z",
+     "2023-09-12",
+     null
+    ],
+    "6937462": [
+     "2023-09-23T14:21:37.311Z",
+     "2023-09-11",
+     null
     ]
    }
   },
@@ -8430,6 +8417,10 @@
    "10621628",
    "10621637",
    "10623784",
+   "10626170",
+   "10626250",
+   "10626283",
+   "10626366",
    "7357870",
    "7359174",
    "7390756",
@@ -8465,19 +8456,16 @@
   "vistos": [
    "13138",
    "14249",
-   "14711",
    "14782",
    "14901",
    "14931",
    "16215",
    "16219",
-   "16225",
    "16228",
    "16229",
    "16238",
    "9334",
-   "9434",
-   "9442"
+   "9434"
   ],
   "ok": true
  },
