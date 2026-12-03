@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 1,
+   "cursor": 18,
    "paginas": 32,
    "ciclos": 29
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 131
+   "ciclos": 132
   },
   "envigado": {
    "cursor": 1,
    "paginas": 2,
-   "ciclos": 131
+   "ciclos": 132
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 131
+   "ciclos": 132
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 131
+   "ciclos": 132
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 269,
    "ciclos": 44
   },
   "envigado": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 409,
    "ciclos": 44
   },
   "itagui": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 100,
    "ciclos": 44
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 1,
    "paginas": 54,
-   "ciclos": 44
+   "ciclos": 45
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 101,
+   "cursor": 1,
    "paginas": 116,
-   "ciclos": 21
+   "ciclos": 22
   },
   "sabaneta": {
-   "cursor": 21,
+   "cursor": 1,
    "paginas": 35,
-   "ciclos": 65
+   "ciclos": 66
   },
   "envigado": {
-   "cursor": 41,
+   "cursor": 1,
    "paginas": 48,
-   "ciclos": 43
+   "ciclos": 44
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 132,
-   "paginas": 7
+   "ciclos": 133,
+   "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 132,
+   "ciclos": 133,
    "paginas": 8
   }
  },
@@ -393,7 +393,7 @@
   },
   "inicio": 0,
   "peticiones": 57,
-  "ciclos": 105
+  "ciclos": 106
  },
  "espaciourbano": {
   "listas": {
@@ -438,7 +438,7 @@
     "max": 1826265
    }
   },
-  "ciclos": 107,
+  "ciclos": 108,
   "cursor": [
    0,
    1
@@ -2801,15 +2801,15 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796267393,
+  "ultima_descarga": 1796277310,
   "inicializado": true
  },
  "doomos": {
   "fechas": {
    "2026-11-14": 33,
-   "2026-11-13": 59,
-   "2026-11-12": 44,
-   "2026-11-11": 107,
+   "2026-11-13": 60,
+   "2026-11-12": 45,
+   "2026-11-11": 109,
    "2026-11-10": 32,
    "2026-11-09": 37,
    "2026-11-06": 1,
@@ -2817,7 +2817,7 @@
    "2026-11-04": 5,
    "2026-11-15": 2,
    "2026-11-17": 61,
-   "2026-11-18": 67,
+   "2026-11-18": 68,
    "2026-11-19": 51,
    "2026-11-20": 64,
    "2026-11-21": 56,
@@ -3500,7 +3500,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 107
+  "corridas": 108
  },
  "softinm": {
   "ok": true
