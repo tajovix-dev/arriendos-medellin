@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 18,
+   "cursor": 33,
    "paginas": 32,
    "ciclos": 29
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 140
+   "ciclos": 141
   },
   "envigado": {
    "cursor": 1,
    "paginas": 2,
-   "ciclos": 140
+   "ciclos": 141
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 140
+   "ciclos": 141
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 140
+   "ciclos": 141
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 261,
    "ciclos": 47
   },
   "envigado": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 400,
    "ciclos": 47
   },
   "itagui": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 106,
    "ciclos": 47
   },
   "la-estrella": {
-   "cursor": 1,
-   "paginas": 49,
+   "cursor": 26,
+   "paginas": 56,
    "ciclos": 49
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 41,
+   "cursor": 61,
    "paginas": 116,
    "ciclos": 23
   },
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 36,
    "ciclos": 70
   },
   "envigado": {
-   "cursor": 41,
+   "cursor": 1,
    "paginas": 48,
-   "ciclos": 46
+   "ciclos": 47
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 141,
+   "ciclos": 142,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 141,
+   "ciclos": 142,
    "paginas": 8
   }
  },
@@ -132,8 +132,13 @@
     ],
     [
      1900001,
-     2000000,
+     1998125,
      9
+    ],
+    [
+     1998126,
+     2000000,
+     60
     ]
    ],
    "apartaestudio/sabaneta": [
@@ -349,13 +354,8 @@
     ],
     [
      1700001,
-     1799999,
+     1800000,
      11
-    ],
-    [
-     1800000,
-     1800000,
-     33
     ],
     [
      1800001,
@@ -382,8 +382,8 @@
    ]
   },
   "inicio": 0,
-  "peticiones": 56,
-  "ciclos": 114
+  "peticiones": 69,
+  "ciclos": 115
  },
  "espaciourbano": {
   "listas": {
@@ -431,7 +431,7 @@
   "ciclos": 115,
   "cursor": [
    0,
-   1
+   10
   ]
  },
  "arrendamientosenvigado": {
@@ -2791,13 +2791,13 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796360495,
+  "ultima_descarga": 1796371920,
   "inicializado": true
  },
  "doomos": {
   "fechas": {
    "2026-11-14": 33,
-   "2026-11-13": 68,
+   "2026-11-13": 69,
    "2026-11-12": 47,
    "2026-11-11": 113,
    "2026-11-10": 32,
@@ -2807,8 +2807,8 @@
    "2026-11-04": 5,
    "2026-11-15": 2,
    "2026-11-17": 61,
-   "2026-11-18": 76,
-   "2026-11-19": 56,
+   "2026-11-18": 77,
+   "2026-11-19": 57,
    "2026-11-20": 64,
    "2026-11-21": 56,
    "2026-11-22": 6,
@@ -2821,29 +2821,10 @@
    "2026-11-29": 5,
    "2026-11-30": 52,
    "2026-12-01": 59,
-   "2026-12-02": 58
+   "2026-12-02": 58,
+   "2026-12-03": 20
   },
   "ids_fecha": [
-   895591,
-   895822,
-   895837,
-   895840,
-   895987,
-   895994,
-   896003,
-   896006,
-   896032,
-   896038,
-   896041,
-   896053,
-   896113,
-   896119,
-   896186,
-   896244,
-   896378,
-   896389,
-   896401,
-   896459,
    896460,
    896499,
    896501,
@@ -3423,7 +3404,27 @@
    908051,
    908078,
    908083,
-   908386
+   908386,
+   908594,
+   908677,
+   908685,
+   908799,
+   908800,
+   908807,
+   908812,
+   908814,
+   908820,
+   908824,
+   908826,
+   908828,
+   908830,
+   908856,
+   908863,
+   908885,
+   908894,
+   908897,
+   908902,
+   908905
   ],
   "coords_genericas": [
    [
@@ -3495,7 +3496,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 116
+  "corridas": 117
  },
  "softinm": {
   "ok": true
