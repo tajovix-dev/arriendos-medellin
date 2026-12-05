@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 18,
+   "cursor": 33,
    "paginas": 40,
    "ciclos": 32
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 153
+   "ciclos": 154
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 153
+   "ciclos": 154
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 153
+   "ciclos": 154
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 6,
-   "ciclos": 153
+   "ciclos": 154
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 277,
-   "ciclos": 51
+   "ciclos": 52
   },
   "envigado": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 385,
-   "ciclos": 51
+   "ciclos": 52
   },
   "itagui": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 111,
-   "ciclos": 51
+   "ciclos": 52
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 57,
    "ciclos": 53
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 61,
+   "cursor": 81,
    "paginas": 117,
    "ciclos": 25
   },
   "sabaneta": {
-   "cursor": 21,
+   "cursor": 1,
    "paginas": 36,
-   "ciclos": 76
+   "ciclos": 77
   },
   "envigado": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 48,
    "ciclos": 51
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 154,
+   "ciclos": 155,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 154,
+   "ciclos": 155,
    "paginas": 8
   }
  },
@@ -383,7 +383,7 @@
   },
   "inicio": 0,
   "peticiones": 55,
-  "ciclos": 127
+  "ciclos": 128
  },
  "espaciourbano": {
   "listas": {
@@ -397,7 +397,7 @@
    },
    "10005-1": {
     "paginas": 25,
-    "max": 1826897
+    "max": 1826912
    },
    "10005-4": {
     "paginas": 1,
@@ -428,7 +428,7 @@
     "max": 1826877
    }
   },
-  "ciclos": 126,
+  "ciclos": 127,
   "cursor": [
    0,
    1
@@ -2795,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796499371,
+  "ultima_descarga": 1796509234,
   "inicializado": true
  },
  "doomos": {
@@ -2813,7 +2813,7 @@
    "2026-11-17": 61,
    "2026-11-18": 79,
    "2026-11-19": 59,
-   "2026-11-20": 73,
+   "2026-11-20": 74,
    "2026-11-21": 56,
    "2026-11-22": 6,
    "2026-11-23": 52,
@@ -3501,7 +3501,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 129
+  "corridas": 130
  },
  "softinm": {
   "ok": true
