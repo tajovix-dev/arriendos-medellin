@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 33,
-   "paginas": 40,
-   "ciclos": 34
+   "cursor": 1,
+   "paginas": 39,
+   "ciclos": 35
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 160
+   "ciclos": 161
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 160
+   "ciclos": 161
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 160
+   "ciclos": 161
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 6,
-   "ciclos": 160
+   "ciclos": 161
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 202,
    "ciclos": 54
   },
   "envigado": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 303,
    "ciclos": 54
   },
   "itagui": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 83,
    "ciclos": 54
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 1,
    "paginas": 41,
-   "ciclos": 56
+   "ciclos": 57
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 81,
+   "cursor": 101,
    "paginas": 118,
    "ciclos": 26
   },
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 36,
    "ciclos": 80
   },
   "envigado": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 48,
    "ciclos": 53
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 161,
+   "ciclos": 162,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 161,
+   "ciclos": 162,
    "paginas": 8
   }
  },
@@ -154,8 +154,13 @@
     ],
     [
      1700000,
+     1849999,
+     19
+    ],
+    [
+     1850000,
      2000000,
-     14
+     11
     ]
    ],
    "apartamento/envigado": [
@@ -377,8 +382,8 @@
    ]
   },
   "inicio": 0,
-  "peticiones": 55,
-  "ciclos": 134
+  "peticiones": 56,
+  "ciclos": 135
  },
  "espaciourbano": {
   "listas": {
@@ -423,7 +428,7 @@
     "max": 1826877
    }
   },
-  "ciclos": 133,
+  "ciclos": 134,
   "cursor": [
    0,
    1
@@ -2790,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796574152,
+  "ultima_descarga": 1796585699,
   "inicializado": true
  },
  "doomos": {
@@ -3497,7 +3502,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 136
+  "corridas": 137
  },
  "softinm": {
   "ok": true
@@ -4320,26 +4325,6 @@
       "x": false
      }
     ],
-    "10593798": [
-     "portal",
-     "2026-11-17",
-     {
-      "tipo": "Apartamento",
-      "precio": 1700000,
-      "admin": null,
-      "area": 45,
-      "hab": 2,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.28233,
-      "lon": -75.610035,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Robledo la Aurora",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3JvYl8xNzk0OTI3NDAxLTI4MjdfMTQzLmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
-      "x": false
-     }
-    ],
     "10584324": [
      "portal",
      "2026-11-13",
@@ -4397,46 +4382,6 @@
       "m": "Medellín",
       "b": "Barrio Cristobal",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Jhcl8xNzk0MzQwMzEwLTYxOTVfMzk4MS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10560809": [
-     "portal",
-     "2026-11-09",
-     {
-      "tipo": "Apartamento",
-      "precio": 1600000,
-      "admin": null,
-      "area": 60,
-      "hab": 2,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.284637,
-      "lon": -75.610578,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Robledo Pajarito",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3JvYl8xNzk0MjM1MTU1LTA2NzlfMjE0OC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10556603": [
-     "portal",
-     "2026-11-06",
-     {
-      "tipo": "Apartamento",
-      "precio": 1430000,
-      "admin": null,
-      "area": 37,
-      "hab": 1,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.244277,
-      "lon": -75.565692,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Centro",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Nlbl8xNzkzOTkzNjMyLTEwOTJfOTYzMC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
       "x": false
      }
     ],
@@ -4720,26 +4665,6 @@
       "x": false
      }
     ],
-    "10512776": [
-     "portal",
-     "2026-11-05",
-     {
-      "tipo": "Apartamento",
-      "precio": 1500000,
-      "admin": null,
-      "area": 45,
-      "hab": 3,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.28224,
-      "lon": -75.610096,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Robledo la Aurora",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNDMwOTUxMTIwMjYxMTA1MDQwMTM3LmpwZWciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
     "10511945": [
      "portal",
      "2026-10-21",
@@ -4877,26 +4802,6 @@
       "m": "Medellín",
       "b": "Centro",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Nlbl8xNzkxMjMwNzA4LTY3NzdfMzYwMS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10462978": [
-     "portal",
-     "2026-10-02",
-     {
-      "tipo": "Apartamento",
-      "precio": 1700000,
-      "admin": null,
-      "area": 40,
-      "hab": 2,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.242387,
-      "lon": -75.553031,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "La Milagrosa",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhXzE3OTA5NjcxNzMtNzI0OV81MjIwLmpwZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6NzQzLCJmaXQiOiJjb250YWluIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19fX0=",
       "x": false
      }
     ],
@@ -5297,26 +5202,6 @@
       "m": "Medellín",
       "b": "Enciso",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2VuY18xNzk1NDY0MjgyLTU2MThfNzg0Mi5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10610454": [
-     "portal",
-     "2026-11-24",
-     {
-      "tipo": "Apartamento",
-      "precio": 1400000,
-      "admin": null,
-      "area": 33,
-      "hab": 1,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.248695,
-      "lon": -75.557738,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Boston",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2Jvc18xNzk1NTI2MjA4LTc2OTNfNDM1NC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
       "x": false
      }
     ],
@@ -8790,7 +8675,6 @@
    "10456134",
    "10460611",
    "10460714",
-   "10462978",
    "10468318",
    "10471853",
    "10471900",
@@ -8811,7 +8695,6 @@
    "10511714",
    "10511742",
    "10511945",
-   "10512776",
    "10512862",
    "10513165",
    "10513180",
@@ -8832,15 +8715,12 @@
    "10552655",
    "10552658",
    "10555643",
-   "10556603",
-   "10560809",
    "10560928",
    "10569471",
    "10569523",
    "10577347",
    "10584324",
    "10584721",
-   "10593798",
    "10594816",
    "10596588",
    "10596670",
@@ -8850,7 +8730,6 @@
    "10603867",
    "10603960",
    "10608874",
-   "10610454",
    "10610554",
    "10610627",
    "10610730",
