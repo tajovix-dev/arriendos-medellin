@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 18,
+   "cursor": 33,
    "paginas": 32,
    "ciclos": 35
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 164
+   "ciclos": 165
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 164
+   "ciclos": 165
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 164
+   "ciclos": 165
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 164
+   "ciclos": 165
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 201,
    "ciclos": 55
   },
   "envigado": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 302,
    "ciclos": 55
   },
   "itagui": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 83,
    "ciclos": 55
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 1,
    "paginas": 41,
-   "ciclos": 58
+   "ciclos": 59
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 41,
+   "cursor": 61,
    "paginas": 118,
    "ciclos": 27
   },
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 36,
    "ciclos": 82
   },
   "envigado": {
-   "cursor": 41,
+   "cursor": 1,
    "paginas": 48,
-   "ciclos": 54
+   "ciclos": 55
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 165,
+   "ciclos": 166,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 165,
+   "ciclos": 166,
    "paginas": 8
   }
  },
@@ -191,8 +191,13 @@
     ],
     [
      1970001,
-     2000000,
+     1998125,
      1
+    ],
+    [
+     1998126,
+     2000000,
+     24
     ]
    ],
    "apartaestudio/envigado": [
@@ -377,8 +382,8 @@
    ]
   },
   "inicio": 0,
-  "peticiones": 55,
-  "ciclos": 138
+  "peticiones": 62,
+  "ciclos": 139
  },
  "espaciourbano": {
   "listas": {
@@ -423,7 +428,7 @@
     "max": 1826877
    }
   },
-  "ciclos": 137,
+  "ciclos": 138,
   "cursor": [
    0,
    1
@@ -2790,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796619399,
+  "ultima_descarga": 1796631465,
   "inicializado": true
  },
  "doomos": {
@@ -2824,19 +2829,9 @@
    "2026-12-03": 57,
    "2026-12-04": 62,
    "2026-12-05": 34,
-   "2026-12-06": 2
+   "2026-12-06": 12
   },
   "ids_fecha": [
-   898927,
-   898931,
-   898935,
-   898960,
-   898981,
-   898992,
-   898995,
-   899053,
-   899191,
-   899197,
    899218,
    899237,
    899255,
@@ -3426,7 +3421,17 @@
    910627,
    910646,
    910736,
-   910737
+   910737,
+   910779,
+   910814,
+   910831,
+   910866,
+   910867,
+   910912,
+   910936,
+   910941,
+   910945,
+   910947
   ],
   "coords_genericas": [
    [
@@ -3498,7 +3503,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 140
+  "corridas": 141
  },
  "softinm": {
   "ok": true
