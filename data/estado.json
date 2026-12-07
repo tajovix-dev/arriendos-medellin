@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 18,
+   "cursor": 33,
    "paginas": 32,
    "ciclos": 35
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 166
+   "ciclos": 167
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 166
+   "ciclos": 167
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 166
+   "ciclos": 167
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 166
+   "ciclos": 167
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 1,
-   "paginas": 201,
+   "cursor": 26,
+   "paginas": 279,
    "ciclos": 56
   },
   "envigado": {
-   "cursor": 1,
-   "paginas": 302,
+   "cursor": 26,
+   "paginas": 392,
    "ciclos": 56
   },
   "itagui": {
-   "cursor": 1,
-   "paginas": 83,
+   "cursor": 26,
+   "paginas": 111,
    "ciclos": 56
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 1,
    "paginas": 41,
-   "ciclos": 59
+   "ciclos": 60
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 81,
+   "cursor": 101,
    "paginas": 118,
    "ciclos": 27
   },
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 36,
    "ciclos": 83
   },
   "envigado": {
-   "cursor": 21,
+   "cursor": 41,
    "paginas": 48,
    "ciclos": 55
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 167,
+   "ciclos": 168,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 167,
+   "ciclos": 168,
    "paginas": 8
   }
  },
@@ -187,7 +187,7 @@
     [
      1900000,
      1970000,
-     17
+     18
     ],
     [
      1970001,
@@ -383,13 +383,13 @@
   },
   "inicio": 0,
   "peticiones": 55,
-  "ciclos": 140
+  "ciclos": 141
  },
  "espaciourbano": {
   "listas": {
    "10001-1": {
     "paginas": 30,
-    "max": 1826862
+    "max": 1826952
    },
    "10001-4": {
     "paginas": 2,
@@ -420,7 +420,7 @@
     "max": 1801774
    },
    "10000-1": {
-    "paginas": 111,
+    "paginas": 110,
     "max": 1826882
    },
    "10000-4": {
@@ -428,7 +428,7 @@
     "max": 1826877
    }
   },
-  "ciclos": 139,
+  "ciclos": 140,
   "cursor": [
    0,
    1
@@ -2795,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796640936,
+  "ultima_descarga": 1796652156,
   "inicializado": true
  },
  "doomos": {
@@ -2829,11 +2829,9 @@
    "2026-12-03": 57,
    "2026-12-04": 62,
    "2026-12-05": 34,
-   "2026-12-06": 12
+   "2026-12-06": 14
   },
   "ids_fecha": [
-   899218,
-   899237,
    899255,
    899270,
    899279,
@@ -3422,9 +3420,11 @@
    910646,
    910736,
    910737,
+   910740,
    910779,
    910814,
    910831,
+   910859,
    910866,
    910867,
    910912,
@@ -3503,7 +3503,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 142
+  "corridas": 143
  },
  "softinm": {
   "ok": true
@@ -5166,26 +5166,6 @@
       "x": false
      }
     ],
-    "10584721": [
-     "portal",
-     "2026-11-13",
-     {
-      "tipo": "Apartamento",
-      "precio": 1000000,
-      "admin": null,
-      "area": 37,
-      "hab": 1,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.284126,
-      "lon": -75.602285,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "Robledo la Campiña",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX3JvYl8xNzk0NjAxMTIzLTQyNDhfODg1Ny5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
     "10608874": [
      "portal",
      "2026-11-23",
@@ -5263,26 +5243,6 @@
       "m": "Medellín",
       "b": "La Milagrosa",
       "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhXzE3OTU1MjgzNjUtMjYwOV80MC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0MywiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-      "x": false
-     }
-    ],
-    "10610792": [
-     "portal",
-     "2026-11-24",
-     {
-      "tipo": "Apartamento",
-      "precio": 850000,
-      "admin": null,
-      "area": 30,
-      "hab": 1,
-      "banos": 1,
-      "parq": 0,
-      "lat": 6.237063,
-      "lon": -75.554164,
-      "wa": "573015513657",
-      "m": "Medellín",
-      "b": "La Milagrosa",
-      "img": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2FwYXJ0YW1lbnRvX2VuX2FycmllbmRvX2VuX2xhXzE3OTU1MzMwNzEtNDMwNF85NDIuanBnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
       "x": false
      }
     ],
@@ -8721,7 +8681,6 @@
    "10569523",
    "10577347",
    "10584324",
-   "10584721",
    "10594816",
    "10596588",
    "10596670",
@@ -8735,7 +8694,6 @@
    "10610627",
    "10610730",
    "10610781",
-   "10610792",
    "10612949",
    "10615406",
    "10615456",
