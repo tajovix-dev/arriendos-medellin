@@ -33475,11 +33475,10 @@
    }
   },
   "ae-79958": {
-   "huella": "ae-79958|cc-3904512|1700000",
+   "huella": "ae-79958|1700000",
    "exp": {
     "ids": [
-     "ae-79958",
-     "cc-3904512"
+     "ae-79958"
     ],
     "precio": 1700000,
     "hab": 2,
@@ -33507,7 +33506,7 @@
     "conjunto": null,
     "conjunto_origen": null,
     "disponible": true,
-    "publicado": "2026-10-07",
+    "publicado": null,
     "modificado": null,
     "en_pagina_desde": "2026-11-16",
     "video": false,
@@ -33522,15 +33521,6 @@
       "modificado": null,
       "anunciante": "Arrendamientos Envigado",
       "tel": "6044446868"
-     },
-     {
-      "fuente": "Ciencuadras",
-      "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-betania-sabaneta-3904512",
-      "disponible": true,
-      "publicado": "2026-10-07",
-      "modificado": null,
-      "anunciante": "ARRENDAMIENTOS ENVIGADO",
-      "tel": "573166333336"
      }
     ],
     "rasgos": {
@@ -33541,10 +33531,10 @@
      "ascensor": false,
      "piscina": false,
      "parqueadero": false,
-     "loma": true,
+     "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción Hermoso apartamento ubicado en el sector Betania de Sabaneta, una zona tranquila y de excelente valorización que destaca por su inmejorable ubicación cerca de comercios y transporte. El inmueble cuenta con una amplia y muy iluminada sala-comedor gracias a su ventanal con vista a la calle, dos cómodas habitaciones dotadas de clósets, una moderna cocina integral y calentador a gas. Además, ofrece unos acabados impecables y un ambiente fresco y acogedor, listo para habitar. Zonas comunes Independiente Explorar cercanías directions_bus Transporte público shopping_bag Centros comerciales shopping_cart Supermercados school Educación medical_services Salud park Parques Terminal yarumito",
+    "desc": "Hermoso apartamento ubicado en el sector Betania de Sabaneta, una zona tranquila y de excelente valorización que destaca por su inmejorable ubicación cerca de comercios y transporte. El inmueble cuenta con una amplia y muy iluminada sala-comedor gracias a su ventanal con vista a la calle, dos cómodas habitaciones dotadas de clósets, una moderna cocina integral y calentador a gas. Además, ofrece unos acabados impecables y un ambiente fresco y acogedor, listo para habitar.",
     "codigos": [],
     "alias": [],
     "ubicacion": {
@@ -33747,33 +33737,34 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-04T11:49-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
-     "Lleva 58 días publicado: pregunta si sigue libre."
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
    },
    "opinion": {
     "id": "ae-79958",
     "veredicto": "con reservas",
-    "puntaje": 5,
-    "resumen": "El apartamento está cerca del metro y servicios, pero no tiene portería/vigilancia, y el barrio tiene riesgo de deslizamientos y un operativo antidrogas, lo que genera reservas.",
+    "puntaje": 6,
+    "frase": "Cerca de todo en Sabaneta pero con solo un baño y sin portería.",
+    "resumen": "Cumple en ubicación y precio, pero tiene un solo baño y el anuncio no menciona vigilancia privada ni conjunto cerrado.",
     "a_favor": [
-     "Cercanía a la estación Sabaneta del metro (781 m).",
-     "Buena oferta de supermercados, centros comerciales, colegios y parques.",
-     "Precio dentro del presupuesto y con 2 habitaciones y 1 baño."
+     "Excelente cercanía al parque y comercio de Sabaneta",
+     "Precio dentro del presupuesto ($1.700.000)",
+     "Dos habitaciones luminosas"
     ],
     "en_contra": [
-     "No menciona portería ni vigilancia, una prioridad clave.",
-     "Solo tiene 1 baño, cuando el perfil busca 2 o más.",
-     "El barrio San Isidro tiene riesgo de deslizamiento documentado (tragedia en mayo 2025) y un operativo antidrogas."
+     "Solo tiene un baño (el perfil pide 2)",
+     "No menciona portería ni vigilancia",
+     "Riesgo de deslizamiento documentado en el barrio"
     ],
     "preguntar": [
-     "¿El edificio cuenta con portería o algún sistema de seguridad?",
-     "¿Hay medidas de mitigación de riesgos por deslizamientos en la zona?",
-     "¿Es posible que el apartamento tenga 2 baños?"
+     "¿El edificio cuenta con portería o algún sistema de vigilancia?",
+     "¿Por qué el apartamento solo tiene un baño si el área es de 65 m²?",
+     "¿Existen afectaciones recientes en el sector por temas de lluvias?"
     ],
-    "fecha": "2026-11-20T16:23-05:00"
+    "transporte": "A 13 min a pie (0.9 km) de la estación Metro Sabaneta y rutas integradas frecuentes muy cerca.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3920783": {
@@ -44351,7 +44342,7 @@
       1550000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «El Dorado», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -80461,7 +80452,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Al Metro La Estrella son 48 min a pie (3.6 km): toca bus o carro."
     ]
@@ -141683,7 +141674,7 @@
     "v": 6,
     "barrio": "Fátima",
     "sector": {
-     "nombre": "Fátima",
+     "nombre": null,
      "via": "Calle 47",
      "referencias": [
       "Parque Obrero (91 m)",
@@ -141695,12 +141686,12 @@
      ],
      "celda": "6.172,-75.612"
     },
-    "sector_en_texto": "Fátima",
+    "sector_en_texto": null,
     "texto_dice_otro_barrio": null,
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
-    "disponible": true,
+    "disponible": false,
     "publicado": null,
     "modificado": null,
     "en_pagina_desde": "2026-11-16",
@@ -141711,7 +141702,7 @@
      {
       "fuente": "Metrocuadrado",
       "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-itagui-fatima-2-habitaciones-5-banos/2895-M6133918",
-      "disponible": true,
+      "disponible": false,
       "publicado": null,
       "modificado": null,
       "anunciante": "Inmobiliaria",
@@ -141723,17 +141714,14 @@
      "vigilancia": false,
      "unidad_cerrada": false,
      "en_casa": false,
-     "ascensor": true,
+     "ascensor": false,
      "piscina": false,
-     "parqueadero": true,
+     "parqueadero": false,
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Acerca de este inmueble HERMOSO APARTAMENTO EN ARRIENDO - SECTOR FÁTIMA Código 32889 Se arrienda apartamento en el barrio Fátima, un sector tranquilo, ubicado en el piso 3, sin ascensor ni parqueadero, de un edificio residencial, ofreciendo un ambiente acogedor, iluminado y con buena ventilación natural, seguro y con excelente ubicación dentro de la ciudad, ideal para quienes buscan comodidad y fácil acceso a transporte y servicios. El inmueble cuenta con un área aproximada de 65 metros cuadrados, distribuidos de manera funcional para brindar confort y practicidad. Dispone de dos alcobas amplias, perfectas para el descanso o para adecuar una de ellas como estudio u oficina. El apartamento cu",
-    "codigos": [
-     "2895",
-     "32889"
-    ],
+    "desc": "",
+    "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "exacta",
@@ -141922,8 +141910,9 @@
       1500000
      ]
     ],
-    "fecha": "2026-12-01T22:06-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
+     "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Barrio Fátima: seguridad media-baja, con precaución."
     ]
@@ -141982,7 +141971,7 @@
     "pin_en_otro_barrio": "Cañaveralejo",
     "conjunto": "Antares del Sur",
     "conjunto_origen": "mapa (a menos de 90 m del pin)",
-    "disponible": true,
+    "disponible": false,
     "publicado": null,
     "modificado": null,
     "en_pagina_desde": "2026-11-16",
@@ -141993,7 +141982,7 @@
      {
       "fuente": "Metrocuadrado",
       "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-sabaneta-entreamigos-2-habitaciones-5-banos/2895-M6594820",
-      "disponible": true,
+      "disponible": false,
       "publicado": null,
       "modificado": null,
       "anunciante": "Inmobiliaria",
@@ -142005,17 +141994,14 @@
      "vigilancia": false,
      "unidad_cerrada": false,
      "en_casa": false,
-     "ascensor": true,
+     "ascensor": false,
      "piscina": false,
-     "parqueadero": true,
-     "loma": true,
+     "parqueadero": false,
+     "loma": false,
      "dice_venta": false
     },
-    "desc": "Acerca de este inmueble CÓMODO APARTAMENTO EN ARRIENDO - SECTOR ENTREAMIGOS Código 33710 Apartamento en arriendo en el sector de Entreamigos, ubicado en el piso 6, sin ascensor ni parqueadero, lo que permite disfrutar de buena iluminación natural y ventilación. Cuenta con un área aproximada de 75 metros cuadrados, ofreciendo espacios cómodos y bien distribuidos, una zona residencial muy apetecida por su tranquilidad, excelente ubicación y cercanía a parques, supermercados, transporte público y zonas comerciales. Dispone de 2 alcobas, ideales para el descanso y la comodidad, además de 2 baños, brindando mayor privacidad y funcionalidad para sus ocupantes. La cocina integral está diseñada para",
-    "codigos": [
-     "2895",
-     "33710"
-    ],
+    "desc": "",
+    "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "exacta",
@@ -142214,8 +142200,9 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-01T22:06-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
+     "Ya no está disponible en ninguna de sus páginas.",
      "El portal dice barrio «Entreamigos», pero el pin cae en el barrio «Cañaveralejo».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -142488,7 +142475,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -142804,7 +142791,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -142849,17 +142836,23 @@
     "municipio": "Itagüí",
     "barrio_portal": "Villa Paula",
     "v": 6,
-    "barrio": "Villa Paula",
+    "barrio": "Santa María",
     "sector": {
      "nombre": "común",
-     "via": null,
-     "referencias": [],
-     "quebradas": [],
-     "celda": null
+     "via": "Carrera 50",
+     "referencias": [
+      "Institución Cristo Rey (163 m)",
+      "Centro Educativo Aventureros (178 m)",
+      "CIS Comfama Itagüí (238 m)"
+     ],
+     "quebradas": [
+      "Quebrada Doña María (262 m)"
+     ],
+     "celda": "6.172,-75.604"
     },
     "sector_en_texto": "común",
     "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
+    "pin_en_otro_barrio": "Santa María",
     "conjunto": null,
     "conjunto_origen": null,
     "disponible": true,
@@ -142897,15 +142890,73 @@
     ],
     "alias": [],
     "ubicacion": {
-     "tipo": "punto genérico (lo usan varias inmobiliarias)",
+     "tipo": "de la ficha",
      "lat": 6.17364,
-     "lon": -75.60563
+     "lon": -75.60563,
+     "osm": {
+      "barrio": "Santa María",
+      "via": "Carrera 50",
+      "municipio": "Itagüí"
+     }
     },
     "metro": {
      "estacion": "Envigado",
      "m_linea_recta": 955
     },
-    "recorridos": null,
+    "recorridos": [
+     {
+      "lugar": "Metro Envigado",
+      "linea_recta_km": 1.0,
+      "pie_km": 1.4,
+      "pie_min": 18,
+      "carro_km": 2.2,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 1.2,
+      "pie_km": 1.6,
+      "pie_min": 22,
+      "carro_km": 1.8,
+      "carro_min": 4
+     },
+     {
+      "lugar": "Parque principal de Itagüí",
+      "linea_recta_km": 0.4,
+      "pie_km": 0.5,
+      "pie_min": 6,
+      "carro_km": 1.0,
+      "carro_min": 2
+     },
+     {
+      "lugar": "Centro Comercial Itagüí",
+      "linea_recta_km": 0.3,
+      "pie_km": 0.4,
+      "pie_min": 5,
+      "carro_km": 0.5,
+      "carro_min": 2
+     },
+     {
+      "lugar": "HOSPITAL",
+      "linea_recta_km": 0.9,
+      "pie_km": 1.0,
+      "pie_min": 14,
+      "carro_km": 1.5,
+      "carro_min": 3
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 9.5,
+      "carro_km": 11.0,
+      "carro_min": 13
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 5.2,
+      "carro_km": 6.4,
+      "carro_min": 7
+     }
+    ],
     "cerca": {
      "supermercados": [
       {
@@ -143008,18 +143059,20 @@
      ]
     },
     "barrio_ficha": {
-     "nombre": "Villa Paula",
+     "nombre": "Santa María",
      "seguridad": "media",
-     "recomendacion": "recomendado",
+     "recomendacion": "con precaución",
      "terreno": "plano",
-     "razon": "Céntrico y plano, sin noticias negativas propias ni problemas graves. La información es limitada.",
+     "razon": "Bien ubicado y económico, pero en 2026 hubo homicidios ligados a bandas y hay riesgo documentado de inundación cerca de la quebrada. Conviene evitar los edificios a orillas de la Doña María.",
      "negativos": [
-      "Corte de agua por daño de tubería que afectó a Villa Paula, Asturias y otros barrios (hecho puntual)",
-      "Cercanía a la zona industrial y al tráfico del centro"
+      "En 2026 hubo homicidios en el barrio: un venezolano asesinado el 13 de junio y otro hombre baleado dentro de una vivienda. El Colombiano relaciona los hechos en Santa María y El Rosario con la disputa de El Ajizal",
+      "En mayo de 2025 la quebrada Doña María se desbordó en Santa María 2 (carrera 48 entre la calle 72 y la carrera 49) y dañó vehículos",
+      "Mucha actividad comercial y de bodegas, con tráfico y ruido"
      ],
      "positivos": [
-      "Comuna 1, cerca del centro",
-      "Hay apartamentos de 2-3 habitaciones en unidades (anuncios en Metrocuadrado)"
+      "Sector comercial con el Centro de la Moda y la Central Mayorista cerca, y transporte frecuente",
+      "Precios más contenidos que en Ditaires o Suramérica",
+      "Telemedellín lo menciona entre los barrios destacados por su desarrollo y servicios (esa lista se hizo con IA)"
      ]
     },
     "hist": [
@@ -143028,9 +143081,9 @@
       1750000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
-     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
+     "El portal dice barrio «Villa Paula», pero el pin cae en el barrio «Santa María».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
    },
@@ -143628,7 +143681,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -143918,7 +143971,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Hay una cárcel a 986 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
@@ -143967,14 +144020,10 @@
     "barrio": "María Auxiliadora",
     "sector": {
      "nombre": null,
-     "via": "Carrera 38",
-     "referencias": [
-      "Colegio José María Berrio (181 m)",
-      "Escuela Rural María Auxiliadora (328 m)",
-      "Jardín Infantil La Gacela (346 m)"
-     ],
+     "via": null,
+     "referencias": [],
      "quebradas": [],
-     "celda": "6.152,-75.600"
+     "celda": null
     },
     "sector_en_texto": null,
     "texto_dice_otro_barrio": null,
@@ -144016,73 +144065,15 @@
     ],
     "alias": [],
     "ubicacion": {
-     "tipo": "exacta",
+     "tipo": "punto genérico (lo usan varias inmobiliarias)",
      "lat": 6.15225,
-     "lon": -75.59982,
-     "osm": {
-      "barrio": null,
-      "via": "Carrera 38",
-      "municipio": "Envigado"
-     }
+     "lon": -75.59982
     },
     "metro": {
      "estacion": "Itagüí",
      "m_linea_recta": 1415
     },
-    "recorridos": [
-     {
-      "lugar": "Metro Itagüí",
-      "linea_recta_km": 1.4,
-      "pie_km": 2.0,
-      "pie_min": 27,
-      "carro_km": 3.4,
-      "carro_min": 8
-     },
-     {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 1.9,
-      "pie_km": 2.4,
-      "pie_min": 33,
-      "carro_km": 2.8,
-      "carro_min": 6
-     },
-     {
-      "lugar": "Parque principal de Sabaneta",
-      "linea_recta_km": 1.7,
-      "pie_km": 2.2,
-      "pie_min": 29,
-      "carro_km": 2.2,
-      "carro_min": 6
-     },
-     {
-      "lugar": "Mall Señorial",
-      "linea_recta_km": 0.9,
-      "pie_km": 1.8,
-      "pie_min": 24,
-      "carro_km": 2.1,
-      "carro_min": 5
-     },
-     {
-      "lugar": "Clínica de la Policía",
-      "linea_recta_km": 1.1,
-      "pie_km": 2.0,
-      "pie_min": 26,
-      "carro_km": 2.4,
-      "carro_min": 5
-     },
-     {
-      "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 11.5,
-      "carro_km": 12.9,
-      "carro_min": 17
-     },
-     {
-      "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 7.1,
-      "carro_km": 8.6,
-      "carro_min": 11
-     }
-    ],
+    "recorridos": null,
     "cerca": {
      "supermercados": [
       {
@@ -144182,8 +144173,9 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
+     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
    },
@@ -144657,7 +144649,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -145160,7 +145152,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 32 min a pie (2.4 km): toca bus o carro."
@@ -145372,7 +145364,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Hay una cárcel a 1084 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
@@ -145421,7 +145413,7 @@
     "v": 6,
     "barrio": "San Antonio de Prado",
     "sector": {
-     "nombre": null,
+     "nombre": "común",
      "via": "Calle 42 Sur",
      "referencias": [
       "Jardín Infantil Capullos de Seda (219 m)",
@@ -145432,7 +145424,7 @@
      ],
      "celda": "6.184,-75.648"
     },
-    "sector_en_texto": null,
+    "sector_en_texto": "común",
     "texto_dice_otro_barrio": null,
     "pin_en_otro_barrio": null,
     "conjunto": null,
@@ -145448,7 +145440,7 @@
      {
       "fuente": "Alberto Álvarez",
       "url": "https://albertoalvarez.com/inmuebles/detalle/arrendamientos/apartamento/AA-96595/san-antonio-de-prado-medellin",
-      "disponible": true,
+      "disponible": null,
       "publicado": "2026-10-16",
       "modificado": null,
       "anunciante": "Alberto Álvarez",
@@ -145475,7 +145467,7 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción Apartamento en arriendo en San Antonio de Prado, ubicado en unidad cerrada, ideal para quienes buscan tranquilidad, comodidad y bienestar. Disfruta de una agradable vista campestre y un entorno tranquilo, perfecto para compartir en familia y descansar del ritmo de la ciudad. Cuenta con parqueaderos comunes, fácil acceso al transporte público y cercanía a establecimientos comerciales, supermercados y servicios esenciales. Su excelente ubicación te permite disfrutar de la comodidad de tener todo lo que necesitas cerca, sin renunciar a la tranquilidad de un ambiente residencial. ¡Haz de este apartamento tu próximo hogar! Contáctanos y agenda tu visita. Características principales 2 ",
+    "desc": "Acerca de este inmueble Apartamento disponible para arriendo en san Antonio de prado, cuenta con 36 metros cuadrados distribuidos en 2 alcobas, un baño, cocina integral, sala comedor y zona de ropas, en unidad cerrada, parqueadero comunal. no pierdas la oportunidad de vivir en este maravilloso lugar INDIKA Antigüedad: Entre 0 y 5 años Barrio común: San Antonio Del Prado Código: 509-M7064209 Reportar anuncio Cerrar ",
     "codigos": [
      "509"
     ],
@@ -145610,9 +145602,9 @@
       1500000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
-     "Lleva 47 días publicado: pregunta si sigue libre.",
+     "Lleva 52 días publicado: pregunta si sigue libre.",
      "El Metro Sabaneta queda a 7.1 km por vía: no es caminable."
     ]
    },
@@ -145916,7 +145908,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Industriales son 40 min a pie (3.0 km): toca bus o carro."
@@ -146207,7 +146199,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "La descripción lo ubica en «Pan de azúcar», que es otro barrio distinto de «Cañaveralejo». Pide la dirección."
     ]
@@ -146815,7 +146807,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El portal dice barrio «San Antonio de Prado», pero el pin cae en el barrio «Conquistadores».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -147105,7 +147097,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": []
    },
    "opinion": {
@@ -147150,7 +147142,7 @@
      "nombre": "Colombia",
      "via": "Carrera 45",
      "referencias": [
-      "Savia salud EPS (71 m)",
+      "Savia salud EPS (72 m)",
       "Salud SURA (165 m)",
       "D1 (268 m)"
      ],
@@ -147199,9 +147191,9 @@
     ],
     "alias": [],
     "ubicacion": {
-     "tipo": "exacta",
-     "lat": 6.227293968200684,
-     "lon": -75.57379150390625,
+     "tipo": "de la ficha",
+     "lat": 6.227294,
+     "lon": -75.57379,
      "osm": {
       "barrio": "Colombia",
       "via": "Carrera 45",
@@ -147302,7 +147294,7 @@
      "salud": [
       {
        "nombre": "Savia salud EPS",
-       "m": 71
+       "m": 72
       },
       {
        "nombre": "Salud SURA",
@@ -147342,7 +147334,7 @@
       },
       {
        "nombre": "MIRADOR",
-       "m": 765
+       "m": 766
       }
      ],
      "paraderos": 5,
@@ -147374,7 +147366,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -147573,7 +147565,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -147766,7 +147758,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -148015,7 +148007,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Pan de Azúcar», pero el pin cae en el barrio «Cañaveralejo».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -148215,7 +148207,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -148766,7 +148758,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "El portal dice barrio «Belen el Porvenir», pero el pin cae en el barrio «Belén Los Alpes».",
@@ -149072,7 +149064,7 @@
       1650000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "La descripción lo ubica en «Poblado del sur», que es otro barrio distinto de «Las Brisas». Pide la dirección.",
      "Es un apartamento en una casa (no en conjunto).",
@@ -149340,7 +149332,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada La Chocha pasa a 14 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -149386,17 +149378,20 @@
     "municipio": "Sabaneta",
     "barrio_portal": "María Auxiliadora",
     "v": 6,
-    "barrio": "María Auxiliadora",
+    "barrio": "Las Lomitas",
     "sector": {
      "nombre": "común",
-     "via": null,
-     "referencias": [],
+     "via": "Carrera 38",
+     "referencias": [
+      "Colegio José María Berrio (114 m)",
+      "Escuela Rural María Auxiliadora (290 m)"
+     ],
      "quebradas": [],
-     "celda": null
+     "celda": "6.152,-75.600"
     },
     "sector_en_texto": "común",
     "texto_dice_otro_barrio": null,
-    "pin_en_otro_barrio": null,
+    "pin_en_otro_barrio": "Las Lomitas",
     "conjunto": "Cerrada Con Piscina",
     "conjunto_origen": "anuncio",
     "disponible": true,
@@ -149434,15 +149429,73 @@
     ],
     "alias": [],
     "ubicacion": {
-     "tipo": "punto genérico (lo usan varias inmobiliarias)",
-     "lat": 6.1515053,
-     "lon": -75.6001572
+     "tipo": "de la ficha",
+     "lat": 6.1515055,
+     "lon": -75.60016,
+     "osm": {
+      "barrio": "Las Lomitas",
+      "via": "Carrera 38",
+      "municipio": "Envigado"
+     }
     },
     "metro": {
      "estacion": "Itagüí",
      "m_linea_recta": 1466
     },
-    "recorridos": null,
+    "recorridos": [
+     {
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 1.4,
+      "pie_km": 2.0,
+      "pie_min": 27,
+      "carro_km": 3.4,
+      "carro_min": 8
+     },
+     {
+      "lugar": "Metro Sabaneta",
+      "linea_recta_km": 1.9,
+      "pie_km": 2.4,
+      "pie_min": 33,
+      "carro_km": 2.8,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Parque principal de Sabaneta",
+      "linea_recta_km": 1.7,
+      "pie_km": 2.2,
+      "pie_min": 29,
+      "carro_km": 2.2,
+      "carro_min": 6
+     },
+     {
+      "lugar": "Mall Señorial",
+      "linea_recta_km": 0.9,
+      "pie_km": 1.8,
+      "pie_min": 24,
+      "carro_km": 2.1,
+      "carro_min": 5
+     },
+     {
+      "lugar": "Clínica de la Policía",
+      "linea_recta_km": 1.1,
+      "pie_km": 2.0,
+      "pie_min": 26,
+      "carro_km": 2.4,
+      "carro_min": 5
+     },
+     {
+      "lugar": "Centro de Medellín (Parque Berrío)",
+      "linea_recta_km": 11.5,
+      "carro_km": 12.9,
+      "carro_min": 17
+     },
+     {
+      "lugar": "El Poblado (estación Poblado)",
+      "linea_recta_km": 7.1,
+      "carro_km": 8.6,
+      "carro_min": 11
+     }
+    ],
     "cerca": {
      "supermercados": [],
      "centros_comerciales": [
@@ -149464,7 +149517,7 @@
       },
       {
        "nombre": "Centro Comercial Outlet Mayorca Etapa I",
-       "m": 1266
+       "m": 1265
       }
      ],
      "salud": [
@@ -149511,20 +149564,20 @@
      "quebradas": []
     },
     "barrio_ficha": {
-     "nombre": "María Auxiliadora",
-     "seguridad": "media",
+     "nombre": "Las Lomitas",
+     "seguridad": "media-alta",
      "recomendacion": "con precaución",
-     "terreno": "ondulado",
-     "razon": "Céntrico y con servicios, pero con un par de hechos puntuales reportados y poca información para confirmar tendencia.",
+     "terreno": "lomas fuertes",
+     "razon": "Tranquilo y verde, pero las lomas fuertes y la lejanía de servicios pesan, y hubo un caso puntual de extorsión en la vereda.",
      "negativos": [
-      "Hechos puntuales: homicidio a bala (fecha incierta) y atraco a barbería",
-      "Afluencia de visitantes al santuario",
-      "Calles congestionadas"
+      "Lomas pronunciadas y dependencia de vehículo",
+      "Desvíos de rutas de bus en el corredor Las Lomitas",
+      "Tráfico por constructoras"
      ],
      "positivos": [
-      "Cerca del santuario y del centro",
-      "Buena oferta de comercio",
-      "Precios más moderados"
+      "Mucho verde, descrito como pulmón de Sabaneta",
+      "Ambiente tranquilo con unidades cerradas",
+      "Vistas al valle"
      ]
     },
     "hist": [
@@ -149533,9 +149586,9 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
-     "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta."
+     "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas»."
     ]
    },
    "opinion": {
@@ -149624,91 +149677,91 @@
     "alias": [],
     "ubicacion": {
      "tipo": "punto general del barrio",
-     "lat": 6.17302,
-     "lon": -75.57632
+     "lat": 6.17276,
+     "lon": -75.57701
     },
     "metro": {
      "estacion": "Ayurá",
-     "m_linea_recta": 1814
+     "m_linea_recta": 1794
     },
     "recorridos": null,
     "cerca": {
      "supermercados": [
       {
        "nombre": "Distribuidora Santa Barbara",
-       "m": 295
+       "m": 221
       },
       {
        "nombre": "Mercados La Hermandad",
-       "m": 592
+       "m": 567
       },
       {
        "nombre": "Supermercado La Paz",
-       "m": 687
+       "m": 621
       }
      ],
      "centros_comerciales": [
       {
        "nombre": "La Casona",
-       "m": 987
+       "m": 943
       },
       {
        "nombre": "Terracina Plaza",
-       "m": 1012
+       "m": 1059
       },
       {
        "nombre": "City Plaza",
-       "m": 1110
+       "m": 1107
       },
       {
        "nombre": "Mall Villa Grande",
-       "m": 1171
+       "m": 1154
       },
       {
        "nombre": "San Lucas Plaza",
-       "m": 1192
+       "m": 1265
       }
      ],
      "salud": [
       {
        "nombre": "Clínica Santa Gertrudis",
-       "m": 781
+       "m": 703
       },
       {
        "nombre": "Hospital Manuel Uribe Angel",
-       "m": 804
+       "m": 742
       },
       {
        "nombre": "Clínica las Americas del Sur",
-       "m": 1001
+       "m": 962
       }
      ],
      "colegios": [
       {
        "nombre": "I.E. Marie Poussepin",
-       "m": 192
+       "m": 150
       },
       {
        "nombre": "José Miguel de la Calle",
-       "m": 530
-      },
-      {
-       "nombre": "Mañanitas Maternal Prees Sede Benedictinos",
-       "m": 566
+       "m": 454
       },
       {
        "nombre": "Colegio Internacional de Medellin",
-       "m": 592
+       "m": 558
+      },
+      {
+       "nombre": "Institución Educativa Dario de Bedout",
+       "m": 566
       },
       {
        "nombre": "Preescolar Tuti",
-       "m": 616
+       "m": 569
       }
      ],
      "parques": [
       {
        "nombre": "plaza verde",
-       "m": 726
+       "m": 752
       }
      ],
      "paraderos": 0,
@@ -149737,7 +149790,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
@@ -149831,91 +149884,91 @@
     "alias": [],
     "ubicacion": {
      "tipo": "punto general del barrio",
-     "lat": 6.17302,
-     "lon": -75.57632
+     "lat": 6.17276,
+     "lon": -75.57701
     },
     "metro": {
      "estacion": "Ayurá",
-     "m_linea_recta": 1814
+     "m_linea_recta": 1794
     },
     "recorridos": null,
     "cerca": {
      "supermercados": [
       {
        "nombre": "Distribuidora Santa Barbara",
-       "m": 295
+       "m": 221
       },
       {
        "nombre": "Mercados La Hermandad",
-       "m": 592
+       "m": 567
       },
       {
        "nombre": "Supermercado La Paz",
-       "m": 687
+       "m": 621
       }
      ],
      "centros_comerciales": [
       {
        "nombre": "La Casona",
-       "m": 987
+       "m": 943
       },
       {
        "nombre": "Terracina Plaza",
-       "m": 1012
+       "m": 1059
       },
       {
        "nombre": "City Plaza",
-       "m": 1110
+       "m": 1107
       },
       {
        "nombre": "Mall Villa Grande",
-       "m": 1171
+       "m": 1154
       },
       {
        "nombre": "San Lucas Plaza",
-       "m": 1192
+       "m": 1265
       }
      ],
      "salud": [
       {
        "nombre": "Clínica Santa Gertrudis",
-       "m": 781
+       "m": 703
       },
       {
        "nombre": "Hospital Manuel Uribe Angel",
-       "m": 804
+       "m": 742
       },
       {
        "nombre": "Clínica las Americas del Sur",
-       "m": 1001
+       "m": 962
       }
      ],
      "colegios": [
       {
        "nombre": "I.E. Marie Poussepin",
-       "m": 192
+       "m": 150
       },
       {
        "nombre": "José Miguel de la Calle",
-       "m": 530
-      },
-      {
-       "nombre": "Mañanitas Maternal Prees Sede Benedictinos",
-       "m": 566
+       "m": 454
       },
       {
        "nombre": "Colegio Internacional de Medellin",
-       "m": 592
+       "m": 558
+      },
+      {
+       "nombre": "Institución Educativa Dario de Bedout",
+       "m": 566
       },
       {
        "nombre": "Preescolar Tuti",
-       "m": 616
+       "m": 569
       }
      ],
      "parques": [
       {
        "nombre": "plaza verde",
-       "m": 726
+       "m": 752
       }
      ],
      "paraderos": 0,
@@ -149944,7 +149997,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
@@ -150208,7 +150261,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -150474,7 +150527,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -150739,7 +150792,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Ya no está disponible en ninguna de sus páginas.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -150964,7 +151017,7 @@
       750000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Alta Vista pasa a 79 m: pregunta si el edificio ha tenido problemas con crecientes.",
@@ -151070,7 +151123,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -151382,7 +151435,7 @@
       900000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -151608,7 +151661,7 @@
     ],
     "alias": [],
     "ubicacion": {
-     "tipo": "exacta",
+     "tipo": "de la ficha",
      "lat": 6.157559,
      "lon": -75.583331,
      "osm": {
@@ -151736,7 +151789,7 @@
       1300000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El portal dice barrio «San Rafael», pero el pin cae en el barrio «Gualandayes».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -151864,7 +151917,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -151991,7 +152044,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152109,7 +152162,7 @@
       790000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152357,7 +152410,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152460,7 +152513,7 @@
       1750000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152562,7 +152615,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152666,7 +152719,7 @@
       1400000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152766,7 +152819,7 @@
       1450000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -152882,7 +152935,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -153162,7 +153215,7 @@
       1050000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El portal dice barrio «Villa Paula», pero el pin cae en el barrio «Santa María».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -153548,7 +153601,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "La Quebrada Doña María pasa a 108 m: pregunta si el edificio ha tenido problemas con crecientes."
@@ -153595,13 +153648,13 @@
     "v": 6,
     "barrio": "San Antonio de Prado",
     "sector": {
-     "nombre": null,
+     "nombre": "Bavaria de La Estrella",
      "via": null,
      "referencias": [],
      "quebradas": [],
      "celda": null
     },
-    "sector_en_texto": null,
+    "sector_en_texto": "Bavaria de La Estrella",
     "texto_dice_otro_barrio": null,
     "pin_en_otro_barrio": null,
     "conjunto": null,
@@ -153635,7 +153688,7 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "",
+    "desc": "Descripción Descubre el espacio perfecto para hacer realidad tu proyecto empresarial $2,500,000 Apartamento - 4140 Arriendo 110 m 2 3 Alcobas 2.0 Baños Envigado, Las Flores APARTAMENTO EN ENVIGADO , LAS FLORES Tu Nuevo Espacio de Vida Te Espera Descubre este excepcional apartamento de 110 metros cuadrados ubicado en el c $3,800,000 Apartamento - 4139 Arriendo 75 m 2 3 Alcobas 4.0 Baños Envigado, Zuñiga # APARTAMENTO EN ENVIGADO - ZUÑIGA ## Tu Nuevo Espacio de Vida Te Espera Descubre el confort y la modernidad en este excepcional apartamento de 75 met $5,200,000 Apartamento - 4137 Arriendo 70 m 2 4 Alcobas 2.0 Baños Itagüí, San Jose APARTAMENTO EN SAN JOSÉ, ITAGÜÍ - TU NUEVO HOGAR TE ESPERA D",
     "codigos": [],
     "alias": [],
     "ubicacion": {
@@ -153669,7 +153722,7 @@
       950000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -154052,7 +154105,7 @@
       950000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -154173,7 +154226,7 @@
       1600000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -154292,7 +154345,7 @@
       1000000
      ]
     ],
-    "fecha": "2026-12-02T00:51-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -215302,10 +215355,9 @@
    }
   },
   "cc-3945090": {
-   "huella": "cc-3945090|lw-estrella-9748|1900000",
+   "huella": "cc-3945090|1900000",
    "exp": {
     "ids": [
-     "lw-estrella-9748",
      "cc-3945090"
     ],
     "precio": 1900000,
@@ -215346,15 +215398,6 @@
     "tour": null,
     "versiones": [
      {
-      "fuente": "Inmobiliaria La Estrella",
-      "url": "https://www.inmobiliarialaestrella.com/detalle-propiedad/apartamento-enarriendo-en-la-estrella-9748",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria La Estrella",
-      "tel": "6042500646"
-     },
-     {
       "fuente": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-san-miguel-la-estrella-3945090",
       "disponible": true,
@@ -215379,11 +215422,16 @@
     "codigos": [
      "9748"
     ],
-    "alias": [],
+    "alias": [
+     [
+      "cc-3945090",
+      "lw-estrella-9748"
+     ]
+    ],
     "ubicacion": {
      "tipo": "de la ficha",
-     "lat": 6.1189914,
-     "lon": -75.6360515,
+     "lat": 6.118991,
+     "lon": -75.636052,
      "osm": {
       "barrio": null,
       "via": "Calle 100",
@@ -215487,34 +215535,34 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-06T21:06-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El Metro La Estrella queda a 5.7 km por vía: no es caminable."
     ]
    },
    "opinion": {
     "id": "cc-3945090",
-    "veredicto": "recomendable",
-    "puntaje": 8,
-    "frase": "Unidad cerrada con piscina y vigilancia, cumpliendo todas las prioridades del perfil.",
-    "resumen": "Excelente opción en conjunto cerrado con portería 24 horas, 3 habitaciones y 2 baños por $1.900.000 (ligeramente por encima del presupuesto base).",
+    "veredicto": "con reservas",
+    "puntaje": 7,
+    "frase": "Unidad muy completa con vigilancia, pero excede ligeramente el presupuesto y queda lejos.",
+    "resumen": "Ofrece 3 habitaciones, 2 baños y excelente conjunto con piscina y portería, pero el precio es superior y el metro no es caminable.",
     "a_favor": [
-     "Unidad cerrada con portería y vigilancia 24 horas",
-     "3 habitaciones, 2 baños y piscina",
-     "Entorno residencial tranquilo"
+     "Conjunto cerrado con portería y vigilancia 24 horas",
+     "3 habitaciones y 2 baños (cumple con creces)",
+     "Incluye piscina y zonas comunes completas"
     ],
     "en_contra": [
-     "Precio de $1.900.000 excede el tope de $1.700.000",
-     "Estación del metro muy lejana para ir a pie",
-     "Ubicado en La Tablaza, zona alejada del centro del Valle de Aburrá"
+     "Precio de $1.900.000 excede el presupuesto máximo",
+     "El metro de La Estrella queda lejos (3.9 km en línea recta)",
+     "Contexto municipal con alertas de lluvias y emergencias"
     ],
     "preguntar": [
-     "¿El valor de $1.900.000 incluye la administración de la copropiedad?",
-     "¿Qué rutas de transporte pasan exactamente frente a la unidad hacia el metro?",
-     "¿Cómo es el flujo vehicular en hora pico desde este sector?"
+     "¿El valor del arriendo incluye la administración?",
+     "¿Qué rutas de transporte público pasan exactamente frente a la unidad?",
+     "¿El apartamento cuenta con parqueadero asignado?"
     ],
-    "transporte": "Requiere uso de rutas integradas de bus desde la Calle 100 para conectar con la estación La Estrella.",
-    "fecha": "2026-12-07T00:03-05:00"
+    "transporte": "El metro queda lejos; se requiere bus integrado desde la Calle 100 para conectar con la estación La Estrella.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3945400": {
@@ -222062,12 +222110,10 @@
    }
   },
   "ae-80292": {
-   "huella": "ae-80292|cc-3905355|fr-194370879|1550000",
+   "huella": "ae-80292|1550000",
    "exp": {
     "ids": [
-     "fr-194370879",
-     "ae-80292",
-     "cc-3905355"
+     "ae-80292"
     ],
     "precio": 1550000,
     "hab": 1,
@@ -222084,7 +222130,7 @@
      "referencias": [
       "Cefit (195 m)",
       "Escuela de Artes Débora Arango Pérez (203 m)",
-      "Parque Urbano El Dorado (214 m)"
+      "Parque Urbano El Dorado (215 m)"
      ],
      "quebradas": [],
      "celda": "6.164,-75.584"
@@ -222095,22 +222141,13 @@
     "conjunto": null,
     "conjunto_origen": null,
     "disponible": true,
-    "publicado": "2026-10-07",
-    "modificado": "2026-11-04",
-    "en_pagina_desde": "2026-11-14",
+    "publicado": null,
+    "modificado": null,
+    "en_pagina_desde": "2026-11-16",
     "video": false,
     "videos": [],
     "tour": null,
     "versiones": [
-     {
-      "fuente": "Fincaraíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-mesa-envigado/194370879",
-      "disponible": true,
-      "publicado": "2026-10-07",
-      "modificado": "2026-11-04",
-      "anunciante": "Arrendamientos Envigado",
-      "tel": null
-     },
      {
       "fuente": "Arrendamientos Envigado",
       "url": "https://arrendamientosenvigadosa.com.co/inmueble/apartamento-arriendo-envigado-mesa-80292",
@@ -222119,15 +222156,6 @@
       "modificado": null,
       "anunciante": "Arrendamientos Envigado",
       "tel": "6044446868"
-     },
-     {
-      "fuente": "Ciencuadras",
-      "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-mesa-envigado-3905355",
-      "disponible": true,
-      "publicado": "2026-10-07",
-      "modificado": null,
-      "anunciante": "ARRENDAMIENTOS ENVIGADO",
-      "tel": "573166333336"
      }
     ],
     "rasgos": {
@@ -222135,19 +222163,19 @@
      "vigilancia": false,
      "unidad_cerrada": false,
      "en_casa": false,
-     "ascensor": true,
+     "ascensor": false,
      "piscina": false,
      "parqueadero": false,
-     "loma": true,
+     "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción Apartamento en arriendo primer piso, ubicado en Envigado, barrio Mesa. Cuenta con 1 habitación con closet, 1 baño, cocina semi integral, zona de lavandería, patio, sala-comedor, cercano al parque principal de Envigado y parque urbano de Envigado. Con rutas del metro integradas a media cuadra. *** Código Fincaraíz: 194370879 Arrendamientos Envigado Completa tus datos para habilitar el medio de contacto Aceptas nuestros Términos y condiciones y Política de privacidad Contactar Apartamento en Arriendo en Mesa, Envigado es un Apartamento con 1 habitación, 1 baño y 45 m². Esta propiedad se encuentra disponible para arrendar y fue ingresada por Arrendamientos Envigado el 7 de octubre d",
+    "desc": "Apartamento en arriendo primer piso, ubicado en Envigado, barrio Mesa. Cuenta con 1 habitación con closet, 1 baño, cocina semi integral, zona de lavandería, patio, sala-comedor, cercano al parque principal de Envigado y parque urbano de Envigado. Con rutas del metro integradas a media cuadra.",
     "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "exacta",
-     "lat": 6.1656976,
-     "lon": -75.5852681,
+     "lat": 6.165698,
+     "lon": -75.585266,
      "osm": {
       "barrio": "La Paz",
       "via": "Carrera 37",
@@ -222156,7 +222184,7 @@
     },
     "metro": {
      "estacion": "Envigado",
-     "m_linea_recta": 1643
+     "m_linea_recta": 1644
     },
     "recorridos": [
      {
@@ -222242,7 +222270,7 @@
       },
       {
        "nombre": "City Plaza",
-       "m": 1327
+       "m": 1326
       },
       {
        "nombre": "La Casona",
@@ -222282,13 +222310,13 @@
       },
       {
        "nombre": "Jardín Infantil Mundo Kids",
-       "m": 290
+       "m": 291
       }
      ],
      "parques": [
       {
        "nombre": "Parque Urbano El Dorado",
-       "m": 214
+       "m": 215
       },
       {
        "nombre": "Parque amaneceres",
@@ -222327,41 +222355,40 @@
     },
     "hist": [
      [
-      "2026-11-14",
+      "2026-11-16",
       1550000
      ]
     ],
-    "fecha": "2026-12-02T22:16-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El portal dice barrio «Mesa», pero el pin cae en el barrio «La Paz».",
      "La descripción lo ubica en «Mesa», que es otro barrio distinto de «La Paz». Pide la dirección.",
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
-     "Lleva 56 días publicado: pregunta si sigue libre."
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
    },
    "opinion": {
     "id": "ae-80292",
     "veredicto": "no recomendable",
-    "puntaje": 3,
-    "frase": "Apartamento sin portería, barrio con poca información de seguridad.",
-    "resumen": "El apartamento no menciona portería ni vigilancia. El barrio La Paz tiene muy poca información para evaluar su seguridad, lo que genera incertidumbre. Además, hay una inconsistencia en el barrio del anuncio.",
+    "puntaje": 4,
+    "frase": "Solo una habitación, un baño y sin portería ni vigilancia.",
+    "resumen": "No cumple con el requisito mínimo de habitaciones ni baños, y el anuncio omite por completo la seguridad y portería.",
     "a_favor": [
-     "Cercano al parque principal de Envigado",
-     "Rutas del metro integradas a media cuadra",
-     "Edificio con ascensor"
+     "Cerca al parque principal de Envigado y comercio",
+     "Precio accesible dentro del presupuesto",
+     "Rutas integradas del metro cerca"
     ],
     "en_contra": [
-     "No menciona portería ni vigilancia",
-     "Muy poca información para evaluar la seguridad del barrio",
-     "Inconsistencia en el barrio del anuncio"
+     "Tiene solo 1 habitación y 1 baño",
+     "No menciona portería, vigilancia ni conjunto cerrado",
+     "Incongruencia en la dirección entre el portal y el pin"
     ],
     "preguntar": [
-     "¿El apartamento sigue disponible?",
-     "¿Cuál es la dirección exacta del apartamento?",
-     "¿El edificio cuenta con algún sistema de seguridad?"
+     "¿El edificio cuenta con algún tipo de vigilancia o portería?",
+     "¿Cuál es la dirección exacta ya que el portal y la descripción difieren?",
+     "¿Disponen de inmuebles de 2 o más habitaciones?"
     ],
-    "transporte": "El apartamento tiene rutas del metro integradas a media cuadra. El Metro Envigado queda a 3.0 km en carro (5 min) y el Metro Ayurá a 3.4 km en carro (5 min).",
-    "fecha": "2026-11-22T11:36-05:00"
+    "transporte": "A 27 min a pie de la estación Envigado, con rutas integradas a media cuadra.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "ae-80341": {
@@ -233203,11 +233230,10 @@
    }
   },
   "cc-3920767": {
-   "huella": "cc-3920767|lw-estrella-9707|1400000",
+   "huella": "cc-3920767|1400000",
    "exp": {
     "ids": [
-     "cc-3920767",
-     "lw-estrella-9707"
+     "cc-3920767"
     ],
     "precio": 1400000,
     "hab": 1,
@@ -233250,15 +233276,6 @@
       "modificado": null,
       "anunciante": "ALQUIVENTAS  S A S",
       "tel": "3217158566"
-     },
-     {
-      "fuente": "Inmobiliaria La Estrella",
-      "url": "https://www.inmobiliarialaestrella.com/detalle-propiedad/apartaestudio-enarriendo-en-itagui-9707",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria La Estrella",
-      "tel": "6042500646"
      }
     ],
     "rasgos": {
@@ -233276,7 +233293,12 @@
     "codigos": [
      "9707"
     ],
-    "alias": [],
+    "alias": [
+     [
+      "cc-3920767",
+      "lw-estrella-9707"
+     ]
+    ],
     "ubicacion": {
      "tipo": "exacta",
      "lat": 6.162786,
@@ -233443,33 +233465,35 @@
       1400000
      ]
     ],
-    "fecha": "2026-12-06T21:06-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "Lleva 46 días publicado: pregunta si sigue libre."
     ]
    },
    "opinion": {
     "id": "cc-3920767",
     "veredicto": "no recomendable",
     "puntaje": 4,
-    "frase": "Muy pequeño (30 m²), una sola habitación y sin portería ni vigilancia.",
-    "resumen": "No cumple con el metraje, número de habitaciones ni baños exigidos por el buscador, aunque está cerca al metro.",
+    "frase": "Es un apartaestudio de una sola habitación sin portería ni ascensor.",
+    "resumen": "Incumple el perfil al ser un espacio muy reducido de una alcoba, un baño y sin portería ni vigilancia.",
     "a_favor": [
-     "Cercanía a la estación Sabaneta del metro",
-     "Precio dentro del presupuesto ($1.400.000)"
+     "Cerca de la estación Sabaneta y del Hospital del Sur",
+     "Precio económico ($1.400.000)",
+     "Cocina integral con red de gas"
     ],
     "en_contra": [
-     "Solo 1 habitación y 1 baño",
-     "Área muy reducida de 30 m²",
-     "El anuncio no menciona portería ni unidad cerrada"
+     "Solo tiene 1 habitación y 30 m² de área",
+     "No cuenta con ascensor ni parqueadero",
+     "El anuncio no menciona portería ni vigilancia"
     ],
     "preguntar": [
-     "¿El edificio cuenta con algún tipo de vigilancia o seguridad privada?",
-     "¿Dispone de espacio adicional o cuarto útil?",
-     "¿El apartamento es interior o exterior?"
+     "¿El edificio cuenta con algún celador o sistema de vigilancia?",
+     "¿El inmueble es un apartaestudio totalmente independiente?",
+     "¿Permiten mascotas en el edificio?"
     ],
-    "transporte": "Muy buena conexión, a unos 10 minutos a pie de la estación Sabaneta del metro.",
-    "fecha": "2026-12-07T00:03-05:00"
+    "transporte": "A 10 min a pie (0.7 km) de la estación Metro Sabaneta.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3922686": {
@@ -240715,11 +240739,10 @@
    }
   },
   "cc-3930544": {
-   "huella": "cc-3930544|lw-estrella-8561|1200000",
+   "huella": "cc-3930544|1200000",
    "exp": {
     "ids": [
-     "cc-3930544",
-     "lw-estrella-8561"
+     "cc-3930544"
     ],
     "precio": 1200000,
     "hab": 0,
@@ -240732,14 +240755,14 @@
     "barrio": "Samaria Et. I",
     "sector": {
      "nombre": "Samaria",
-     "via": "Calle 34",
+     "via": "Carrera 54",
      "referencias": [
-      "Centro Educativo San Nicolás (60 m)",
-      "Centro Educativo Galilei (74 m)",
-      "Centro Educativo Hispanoamericano (166 m)"
+      "Centro Educativo San Nicolás (70 m)",
+      "Centro Educativo Galilei (83 m)",
+      "Centro Educativo Hispanoamericano (157 m)"
      ],
      "quebradas": [
-      "Quebrada La Ospina (182 m)"
+      "Quebrada La Ospina (187 m)"
      ],
      "celda": "6.168,-75.624"
     },
@@ -240766,15 +240789,6 @@
       "modificado": null,
       "anunciante": "ALQUIVENTAS  S A S",
       "tel": "3217158566"
-     },
-     {
-      "fuente": "Inmobiliaria La Estrella",
-      "url": "https://www.inmobiliarialaestrella.com/detalle-propiedad/apartaestudio-enarriendo-en-itagui-8561",
-      "disponible": true,
-      "publicado": null,
-      "modificado": null,
-      "anunciante": "Inmobiliaria La Estrella",
-      "tel": "6042500646"
      }
     ],
     "rasgos": {
@@ -240792,20 +240806,25 @@
     "codigos": [
      "8561"
     ],
-    "alias": [],
+    "alias": [
+     [
+      "cc-3930544",
+      "lw-estrella-8561"
+     ]
+    ],
     "ubicacion": {
-     "tipo": "exacta",
-     "lat": 6.1674013,
-     "lon": -75.6240203,
+     "tipo": "de la ficha",
+     "lat": 6.167331,
+     "lon": -75.623945,
      "osm": {
       "barrio": null,
-      "via": "Calle 34",
+      "via": "Carrera 54",
       "municipio": "Itagüí"
      }
     },
     "metro": {
      "estacion": "Sabaneta",
-     "m_linea_recta": 1383
+     "m_linea_recta": 1372
     },
     "recorridos": [
      {
@@ -240865,75 +240884,79 @@
      "supermercados": [
       {
        "nombre": "Dollarcity",
-       "m": 515
+       "m": 507
       },
       {
        "nombre": "Olímpica San Pío",
-       "m": 530
+       "m": 519
+      },
+      {
+       "nombre": "La Gran Esquina",
+       "m": 797
       }
      ],
      "centros_comerciales": [
       {
        "nombre": "Deposito san pio",
-       "m": 363
+       "m": 352
       },
       {
        "nombre": "Tienda D1",
-       "m": 433
+       "m": 422
       },
       {
        "nombre": "Plaza Arrayanes",
-       "m": 529
+       "m": 520
       },
       {
        "nombre": "Complex ditaires",
-       "m": 592
+       "m": 603
       },
       {
        "nombre": "Éxito",
-       "m": 904
+       "m": 897
       }
      ],
      "salud": [
       {
        "nombre": "Hospital del sur",
-       "m": 309
+       "m": 298
       },
       {
        "nombre": "Hospital Del Sur",
-       "m": 349
+       "m": 337
       },
       {
        "nombre": "HOSPITAL",
-       "m": 377
+       "m": 365
       }
      ],
      "colegios": [
       {
        "nombre": "Centro Educativo San Nicolás",
-       "m": 60
+       "m": 70
       },
       {
        "nombre": "Centro Educativo Galilei",
-       "m": 74
+       "m": 83
       },
       {
        "nombre": "Centro Educativo Hispanoamericano",
-       "m": 166
+       "m": 157
       },
       {
        "nombre": "Institución Educativa Isolda Echavarria",
-       "m": 229
+       "m": 240
       },
       {
        "nombre": "Escuela Malta Cervunion",
-       "m": 244
+       "m": 243
       }
      ],
      "parques": [
       {
        "nombre": "Parque Ditaires",
-       "m": 407
+       "m": 417
       }
      ],
      "paraderos": 0,
@@ -240942,7 +240965,7 @@
      "quebradas": [
       {
        "nombre": "Quebrada La Ospina",
-       "m": 182
+       "m": 187
       }
      ]
     },
@@ -240953,7 +240976,7 @@
       1200000
      ]
     ],
-    "fecha": "2026-12-06T21:06-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -240962,23 +240985,25 @@
     "id": "cc-3930544",
     "veredicto": "no recomendable",
     "puntaje": 3,
-    "frase": "Apartaestudio de un solo ambiente (25 m²), sin habitaciones ni portería.",
-    "resumen": "Incumple totalmente con el número de habitaciones, baños y condiciones de conjunto cerrado solicitadas.",
+    "frase": "Apartaestudio de un solo ambiente, sin habitaciones separadas ni portería.",
+    "resumen": "No apto para quien busca 2 o más habitaciones y 2 baños; además carece de vigilancia y seguridad en conjunto.",
     "a_favor": [
-     "Precio económico de $1.200.000",
-     "Cercanía al Hospital del Sur en Itagüí"
+     "Cerca al parque Ditaires y Hospital del Sur",
+     "Precio económico ($1.200.000)",
+     "Comercio básico cercano"
     ],
     "en_contra": [
-     "Es un apartaestudio de un solo ambiente sin habitaciones independientes",
-     "Solo 1 baño",
-     "No cuenta con portería ni vigilancia informada"
+     "Es un apartaestudio de un solo ambiente (0 habitaciones independientes)",
+     "Solo 1 baño con ducha eléctrica",
+     "Sin portería ni vigilancia informada y reportes de cortes de agua en el barrio"
     ],
     "preguntar": [
-     "¿El inmueble cuenta con divisiones para habitación?",
-     "¿Existe vigilancia en el edificio?"
+     "¿El edificio cuenta con portería o celaduría?",
+     "¿Los cortes de agua en el sector Samaria son frecuentes?",
+     "¿Tienen disponibilidad de apartamentos de mayor tamaño?"
     ],
-    "transporte": "A unos 25 minutos a pie de la estación Sabaneta o uso de transporte local.",
-    "fecha": "2026-12-07T00:03-05:00"
+    "transporte": "A 25 min a pie de la estación Sabaneta y con acceso a transporte zonal cercano.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3930554": {
@@ -249240,11 +249265,12 @@
    }
   },
   "cc-3937953": {
-   "huella": "cc-3937953|fr-194513629|2000000",
+   "huella": "cc-3937953|fr-194513629|sfm-survivienda-2378|2000000",
    "exp": {
     "ids": [
      "fr-194513629",
-     "cc-3937953"
+     "cc-3937953",
+     "sfm-survivienda-2378"
     ],
     "precio": 2000000,
     "hab": 3,
@@ -249298,6 +249324,15 @@
       "modificado": null,
       "anunciante": "Inmobiliairia Survivienda",
       "tel": "3016706110"
+     },
+     {
+      "fuente": "Survivienda",
+      "url": "https://www.survivienda.com/inmueble/2378",
+      "disponible": true,
+      "publicado": null,
+      "modificado": null,
+      "anunciante": "Survivienda",
+      "tel": "6044489240"
      }
     ],
     "rasgos": {
@@ -249315,12 +249350,7 @@
     "codigos": [
      "2378"
     ],
-    "alias": [
-     [
-      "fr-194513629",
-      "sfm-survivienda-2378"
-     ]
-    ],
+    "alias": [],
     "ubicacion": {
      "tipo": "exacta",
      "lat": 6.1650389,
@@ -249504,7 +249534,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-06T21:06-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "El portal dice barrio «Mesa», pero el pin cae en el barrio «La Paz».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -249514,24 +249544,25 @@
     "id": "cc-3937953",
     "veredicto": "con reservas",
     "puntaje": 6,
-    "frase": "Amplio y bien ubicado en Envigado, pero sin portería ni unidad cerrada.",
-    "resumen": "Tiene 3 habitaciones y 2 baños por $2.000.000, superando el presupuesto y careciendo de vigilancia formal.",
+    "frase": "Amplio y bien ubicado en Envigado, pero sin portería ni vigilancia.",
+    "resumen": "Tiene 3 habitaciones y 2 baños dentro del presupuesto, pero al ser un inmueble sin portería ni unidad cerrada incumple una prioridad clave.",
     "a_favor": [
-     "Buen área de 75 m² con 3 habitaciones y 2 baños",
-     "Cercano al parque principal de Envigado y comercio"
+     "3 habitaciones y 2 baños con buen espacio (75 m²)",
+     "Cerca del Cefit y zonas comerciales de Envigado",
+     "Precio justo de $2.000.000 (en el límite superior)"
     ],
     "en_contra": [
-     "Precio de $2.000.000 supera el presupuesto máximo",
-     "El anuncio no menciona portería ni vigilancia",
-     "Ubicación en terreno ondulado/loma"
+     "No menciona portería, vigilancia ni conjunto cerrado",
+     "Loma pronunciada en el sector",
+     "Distancia considerable al metro a pie"
     ],
     "preguntar": [
      "¿El edificio cuenta con portero o sistema de cámaras de seguridad?",
-     "¿El valor del arriendo es negociable hasta $1.700.000?",
-     "¿Incluye parqueadero privado?"
+     "¿El valor incluye la administración?",
+     "¿El apartamento incluye parqueadero?"
     ],
-    "transporte": "Aproximadamente 30 minutos a pie de la estación Envigado del metro o uso de rutas integradas.",
-    "fecha": "2026-12-07T00:03-05:00"
+    "transporte": "A 30 min a pie de la estación Envigado; se requiere uso de bus o carro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3938007": {
@@ -305212,7 +305243,7 @@
     "codigos": [],
     "alias": [],
     "ubicacion": {
-     "tipo": "de la ficha",
+     "tipo": "exacta",
      "lat": 6.179582,
      "lon": -75.645194,
      "osm": {
@@ -305351,7 +305382,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "La Quebrada La Manguala pasa a 77 m: pregunta si el edificio ha tenido problemas con crecientes.",
      "Hay una cárcel a 1053 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
@@ -369382,7 +369413,7 @@
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción INMUEBLE EN UNIDAD CERRADA 2 ALCOBAS, SALA COMEDOR, 2 BAÑOS, BALCON, PISCINA, ZONA DE JUEGOS Características principales 2 Alcobas 2 Baños 60 m² Área 0 Parqueadero(s) Características Internas Calentador Garages: 0 Lavadero Baño social: Baño Social Características Externas Ubicación Contactarme con un asesor Contacta a nuestro asesor 0 /2000 Acepto política de tratamiento de datos Contactar asesor Propiedades Relacionadas Propiedades Relacionadas ¡Vive en La Aldea, La Estrella, y disfruta de una excelente ubicación! Este acogedor apartamento se encuentra cerca del parque principal de La Estrella, la estación de Policía y el Hospital de La Estrella, con fácil acceso a servicios, co",
+    "desc": "Descripción INMUEBLE EN UNIDAD CERRADA 2 ALCOBAS, SALA COMEDOR, 2 BAÑOS, BALCON, PISCINA, ZONA DE JUEGOS Características principales 2 Alcobas 2 Baños 60 m² Área 0 Parqueadero(s) Características Internas Calentador Garages: 0 Lavadero Baño social: Baño Social Características Externas Ubicación Contactarme con un asesor Contacta a nuestro asesor 0 /2000 Acepto política de tratamiento de datos Contactar asesor Propiedades Relacionadas Propiedades Relacionadas ¡Vive en el lugar que siempre soñaste! Moderno y amplio apartamento para estrenar, con una espectacular vista panorámica a la ciudad que te enamorará. Ubicado en un excelente sector, cerca del parque y con fácil acceso al transporte públi",
     "codigos": [],
     "alias": [],
     "ubicacion": {
@@ -369510,7 +369541,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Al Metro La Estrella son 48 min a pie (3.6 km): toca bus o carro."
     ]
@@ -417008,7 +417039,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -417228,7 +417259,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -417470,7 +417501,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas»."
     ]
@@ -417761,7 +417792,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Sabaneta Real», pero el pin cae en el barrio «San Isidro».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
@@ -417806,37 +417837,40 @@
     "municipio": "Sabaneta",
     "barrio_portal": "Virgen del Carmen",
     "v": 6,
-    "barrio": "San Isidro",
+    "barrio": "Virgen del Carmen",
     "sector": {
-     "nombre": null,
-     "via": "Carrera 42B",
-     "referencias": [
-      "Centro Educativo Cantos y Sonrisas Kids (48 m)",
-      "Guarderia y Preesc Antonino (97 m)",
-      "MerkaTodo (125 m)"
-     ],
+     "nombre": "La Igualdad",
+     "via": "Calle 137",
+     "referencias": [],
      "quebradas": [],
-     "celda": "6.156,-75.608"
+     "celda": "4.720,-74.048"
     },
-    "sector_en_texto": null,
+    "sector_en_texto": "La Igualdad",
     "texto_dice_otro_barrio": null,
     "pin_en_otro_barrio": null,
-    "conjunto": "Alcazar",
-    "conjunto_origen": "mapa (a menos de 90 m del pin)",
-    "disponible": true,
-    "publicado": "2026-11-26",
-    "modificado": "2026-11-26",
+    "conjunto": null,
+    "conjunto_origen": null,
+    "disponible": false,
+    "publicado": "2025-10-15",
+    "modificado": "2026-11-25",
     "en_pagina_desde": "2026-11-26",
-    "video": false,
-    "videos": [],
+    "video": true,
+    "videos": [
+     "https://youtu.be/5XnzVjoUkiM",
+     "https://youtu.be/XnX_TugPSQ0",
+     "https://youtu.be/f6TnaxctdKw",
+     "https://youtu.be/qPCLjK5WziM",
+     "https://youtu.be/B3v-AI8pI6I",
+     "https://youtu.be/YxTxua9j66o"
+    ],
     "tour": null,
     "versiones": [
      {
       "fuente": "Fincaraíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-virgen-del-carmen-sabaneta/194669821",
-      "disponible": true,
-      "publicado": "2026-11-26",
-      "modificado": "2026-11-26",
+      "disponible": false,
+      "publicado": "2025-10-15",
+      "modificado": "2026-11-25",
       "anunciante": "BEMSA",
       "tel": null
      }
@@ -417848,210 +417882,83 @@
      "en_casa": false,
      "ascensor": false,
      "piscina": false,
-     "parqueadero": false,
+     "parqueadero": true,
      "loma": false,
      "dice_venta": false
     },
-    "desc": "Descripción Ubicado en una de las zonas de mayor crecimiento y valorización del sur del Valle de Aburrá, este apartaestudio en Sabaneta es una excelente oportunidad para quienes buscan comodidad, conectividad y calidad de vida. Su entorno ofrece fácil acceso a transporte público, vías principales, comercio, zonas gastronómicas y espacios para el esparcimiento. Ideal para personas que valoran la cercanía a todo lo necesario para el día a día, en un sector tranquilo y con ambiente residencial. Sabaneta se destaca por su equilibrio entre lo urbano y lo natural, brindando un estilo de vida práctico sin alejarse de la calma. Una opción perfecta para quienes desean vivir o invertir en un municipio",
+    "desc": "APARTAMENTO EN ARRIENDO – LA IGUALDAD | KENNEDY, BOGOTÁ ¡Comodidad, excelente ubicación y espacios acogedores para disfrutar de una vida práctica y tranquila! Canon de arrendamiento: $1.350.000 mensuales Área: 50 m² Piso: Cuarto piso . Ubicación: Sector La Igualdad, Kennedy, Bogotá. Descubre este acogedor apartamento, ideal para quienes buscan comodidad y una buena distribución en un sector residencial del occidente de Bogotá. Sus espacios ofrecen un ambiente agradable para compartir en familia, con fácil acceso a importantes vías, zonas comerciales y lugares de recreación. CARACTERÍSTICAS DEL APARTAMENTO Sala-comedor, ideal para compartir y disfrutar en familia. Cocina con espacio para la p",
     "codigos": [],
     "alias": [],
     "ubicacion": {
      "tipo": "de la ficha",
-     "lat": 6.1540327,
-     "lon": -75.6080884,
+     "lat": 4.7217502,
+     "lon": -74.0473853,
      "osm": {
-      "barrio": "San Isidro",
-      "via": "Carrera 42B",
-      "municipio": "Sabaneta"
+      "barrio": "UPZs de Bogotá",
+      "via": "Calle 137",
+      "municipio": "Bogotá ciudad"
      }
     },
     "metro": {
-     "estacion": "Sabaneta",
-     "m_linea_recta": 981
+     "estacion": "Itagüí",
+     "m_linea_recta": 235534
     },
     "recorridos": [
      {
-      "lugar": "Metro Sabaneta",
-      "linea_recta_km": 1.0,
-      "pie_km": 1.4,
-      "pie_min": 18,
-      "carro_km": 2.1,
-      "carro_min": 5
+      "lugar": "Metro Itagüí",
+      "linea_recta_km": 235.5,
+      "carro_km": 419.0,
+      "carro_min": 408
      },
      {
-      "lugar": "Metro Itagüí",
-      "linea_recta_km": 1.0,
-      "pie_km": 1.6,
-      "pie_min": 22,
-      "carro_km": 3.2,
-      "carro_min": 7
+      "lugar": "Metro Ayurá",
+      "linea_recta_km": 235.6,
+      "carro_km": 418.0,
+      "carro_min": 407
      },
      {
       "lugar": "Parque principal de Sabaneta",
-      "linea_recta_km": 0.8,
-      "pie_km": 1.1,
-      "pie_min": 14,
-      "carro_km": 1.5,
-      "carro_min": 4
-     },
-     {
-      "lugar": "Centro Comercial Outlet Mayorca Etapa II",
-      "linea_recta_km": 0.8,
-      "pie_km": 1.1,
-      "pie_min": 14,
-      "carro_km": 1.4,
-      "carro_min": 3
-     },
-     {
-      "lugar": "Clínica de la Policía",
-      "linea_recta_km": 1.4,
-      "pie_km": 1.7,
-      "pie_min": 23,
-      "carro_km": 2.2,
-      "carro_min": 5
+      "linea_recta_km": 235.4,
+      "carro_km": 419.9,
+      "carro_min": 411
      },
      {
       "lugar": "Centro de Medellín (Parque Berrío)",
-      "linea_recta_km": 11.6,
-      "carro_km": 12.8,
-      "carro_min": 16
+      "linea_recta_km": 239.2,
+      "carro_km": 412.6,
+      "carro_min": 400
      },
      {
       "lugar": "El Poblado (estación Poblado)",
-      "linea_recta_km": 7.3,
-      "carro_km": 8.5,
-      "carro_min": 10
+      "linea_recta_km": 237.0,
+      "carro_km": 414.7,
+      "carro_min": 403
      }
     ],
     "cerca": {
-     "supermercados": [
-      {
-       "nombre": "MerkaTodo",
-       "m": 125
-      },
-      {
-       "nombre": "D1",
-       "m": 166
-      },
-      {
-       "nombre": "Tienda Donde Clara",
-       "m": 170
-      },
-      {
-       "nombre": "Autoservicio Alcantara",
-       "m": 241
-      },
-      {
-       "nombre": "Suri Tienda la 57 Sur",
-       "m": 324
-      }
-     ],
-     "centros_comerciales": [
-      {
-       "nombre": "Flamingo",
-       "m": 783
-      },
-      {
-       "nombre": "Centro Comercial Outlet Mayorca Etapa II",
-       "m": 817
-      },
-      {
-       "nombre": "Éxito",
-       "m": 851
-      },
-      {
-       "nombre": "Centro Comercial Sabaneta Plaza",
-       "m": 876
-      },
-      {
-       "nombre": "Centro Comercial Outlet Mayorca Etapa I",
-       "m": 884
-      }
-     ],
-     "salud": [
-      {
-       "nombre": "Centro Especializado Sabana",
-       "m": 825
-      }
-     ],
-     "colegios": [
-      {
-       "nombre": "Centro Educativo Cantos y Sonrisas Kids",
-       "m": 48
-      },
-      {
-       "nombre": "Guarderia y Preesc Antonino",
-       "m": 97
-      },
-      {
-       "nombre": "Institución Educativa Concejo de Sabaneta José María Ceballos",
-       "m": 183
-      },
-      {
-       "nombre": "Centro Educativo Cent Inf Maravillas",
-       "m": 300
-      },
-      {
-       "nombre": "Gimnasio Los Alcázares",
-       "m": 315
-      }
-     ],
-     "parques": [
-      {
-       "nombre": "Parque Lila",
-       "m": 253
-      },
-      {
-       "nombre": "Parque de Villas del carmen",
-       "m": 257
-      },
-      {
-       "nombre": "Parque Restrepo Naranjo",
-       "m": 340
-      },
-      {
-       "nombre": "Parque barrio Virgen del carmen",
-       "m": 373
-      },
-      {
-       "nombre": "Parque Celeste",
-       "m": 460
-      }
-     ],
-     "paraderos": 1,
+     "supermercados": [],
+     "centros_comerciales": [],
+     "salud": [],
+     "colegios": [],
+     "parques": [],
+     "paraderos": 0,
      "carcel": null,
-     "nombres_cercanos": [
-      "Alcazar"
-     ],
+     "nombres_cercanos": [],
      "quebradas": []
     },
-    "barrio_ficha": {
-     "nombre": "San Isidro",
-     "seguridad": "media",
-     "recomendacion": "con precaución",
-     "terreno": "lomas fuertes",
-     "razon": "Riesgo de deslizamiento documentado, lejanía de servicios y un operativo antidrogas en el barrio.",
-     "negativos": [
-      "Tragedia por deslizamiento y creciente en mayo 2025 (5 muertos)",
-      "Riesgo geotécnico en lluvias",
-      "Lejos del metro y con poco transporte",
-      "Operativo contra microtráfico de El Trianón en el barrio"
-     ],
-     "positivos": [
-      "Entorno rural y verde",
-      "Vistas y clima fresco",
-      "Arriendos posiblemente más bajos"
-     ]
-    },
+    "barrio_ficha": null,
     "hist": [
      [
       "2026-11-26",
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
-     "El anuncio no menciona portería, vigilancia ni unidad cerrada."
+     "Ya no está disponible en ninguna de sus páginas.",
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
+     "Lleva 418 días publicado: pregunta si sigue libre.",
+     "El Metro Ayurá queda a 418.0 km por vía: no es caminable."
     ]
    },
    "opinion": {
@@ -418320,7 +418227,7 @@
       1800000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas»."
     ]
@@ -418539,7 +418446,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -418759,7 +418666,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -418979,7 +418886,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -419199,7 +419106,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -419419,7 +419326,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -419639,7 +419546,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -419859,7 +419766,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «Vereda San José», pero el pin cae en el barrio «Cañaveralejo».",
      "Al Metro La Estrella son 31 min a pie (2.3 km): toca bus o carro."
@@ -420151,7 +420058,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -420304,7 +420211,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El Metro Itagüí queda a 423.9 km por vía: no es caminable."
     ]
@@ -420797,7 +420704,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -444053,7 +443960,7 @@
     "v": 6,
     "barrio": "San Gabriel",
     "sector": {
-     "nombre": null,
+     "nombre": "Simón Bolívar de Itagüí",
      "via": "Carrera 67",
      "referencias": [
       "Sede Triana (64 m)",
@@ -444065,8 +443972,8 @@
      ],
      "celda": "6.172,-75.636"
     },
-    "sector_en_texto": null,
-    "texto_dice_otro_barrio": null,
+    "sector_en_texto": "Simón Bolívar de Itagüí",
+    "texto_dice_otro_barrio": "Simón Bolívar",
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
@@ -444283,8 +444190,9 @@
       1850000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
+     "La descripción lo ubica en «Simón Bolívar de Itagüí», que es otro barrio distinto de «San Gabriel». Pide la dirección.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Hay una cárcel a 777 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
      "Al Metro La Estrella son 47 min a pie (3.5 km): toca bus o carro."
@@ -487804,10 +487712,11 @@
    }
   },
   "m2-403-M7252875": {
-   "huella": "m2-403-M7252875|2000000",
+   "huella": "m2-403-M7252875|rt-pcfeef3|2000000",
    "exp": {
     "ids": [
-     "m2-403-M7252875"
+     "m2-403-M7252875",
+     "rt-pcfeef3"
     ],
     "precio": 2000000,
     "hab": 2,
@@ -488070,7 +487979,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-06T14:39-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «La Magnolia», pero el pin cae en el barrio «Obrero».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -488079,27 +487988,27 @@
    },
    "opinion": {
     "id": "m2-403-M7252875",
-    "veredicto": "no recomendable",
+    "veredicto": "con reservas",
     "puntaje": 5,
-    "frase": "Supera el presupuesto y tiene ubicación genérica.",
-    "resumen": "Su precio es de $2.000.000 (excediendo el límite de $1.700.000), la ubicación es un punto genérico y no menciona portería.",
+    "frase": "Cómodo en Envigado pero con un solo baño y sin portería.",
+    "resumen": "Ofrece 2 habitaciones pero solo un baño y carece de portería o vigilancia, lo que incumple las prioridades del buscador.",
     "a_favor": [
-     "2 habitaciones y 1 baño con patio",
-     "Cerca de comercio en La Magnolia, Envigado"
+     "2 habitaciones con clóset y buen área (62 m²)",
+     "Cerca de la Clínica Las Américas del Sur y comercio",
+     "Primer piso con patio"
     ],
     "en_contra": [
-     "Precio de $2.000.000 excede el presupuesto",
-     "Ubicación genérica sin confirmar dirección exacta",
-     "No menciona portería ni vigilancia",
-     "Cerca de la Quebrada La Ayurá"
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "No menciona portería ni conjunto cerrado",
+     "Incongruencia de barrios entre el portal (La Magnolia) y el pin (Obrero)"
     ],
     "preguntar": [
-     "¿Cuál es la dirección exacta?",
-     "¿El edificio cuenta con portería?",
-     "¿El precio es negociable hasta $1.700.000?"
+     "¿El edificio cuenta con vigilancia o portería?",
+     "¿Cuál es la dirección exacta para verificar la zona?",
+     "¿El edificio ha tenido problemas con crecientes de la quebrada La Ayurá?"
     ],
-    "transporte": "A 1.4 km de la estación Ayurá del Metro; cuenta con excelente acceso a rutas de transporte a pie.",
-    "fecha": "2026-12-06T05:35-05:00"
+    "transporte": "A 25 min a pie de la estación Ayurá y con excelente transporte sobre la transversal.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-15245-M7267601": {
@@ -504254,7 +504163,7 @@
     "pin_en_otro_barrio": null,
     "conjunto": null,
     "conjunto_origen": null,
-    "disponible": true,
+    "disponible": false,
     "publicado": "2026-12-01",
     "modificado": null,
     "en_pagina_desde": "2026-12-02",
@@ -504265,7 +504174,7 @@
      {
       "fuente": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartaestudio-en-arriendo-en-centro-itagui-3965496",
-      "disponible": true,
+      "disponible": false,
       "publicado": "2026-12-01",
       "modificado": null,
       "anunciante": "Besthouse Inmobiliaria",
@@ -504453,8 +504362,9 @@
       1750000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
+     "Ya no está disponible en ninguna de sus páginas.",
      "Es un apartamento en una casa (no en conjunto).",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -504732,7 +504642,7 @@
       1900000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
@@ -504950,7 +504860,7 @@
       1700000
      ]
     ],
-    "fecha": "2026-12-02T00:50-05:00",
+    "fecha": "2026-12-07T03:23-05:00",
     "alertas": [
      "Al Metro La Estrella son 48 min a pie (3.6 km): toca bus o carro."
     ]
@@ -517594,14 +517504,15 @@
    }
   },
   "cc-3960254": {
-   "huella": "cc-3960254|dm-902138|fr-194664761|m2-403-M7259925|rt-pa46e33|2000000",
+   "huella": "cc-3960254|dm-902138|fr-194664761|m2-403-M7259925|rt-p3ed4da|rt-pa46e33|2000000",
    "exp": {
     "ids": [
      "fr-194664761",
      "m2-403-M7259925",
      "dm-902138",
      "cc-3960254",
-     "rt-pa46e33"
+     "rt-pa46e33",
+     "rt-p3ed4da"
     ],
     "precio": 2000000,
     "hab": 3,
@@ -517629,7 +517540,7 @@
     "conjunto_origen": null,
     "disponible": true,
     "publicado": "2026-11-26",
-    "modificado": "2026-11-27",
+    "modificado": "2026-12-02",
     "en_pagina_desde": "2026-11-26",
     "video": false,
     "videos": [],
@@ -517658,7 +517569,7 @@
       "url": "https://www.doomos.com.co/propiedad/apartamento-en-arriendo-envigado-san-rafael-2",
       "disponible": true,
       "publicado": "2026-11-26",
-      "modificado": "2026-11-27",
+      "modificado": "2026-12-02",
       "anunciante": null,
       "tel": null
      },
@@ -517812,7 +517723,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-02T13:08-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «San Rafael», pero el pin cae en el barrio «La Mina».",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
@@ -517821,26 +517732,27 @@
    },
    "opinion": {
     "id": "cc-3960254",
-    "veredicto": "no recomendable",
-    "puntaje": 4,
-    "frase": "Supera presupuesto y no menciona portería.",
-    "resumen": "Su precio es de $2.000.000, excediendo el presupuesto. Tiene 3 habitaciones y 2 baños, pero el anuncio no menciona portería ni vigilancia.",
+    "veredicto": "con reservas",
+    "puntaje": 5,
+    "frase": "Amplio en Envigado pero es un cuarto piso sin ascensor y sin portería.",
+    "resumen": "Tiene 3 habitaciones y 2 baños, pero al ser un piso alto sin ascensor y sin portería ni vigilancia pierde atractivo.",
     "a_favor": [
      "3 habitaciones y 2 baños",
-     "Cercanía a colegios y D1"
+     "Buen espacio (68 m²) con balcón",
+     "Cerca de colegios y comercio de barrio"
     ],
     "en_contra": [
-     "Precio de $2.000.000 excede el presupuesto",
-     "No menciona portería ni vigilancia",
-     "Piso 4 sin ascensor"
+     "Es un cuarto piso sin ascensor",
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Lejos de las estaciones del metro"
     ],
     "preguntar": [
-     "¿El canon es negociable?",
-     "El edificio cuenta con portero o celador?",
-     "Incluye administración?"
+     "¿El edificio cuenta con algún tipo de vigilancia o portería?",
+     "¿Qué tan empinada es la loma de acceso al edificio?",
+     "¿El precio incluye administración?"
     ],
-    "transporte": "El metro Itagüí / Envigado está a más de 2.5 km (45 minutos a pie). Se requiere bus.",
-    "fecha": "2026-12-06T11:31-05:00"
+    "transporte": "A 45 min a pie de la estación Envigado; indispensable uso de rutas integradas de bus.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3966240": {
@@ -529203,10 +529115,11 @@
    }
   },
   "m2-24246-M7270891": {
-   "huella": "m2-24246-M7270891|1750000",
+   "huella": "m2-24246-M7270891|rt-p979b67|1750000",
    "exp": {
     "ids": [
-     "m2-24246-M7270891"
+     "m2-24246-M7270891",
+     "rt-p979b67"
     ],
     "precio": 1750000,
     "hab": 3,
@@ -529443,7 +529356,7 @@
       1750000
      ]
     ],
-    "fecha": "2026-12-02T18:29-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas».",
      "La descripción lo ubica en «María Auxiliadora de Sabaneta», que es otro barrio distinto de «Las Lomitas». Pide la dirección.",
@@ -529452,24 +529365,27 @@
    },
    "opinion": {
     "id": "m2-24246-M7270891",
-    "veredicto": "con reservas",
-    "puntaje": 6,
-    "frase": "Unidad con ascensor en Las Lomitas, pero el anuncio no detalla portería.",
-    "resumen": "Tiene 3 habitaciones y 2 baños a buen precio, pero al no detallar explícitamente portería y estar en zona de lomas, requiere revisión presencial.",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Excelente opción en Sabaneta con tres habitaciones, dos baños, ascensor y unidad.",
+    "resumen": "Cumple muy bien con el presupuesto, tamaño, número de habitaciones y baños, además de contar con ascensor en unidad residencial.",
     "a_favor": [
-     "3 habitaciones y 2 baños con buena altura (piso 14)",
-     "Cercanía a comercio y transporte"
+     "3 habitaciones y 2 baños completos",
+     "Unidad con ascensor y shut de basuras en piso alto",
+     "Cerca de centros comerciales (Mayorca) y transporte"
     ],
     "en_contra": [
-     "El anuncio no menciona portería ni vigilancia explícita",
-     "Ubicación en loma de Las Lomitas"
+     "Lomas fuertes en el sector de Las Lomitas",
+     "Incongruencia leve en el nombre del barrio registrado",
+     "Tráfico pesado por obras y constructoras en la zona"
     ],
     "preguntar": [
-     "¿La unidad residencial cuenta con vigilancia y portería 24 horas?",
-     "¿El valor incluye la administración?"
+     "¿La unidad cuenta con portería y vigilancia 24 horas?",
+     "¿El valor incluye la administración?",
+     "¿El apartamento incluye parqueadero?"
     ],
-    "transporte": "Rutas de bus que conectan con las estaciones de Itagüí y Sabaneta mediante el corredor vial principal.",
-    "fecha": "2026-12-06T17:36-05:00"
+    "transporte": "A 22 min a pie de la estación Itagüí (1.6 km) o conexión rápida mediante rutas integradas de bus.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-24246-M7270912": {
@@ -549559,6 +549475,30 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "lw-castillo-39282",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio pequeño de una habitación sin portería ni vigilancia en Belén.",
+    "resumen": "No cumple con las necesidades de espacio al ser de una sola habitación y carecer de portería o unidad cerrada.",
+    "a_favor": [
+     "Excelente ubicación comercial en Belén Rosales cerca de la carrera 74",
+     "Precio moderado ($1.800.000)",
+     "Cerca de supermercados y transporte"
+    ],
+    "en_contra": [
+     "Solo tiene 1 habitación y 30 m²",
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Comuna con desafíos de seguridad reportados"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia privada?",
+     "¿Disponen de apartamentos de mayor tamaño en el edificio?",
+     "¿El valor incluye la administración?"
+    ],
+    "transporte": "A 30 min a pie de la estación Industriales y excelente cercanía al Metroplús.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "lw-castillo-24668": {
@@ -549838,6 +549778,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Industriales son 35 min a pie (2.7 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "lw-castillo-24668",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio de una alcoba en Belén, sin portería ni espacio suficiente.",
+    "resumen": "Incumple el requisito de 2 habitaciones y 2 baños, además de no ofrecer portería ni vigilancia.",
+    "a_favor": [
+     "Cercanía inmediata al Parque de Belén y comercio",
+     "Estrato 4 con cocina integral",
+     "Buen estado general"
+    ],
+    "en_contra": [
+     "Solo tiene 1 habitación y 34 m²",
+     "No cuenta con portería, celaduría ni unidad cerrada",
+     "Cuarto piso sin ascensor mencionado"
+    ],
+    "preguntar": [
+     "¿El edificio tiene portería o algún sistema de seguridad?",
+     "¿Cuenta con ascensor?",
+     "¿Tienen opciones de dos habitaciones?"
+    ],
+    "transporte": "A 35 min a pie de la estación Industriales, con excelentes rutas de buses zonales y Metroplús.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "sfm-sukasa-3856": {
@@ -549931,6 +549895,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "sfm-sukasa-3856",
+    "veredicto": "no recomendable",
+    "puntaje": 3,
+    "frase": "Poca información, sin datos de metro y sin mención de portería.",
+    "resumen": "La ficha carece de datos esenciales de cercanías, transporte y conjunto, lo que no permite avalarlo.",
+    "a_favor": [
+     "Precio dentro del presupuesto ($1.600.000)",
+     "Dos habitaciones y un baño"
+    ],
+    "en_contra": [
+     "Falta total de datos sobre cercanías y transporte en el anuncio",
+     "No menciona portería ni vigilancia",
+     "Solo 1 baño"
+    ],
+    "preguntar": [
+     "¿El inmueble cuenta con portería o vigilancia?",
+     "¿Cuál es la dirección exacta y qué transporte pasa cerca?",
+     "¿Tiene segundo baño?"
+    ],
+    "transporte": "Sin datos precisos en el sistema; requiere verificación directa con la inmobiliaria.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "sfm-sukasa-1981": {
@@ -550011,6 +549998,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "sfm-sukasa-1981",
+    "veredicto": "no recomendable",
+    "puntaje": 3,
+    "frase": "Anuncio sin información detallada, sin metro y sin portería reportada.",
+    "resumen": "Carece de datos clave sobre ubicación, características y seguridad, por lo que no es una opción segura.",
+    "a_favor": [
+     "Precio de $1.700.000",
+     "Tres habitaciones"
+    ],
+    "en_contra": [
+     "Ausencia total de información de ubicación y entorno",
+     "No menciona portería ni vigilancia",
+     "Solo 1 baño"
+    ],
+    "preguntar": [
+     "¿Dónde está ubicado exactamente el apartamento?",
+     "¿Tiene portería o vigilancia privada?",
+     "¿Cuenta con dos baños?"
+    ],
+    "transporte": "Sin datos disponibles en la ficha del inmueble.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "ws-urve-10628569": {
@@ -550213,6 +550223,30 @@
     "alertas": [
      "El portal dice barrio «Pan de Azúcar», pero el pin cae en el barrio «Cañaveralejo»."
     ]
+   },
+   "opinion": {
+    "id": "ws-urve-10628569",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Apartamento en Sabaneta con portería, vigilancia, 3 habitaciones y 2 baños.",
+    "resumen": "Cumple perfectamente con las prioridades de seguridad, portería, número de habitaciones y baños dentro del presupuesto.",
+    "a_favor": [
+     "Conjunto con portería, vigilancia y ascensor",
+     "3 habitaciones y espacio amplio (54 m²)",
+     "Entorno tranquilo en la parte alta de Pan de Azúcar"
+    ],
+    "en_contra": [
+     "Estación del metro a 1.5 km en línea recta (requiere bus)",
+     "Zona de ladera con tráfico en horas pico",
+     "Cercanía al Río Medellín"
+    ],
+    "preguntar": [
+     "¿Qué rutas de bus pasan exactamente por la unidad para conectar con el metro?",
+     "¿El valor del arriendo incluye la administración?",
+     "¿El apartamento incluye parqueadero privado?"
+    ],
+    "transporte": "A 30 min a pie de la estación La Estrella; conectado mediante rutas de bus integradas frecuentes.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "vc-16246": {
@@ -550309,6 +550343,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "vc-16246",
+    "veredicto": "no recomendable",
+    "puntaje": 3,
+    "frase": "Ubicado en San Antonio de Prado, con graves problemas históricos de movilidad y sin portería.",
+    "resumen": "Aunque económico, la ubicación en San Antonio de Prado y los graves problemas de tráfico en las vías de acceso descartan la opción por mal transporte.",
+    "a_favor": [
+     "Precio económico ($1.200.000)",
+     "Tres habitaciones"
+    ],
+    "en_contra": [
+     "Graves problemas de congestión vial y tiempos de desplazamiento largos",
+     "No menciona portería ni vigilancia",
+     "Solo 1 baño y faltan datos de área"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o celaduría?",
+     "¿Cuáles son los tiempos reales de viaje en hora pico hacia el metro?",
+     "¿Tiene dos baños?"
+    ],
+    "transporte": "Deficiente: trayectos largos y propensos a trancones severos hacia el sistema metro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "ws-alnago-10560886": {
@@ -554139,6 +554196,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "eu-1826431",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartamento muy pequeño de una habitación en Belén, sin portería.",
+    "resumen": "No cumple con el requerimiento de habitaciones ni baños, y carece de información sobre seguridad en conjunto.",
+    "a_favor": [
+     "Ubicación céntrica en Belén Parque",
+     "Precio de $1.800.000"
+    ],
+    "en_contra": [
+     "Solo 1 habitación y 30 m²",
+     "No menciona portería ni vigilancia",
+     "Solo 1 baño"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia?",
+     "¿Tienen apartamentos de mayor tamaño disponibles?",
+     "¿El valor incluye administración?"
+    ],
+    "transporte": "Buena conexión con buses zonales y cercanía a vías principales de Belén.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "lw-castillo-18177": {
@@ -554408,6 +554488,29 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Industriales son 37 min a pie (2.8 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "lw-castillo-18177",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio económico en Belén San Bernardo, pero de un solo ambiente y sin portería.",
+    "resumen": "No apto para quien busca 2 o más habitaciones y 2 baños; además carece de portería o vigilancia privada.",
+    "a_favor": [
+     "Precio económico ($1.000.000)",
+     "Cercanía a supermercados La Vaquita y Biblioteca Belén"
+    ],
+    "en_contra": [
+     "Es un apartaestudio de un solo ambiente (1 sola habitación integrada)",
+     "Solo 1 baño y 25-50 m²",
+     "Sin portería ni unidad cerrada"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o celador?",
+     "¿El espacio es totalmente independiente?",
+     "¿Disponen de apartamentos familiares?"
+    ],
+    "transporte": "A 37 min a pie de la estación Industriales; requiere uso de rutas de bus o Metroplús.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "rt-p9e1d75": {
@@ -554732,6 +554835,30 @@
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "rt-pdfd99a",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Ubicación genérica en Itagüí sin especificar edificio ni portería.",
+    "resumen": "Usa un punto general del barrio, no especifica el conjunto y carece de datos claros de vigilancia.",
+    "a_favor": [
+     "Cercanía al parque principal de Itagüí y comercio",
+     "3 habitaciones y 2 baños",
+     "Precio dentro del presupuesto ($2.000.000)"
+    ],
+    "en_contra": [
+     "Ubicación no confirmada (punto general del barrio)",
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Falta de detalles en la ficha técnica"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta y el nombre del edificio?",
+     "¿El edificio cuenta con portería y vigilancia 24 horas?",
+     "¿El valor incluye administración?"
+    ],
+    "transporte": "Aproximadamente a 1 km de la estación Itagüí del metro con buen comercio alrededor.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-12514-M7145541": {
@@ -555000,6 +555127,30 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "m2-12514-M7145541",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Céntrico en Sabaneta, pero sin portería informada y con un solo baño.",
+    "resumen": "Buena ubicación en Santa Ana cerca del parque, pero tiene solo un baño (pide 2) y no menciona portería.",
+    "a_favor": [
+     "Excelente ubicación en el corazón de Sabaneta cerca al parque",
+     "2 habitaciones en buen estado (60 m²)",
+     "Precio dentro del presupuesto ($1.800.000)"
+    ],
+    "en_contra": [
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "No menciona portería, vigilancia ni conjunto cerrado",
+     "Riesgos de deslizamiento documentados en el sector general de San Isidro"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia?",
+     "¿Por qué la propiedad solo tiene un baño si el área es de 60 m²?",
+     "¿El edificio está exento de riesgos geotécnicos en la zona?"
+    ],
+    "transporte": "A 13 min a pie (0.9 km) de la estación Sabaneta y con rutas integradas cercanas.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "eu-1812505": {
@@ -556026,6 +556177,30 @@
      "La Quebrada La Guayabala pasa a 92 m: pregunta si el edificio ha tenido problemas con crecientes.",
      "Al Metro Aguacatala son 45 min a pie (3.3 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "fr-194703015",
+    "veredicto": "recomendable",
+    "puntaje": 7,
+    "frase": "Unidad completa en Rodeo Alto con portería, piscina y 3 habitaciones.",
+    "resumen": "Cumple con portería 24 horas, 3 habitaciones y zonas comunes, aunque tiene un solo baño y queda algo alejado del metro.",
+    "a_favor": [
+     "Conjunto con portería 24 horas, piscina y ascensor",
+     "3 habitaciones con clóset y balcón",
+     "Cercanía a mall comercial y supermercados D1"
+    ],
+    "en_contra": [
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "Estación del metro más cercana a más de 2.6 km",
+     "Lomas fuertes y tráfico en la zona de Rodeo Alto"
+    ],
+    "preguntar": [
+     "¿El apartamento cuenta con un segundo baño o posibilidad de adecuarlo?",
+     "¿Qué rutas de transporte público pasan por el mall para conectar con el metro?",
+     "¿El valor del arriendo incluye administración y parqueadero?"
+    ],
+    "transporte": "Estación Aguacatala a más de 45 min a pie; indispensable transporte en bus integrado o carro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "fr-194703027": {
@@ -556447,6 +556622,30 @@
      "El metro más cercano (La Estrella) está a 3.5 km en línea recta.",
      "Barrio La Tablaza: seguridad media-baja, con precaución."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968237",
+    "veredicto": "con reservas",
+    "puntaje": 7,
+    "frase": "Unidad muy completa en La Tablaza, pero zona con alertas de seguridad y lejos del metro.",
+    "resumen": "Excelente conjunto (Aldea) con portería y piscina, 3 habitaciones y 2 baños, pero el barrio La Tablaza presenta menor seguridad y distancia al metro.",
+    "a_favor": [
+     "Conjunto cerrado completo con portería 24 horas y piscina",
+     "3 habitaciones y 2 baños",
+     "Precio razonable ($1.850.000)"
+    ],
+    "en_contra": [
+     "Ubicación con punto genérico (falta dirección exacta)",
+     "Barrio La Tablaza con antecedentes de seguridad media-baja",
+     "Estación del metro muy retirada (3.5 km)"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta del conjunto Aldea?",
+     "¿Qué tan frecuentes son las rutas de bus hacia la estación La Estrella?",
+     "¿El parqueadero es cubierto y propio?"
+    ],
+    "transporte": "Estación La Estrella a 3.5 km en línea recta; requiere bus integrado de la zona.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "fr-194703096": {
@@ -556820,6 +557019,29 @@
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "rt-pd870e0",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Ubicación genérica en Sabaneta de un solo baño y sin portería especificada.",
+    "resumen": "Usa punto general, no detalla el edificio, tiene una sola habitación y un baño, incumpliendo el perfil.",
+    "a_favor": [
+     "Ubicación muy céntrica cerca al Parque Principal de Sabaneta",
+     "Comercio y supermercados a pocos metros"
+    ],
+    "en_contra": [
+     "Solo 1 habitación y 1 baño (35 m²)",
+     "Ubicación no confirmada (punto genérico)",
+     "No menciona portería ni vigilancia"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta y el nombre del edificio?",
+     "¿Cuenta con portería o vigilancia privada?",
+     "¿Disponen de apartamentos de dos habitaciones?"
+    ],
+    "transporte": "A 10 min a pie de la estación Sabaneta y excelente transporte local.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-23074-M7272975": {
@@ -557092,6 +557314,30 @@
     "alertas": [
      "El portal dice barrio «María Auxiliadora», pero el pin cae en el barrio «Las Lomitas»."
     ]
+   },
+   "opinion": {
+    "id": "m2-23074-M7272975",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Excelente apartamento en Sabaneta con portería, ascensor, 3 habitaciones y 2 baños.",
+    "resumen": "Cumple plenamente con las prioridades de seguridad, portería, número de habitaciones, baños y presupuesto.",
+    "a_favor": [
+     "Unidad residencial con portería y ascensor",
+     "3 habitaciones y 2 baños completos",
+     "Excelente cercanía al centro comercial Mayorca y estación Itagüí"
+    ],
+    "en_contra": [
+     "Lomas pronunciadas en el sector de Las Lomitas",
+     "Alertas recientes de deslizamientos en la parte alta de la loma",
+     "Incongruencia leve en la denominación del barrio"
+    ],
+    "preguntar": [
+     "¿El conjunto ha presentado alguna afectación por los movimientos en masa recientes en la zona?",
+     "¿El valor incluye la administración?",
+     "¿El parqueadero es cubierto?"
+    ],
+    "transporte": "A 12 min a pie (0.9 km) de la estación Itagüí y excelente conectividad con buses.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-18597-M7273031": {
@@ -557234,6 +557480,30 @@
      "El metro más cercano (La Estrella) está a 3.5 km en línea recta.",
      "Barrio La Tablaza: seguridad media-baja, con precaución."
     ]
+   },
+   "opinion": {
+    "id": "m2-18597-M7273031",
+    "veredicto": "con reservas",
+    "puntaje": 7,
+    "frase": "Apartamento moderno en La Tablaza, pero usa punto genérico y la seguridad del barrio es baja.",
+    "resumen": "Buena distribución y unidad completa, pero la ubicación usa punto genérico y el sector tiene alertas de seguridad.",
+    "a_favor": [
+     "Unidad residencial moderna y muy completa",
+     "3 habitaciones y 2 baños",
+     "Precio dentro del presupuesto ($1.850.000)"
+    ],
+    "en_contra": [
+     "Ubicación con punto genérico (requiere dirección exacta)",
+     "Barrio La Tablaza con antecedentes de seguridad complejos",
+     "Lejos de las estaciones del metro"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta del conjunto?",
+     "¿El apartamento cuenta con parqueadero privado?",
+     "¿Qué tan fluido es el transporte hacia la estación La Estrella en horas pico?"
+    ],
+    "transporte": "Estación La Estrella a más de 3.5 km; requiere bus integrado.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-22372-M7273023": {
@@ -557832,6 +558102,30 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "m2-21212-M7272784",
+    "veredicto": "con reservas",
+    "puntaje": 5,
+    "frase": "Apartamento en San Antonio de Prado, pero con problemas graves de acceso y vías.",
+    "resumen": "Tiene 2 habitaciones y 2 baños por buen precio, pero la ubicación en San Antonio de Prado implica desplazamientos muy lentos hacia el metro.",
+    "a_favor": [
+     "2 habitaciones y 2 baños completos",
+     "Precio accesible ($1.800.000)",
+     "Espacios funcionales con balcón"
+    ],
+    "en_contra": [
+     "Ubicación en San Antonio de Prado con problemas críticos de movilidad y trancones",
+     "Distancia muy larga al centro y estaciones principales",
+     "No especifica claramente si cuenta con portería o vigilancia"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia privada?",
+     "¿Cuál es el tiempo real de viaje en bus hacia la estación del metro en hora pico?",
+     "¿El valor incluye administración?"
+    ],
+    "transporte": "Deficiente en hora pico debido a los trancones crónicos en la vía de acceso al corregimiento.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-23074-M7272980": {
@@ -558086,6 +558380,30 @@
     ],
     "fecha": "2026-12-03T18:24-05:00",
     "alertas": []
+   },
+   "opinion": {
+    "id": "m2-23074-M7272980",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Amplio en Guayabal con 4 habitaciones y portería, pero entorno industrial.",
+    "resumen": "Ofrece gran espacio (4 habitaciones) y portería dentro del presupuesto, pero el entorno de Guayabal es mixto industrial con tráfico pesado.",
+    "a_favor": [
+     "4 habitaciones y 2 closets amplios",
+     "Cuenta con portería",
+     "Cercanía a vías principales de Guayabal y precio razonable ($1.700.000)"
+    ],
+    "en_contra": [
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "Entorno con presencia de tráfico pesado e industria",
+     "Faltan detalles de zonas comunes adicionales"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con vigilancia 24 horas?",
+     "¿Por qué un apartamento de 4 habitaciones solo tiene un baño?",
+     "¿El ruido de la zona industrial es muy fuerte en las horas del día?"
+    ],
+    "transporte": "A 25 min a pie de la estación Aguacatala; buena conexión con rutas de buses y avenidas principales.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-11166-M7272948": {
@@ -558247,6 +558565,30 @@
      "La Quebrada La Guayabala pasa a 92 m: pregunta si el edificio ha tenido problemas con crecientes.",
      "El metro más cercano (Aguacatala) está a 2.6 km en línea recta."
     ]
+   },
+   "opinion": {
+    "id": "m2-11166-M7272948",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Unidad completa en Rodeo Alto con piscina y portería, pero un solo baño.",
+    "resumen": "Tiene 3 habitaciones, ascensor y portería, pero solo un baño y usa punto genérico de ubicación.",
+    "a_favor": [
+     "Unidad completa con portería 24 horas, piscina y ascensor",
+     "3 habitaciones con clóset",
+     "Precio dentro del presupuesto ($2.000.000)"
+    ],
+    "en_contra": [
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "Ubicación con punto genérico (requiere dirección exacta)",
+     "Lomas fuertes y tráfico pesado en Rodeo Alto"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta del conjunto?",
+     "¿El apartamento cuenta con un segundo baño?",
+     "¿El valor incluye administración y parqueadero?"
+    ],
+    "transporte": "Estación Aguacatala a 2.6 km en línea recta; indispensable transporte en bus o carro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3968280": {
@@ -558512,6 +558854,30 @@
      "Es un apartamento en una casa (no en conjunto).",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968280",
+    "veredicto": "recomendable",
+    "puntaje": 8,
+    "frase": "Apartamento en casa a media cuadra del Parque de Sabaneta con dos habitaciones y un baño.",
+    "resumen": "Excelente ubicación central en Sabaneta cerca de todo el comercio y transporte, aunque es una casa (no conjunto cerrado) y tiene un solo baño.",
+    "a_favor": [
+     "Ubicación inmejorable a media cuadra del Parque de Sabaneta",
+     "2 habitaciones y 2 clósets en buen estado",
+     "Precio accesible ($1.650.000)"
+    ],
+    "en_contra": [
+     "Es un segundo piso en casa (no cuenta con portería ni unidad cerrada)",
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "No incluye zona de lavandería propia según la descripción"
+    ],
+    "preguntar": [
+     "¿Dónde se ubica la zona de lavandería si el apartamento no la tiene especificada?",
+     "¿Qué tan seguro es el acceso a la casa?",
+     "¿El precio incluye servicios públicos?"
+    ],
+    "transporte": "A 7 min a pie (0.5 km) de la estación Metro Sabaneta y rutas integradas inmediatas.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3968189": {
@@ -558744,6 +559110,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968189",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio amoblado de una sola habitación en Envigado, sin portería.",
+    "resumen": "No cumple con el requisito de 2 habitaciones ni de 2 baños, además de no mencionar portería o vigilancia en conjunto.",
+    "a_favor": [
+     "Cercanía al Hospital Manuel Uribe Ángel y City Plaza",
+     "Balcón y sala-comedor amplia"
+    ],
+    "en_contra": [
+     "Solo tiene 1 habitación y 1 baño (34 m²)",
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Barrio con reportes de vulnerabilidad a deslizamientos"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia?",
+     "¿Tienen apartamentos de dos o más habitaciones?",
+     "¿El valor incluye administración?"
+    ],
+    "transporte": "A 26 min a pie de la estación Ayurá; cuenta con rutas zonales cercanas.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3968384": {
@@ -558921,6 +559310,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 46 min a pie (3.4 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968384",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Apartamento en La Estrella con dos habitaciones, pero sin portería reportada.",
+    "resumen": "Tiene 2 habitaciones y 2 baños, pero el anuncio no menciona portería ni vigilancia y la zona es de loma.",
+    "a_favor": [
+     "2 habitaciones y 2 baños (cumple con los baños requeridos)",
+     "Precio dentro del presupuesto ($1.900.000)",
+     "Buena iluminación y distribución"
+    ],
+    "en_contra": [
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Loma pronunciada en el sector de la Vereda La Bermejala",
+     "Estación del metro retirada"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o algún sistema de seguridad?",
+     "¿El apartamento incluye parqueadero?",
+     "¿Qué tan empinada es la loma para llegar caminando?"
+    ],
+    "transporte": "Estación La Estrella a más de 2 km; se requiere bus o carro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3968386": {
@@ -559098,6 +559511,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 46 min a pie (3.4 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968386",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Idéntico al anterior: dos habitaciones y dos baños en La Estrella sin portería.",
+    "resumen": "Mismas características y observaciones del inmueble anterior: cumple en baños y habitaciones pero carece de portería explícita.",
+    "a_favor": [
+     "2 habitaciones y 2 baños",
+     "Buen espacio y distribución",
+     "Precio de $1.900.000"
+    ],
+    "en_contra": [
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Sector en loma en La Estrella",
+     "Distancia considerable al metro"
+    ],
+    "preguntar": [
+     "¿El edificio tiene portería o celaduría?",
+     "¿El valor incluye la administración?",
+     "¿Hay rutas de bus frecuentes en la zona?"
+    ],
+    "transporte": "Estación La Estrella a más de 2 km; requiere transporte complementario en bus.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "eu-1826476": {
@@ -559194,6 +559631,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "eu-1826476",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartamento en Sabaneta con tres habitaciones pero un solo baño y sin portería.",
+    "resumen": "Faltan datos en la ficha, tiene un solo baño y el anuncio no menciona portería ni vigilancia.",
+    "a_favor": [
+     "Ubicación en María Auxiliadora cerca del comercio de Sabaneta",
+     "3 habitaciones y precio de $2.000.000"
+    ],
+    "en_contra": [
+     "Solo tiene 1 baño (el perfil pide 2)",
+     "No menciona portería ni unidad cerrada",
+     "Falta de detalles en el área y características"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia?",
+     "¿Por qué solo tiene un baño si tiene tres habitaciones?",
+     "¿Cuál es el área exacta del inmueble?"
+    ],
+    "transporte": "Zona con comercio cercano y transporte zonal hacia el parque y metro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "eu-1826511": {
@@ -559288,6 +559748,30 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "eu-1826511",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Apartamento en Rodeo Alto con dos habitaciones y dos baños, pero sin detalles de portería.",
+    "resumen": "Cumple con el número de habitaciones y baños, pero la ficha es muy escasa en detalles sobre el conjunto o edificio.",
+    "a_favor": [
+     "2 habitaciones y 2 baños (cumple con las prioridades)",
+     "Precio de $2.000.000",
+     "Ubicación en sector residencial de Rodeo Alto"
+    ],
+    "en_contra": [
+     "Falta información detallada sobre portería y vigilancia en el anuncio",
+     "Lomas fuertes y tráfico en Rodeo Alto",
+     "Estación del metro retirada"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería 24 horas y ascensor?",
+     "¿El valor del arriendo incluye la administración?",
+     "¿Tiene parqueadero asignado?"
+    ],
+    "transporte": "Estación Aguacatala alejada; requiere uso de bus integrado o vehículo propio.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "eu-1826515": {
@@ -559368,6 +559852,29 @@
     "alertas": [
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "eu-1826515",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio muy pequeño de una habitación en Belén Rosales, sin portería.",
+    "resumen": "No cumple con el requerimiento de habitaciones ni de baños, y carece de información sobre seguridad en conjunto.",
+    "a_favor": [
+     "Ubicación céntrica en Rosales (Belén)",
+     "Precio de $1.800.000"
+    ],
+    "en_contra": [
+     "Solo tiene 1 habitación y 30 m²",
+     "No menciona portería ni vigilancia",
+     "Solo 1 baño"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o celaduría?",
+     "¿Tienen apartamentos de mayor tamaño?",
+     "¿El valor incluye servicios o administración?"
+    ],
+    "transporte": "Buena conectividad con buses y Metroplús en la comuna Belén.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "vv-440805": {
@@ -559574,6 +560081,29 @@
      "Hay una cárcel a 748 m (Carcel de Máxima Seguridad de Itagüí (EPC La Paz)).",
      "El Metro La Estrella queda a 6.2 km por vía: no es caminable."
     ]
+   },
+   "opinion": {
+    "id": "vv-440805",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Apartaestudio de una habitación en San Antonio de Prado, lejos y con cárcel cercana.",
+    "resumen": "Incumple el perfil al ser un apartaestudio de una sola alcoba, estar muy lejos del metro y tener una cárcel cercana.",
+    "a_favor": [
+     "Precio económico ($1.100.000)",
+     "Balcón amplio y acabados modernos"
+    ],
+    "en_contra": [
+     "Solo tiene 1 habitación y 1 baño",
+     "Ubicación muy retirada (metro a más de 6 km por vía)",
+     "Proximidad a la Cárcel de Máxima Seguridad de Itagüí (EPC La Paz)"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o vigilancia?",
+     "¿Cuál es el tiempo real de transporte hasta la estación La Estrella?",
+     "¿Disponen de inmuebles de dos habitaciones?"
+    ],
+    "transporte": "Muy deficiente: más de 6 km en carro hasta la estación La Estrella y trancones en el acceso.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-21136-M7261826": {
@@ -560429,6 +560959,29 @@
      "Ubicación no confirmada: el mapa usa un punto general del barrio. Pide la dirección exacta.",
      "El anuncio no menciona portería, vigilancia ni unidad cerrada."
     ]
+   },
+   "opinion": {
+    "id": "rt-p063ed4",
+    "veredicto": "no recomendable",
+    "puntaje": 4,
+    "frase": "Ubicación genérica en La Estrella sin especificar edificio ni portería.",
+    "resumen": "Usa punto general del barrio, no detalla el conjunto y carece de información de seguridad o baños.",
+    "a_favor": [
+     "Cercanía al parque principal de La Estrella y comercio",
+     "3 habitaciones y precio de $1.850.000"
+    ],
+    "en_contra": [
+     "Ubicación no confirmada (punto genérico del barrio)",
+     "No menciona portería ni unidad cerrada",
+     "Falta el dato de los baños en la ficha"
+    ],
+    "preguntar": [
+     "¿Cuál es la dirección exacta y el nombre del edificio?",
+     "¿Cuántos baños tiene el apartamento?",
+     "¿El edificio cuenta con portería y vigilancia?"
+    ],
+    "transporte": "A unos 2 km de la estación La Estrella con rutas de bus locales cercanas.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3955099": {
@@ -560625,6 +561178,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro Envigado son 47 min a pie (3.5 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "cc-3955099",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Amplio en Envigado con tres habitaciones y dos baños, pero sin portería informada.",
+    "resumen": "Buen espacio (89 m²), 3 habitaciones y 2 baños, pero el edificio (Duque) no menciona portería ni vigilancia en el anuncio.",
+    "a_favor": [
+     "Amplio espacio de 89 m² con 3 habitaciones y 2 baños",
+     "Cercanía a colegios y parte alta de Envigado",
+     "Precio dentro del presupuesto ($2.000.000)"
+    ],
+    "en_contra": [
+     "El anuncio no menciona portería, vigilancia ni unidad cerrada",
+     "Incongruencia de barrios entre el portal (San Rafael) y el pin (La Mina)",
+     "Estación del metro a más de 2.6 km"
+    ],
+    "preguntar": [
+     "¿El edificio Duque cuenta con portería o sistema de cámaras?",
+     "¿El apartamento incluye parqueadero privado?",
+     "¿Cuál es la dirección exacta?"
+    ],
+    "transporte": "A 47 min a pie de la estación Envigado; se requiere uso de rutas integradas de bus.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "cc-3968448": {
@@ -560802,6 +561379,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "Al Metro La Estrella son 46 min a pie (3.4 km): toca bus o carro."
     ]
+   },
+   "opinion": {
+    "id": "cc-3968448",
+    "veredicto": "con reservas",
+    "puntaje": 6,
+    "frase": "Apartamento en La Estrella con dos habitaciones y dos baños, pero sin portería.",
+    "resumen": "Cumple en distribución (2 habitaciones y 2 baños), pero carece de mención de portería o vigilancia en la unidad.",
+    "a_favor": [
+     "2 habitaciones y 2 baños",
+     "Precio de $1.900.000",
+     "Buena iluminación y espacios cómodos"
+    ],
+    "en_contra": [
+     "No menciona portería, vigilancia ni unidad cerrada",
+     "Sector en loma en La Estrella",
+     "Estación del metro retirada"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o celador?",
+     "¿El valor incluye administración?",
+     "¿Tiene parqueadero asignado?"
+    ],
+    "transporte": "Estación La Estrella a más de 2 km; requiere transporte en bus.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "fr-194703530": {
@@ -561003,6 +561604,30 @@
      "El anuncio no menciona portería, vigilancia ni unidad cerrada.",
      "El Metro Sabaneta queda a 7.1 km por vía: no es caminable."
     ]
+   },
+   "opinion": {
+    "id": "fr-194703530",
+    "veredicto": "con reservas",
+    "puntaje": 5,
+    "frase": "Apartamento en San Antonio de Prado con dos baños, pero lejos y sin portería.",
+    "resumen": "Tiene 2 habitaciones y 2 baños dentro del presupuesto, pero está ubicado en San Antonio de Prado con problemas de movilidad y sin portería.",
+    "a_favor": [
+     "2 habitaciones y 2 baños completos",
+     "Precio accesible ($1.800.000)",
+     "Cercanía al parque principal del corregimiento"
+    ],
+    "en_contra": [
+     "Ubicación muy retirada del sistema metro y congestión vial",
+     "No menciona portería ni vigilancia",
+     "Alertas de racionamiento de agua en quebradas cercanas al sector"
+    ],
+    "preguntar": [
+     "¿El edificio cuenta con portería o celaduría?",
+     "¿Cuál es el estado del suministro de agua en el sector?",
+     "¿Qué tan largos son los tiempos de viaje hacia el metro en hora pico?"
+    ],
+    "transporte": "A 4.2 km en línea recta de la estación La Estrella; trayectos largos y dependientes de buses con congestión.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "rt-p8cac2a": {
@@ -608884,10 +609509,11 @@
    }
   },
   "m2-17815-M7275678": {
-   "huella": "m2-17815-M7275678|2000000",
+   "huella": "m2-17815-M7275678|rt-peba0d9|2000000",
    "exp": {
     "ids": [
-     "m2-17815-M7275678"
+     "m2-17815-M7275678",
+     "rt-peba0d9"
     ],
     "precio": 2000000,
     "hab": 3,
@@ -609015,7 +609641,7 @@
       2000000
      ]
     ],
-    "fecha": "2026-12-05T11:39-05:00",
+    "fecha": "2026-12-07T03:22-05:00",
     "alertas": [
      "Ubicación no confirmada: el mapa usa un punto genérico (lo usan varias inmobiliarias). Pide la dirección exacta.",
      "El metro más cercano (Itagüí) está a 3.1 km en línea recta."
@@ -609025,25 +609651,25 @@
     "id": "m2-17815-M7275678",
     "veredicto": "con reservas",
     "puntaje": 6,
-    "frase": "Unidad cerrada con ascensor, pero supera el presupuesto y usa ubicación genérica.",
-    "resumen": "Ofrece las habitaciones y baños deseados en unidad residencial, pero el precio es de $2.000.000 y la ubicación no es exacta.",
+    "frase": "Unidad cerrada en Envigado con tres habitaciones, pero falta dirección exacta.",
+    "resumen": "Buena distribución y conjunto cerrado con vigilancia, pero usa punto genérico y queda lejos del metro.",
     "a_favor": [
-     "Unidad residencial cerrada con ascensor",
-     "Tres habitaciones y dos baños",
-     "Ambiente familiar con zonas para mascotas"
+     "Unidad cerrada con portería, vigilancia y ascensor",
+     "3 habitaciones y 2 baños",
+     "Precio dentro del presupuesto ($2.000.000)"
     ],
     "en_contra": [
-     "Precio de $2.000.000 excede el presupuesto máximo",
-     "Ubicación genérica sin dirección precisa en el mapa",
-     "Estación de metro retirada (más de 3 km)"
+     "Ubicación con punto genérico (requiere pedir dirección exacta)",
+     "Estación de metro más cercana a más de 3 km",
+     "Loma y terreno ondulado en la parte alta de Envigado"
     ],
     "preguntar": [
-     "¿Cuál es la dirección exacta de la unidad residencial?",
-     "El precio es negociable",
-     "El parqueadero es privado o comunal"
+     "¿Cuál es la dirección exacta del inmueble?",
+     "¿El parqueadero es propio o comunal?",
+     "¿Qué rutas de transporte pasan cerca de la unidad?"
     ],
-    "transporte": "El metro de Itagüí queda a 3.1 km en línea recta; se depende de transporte integrado de bus.",
-    "fecha": "2026-12-05T11:42-05:00"
+    "transporte": "El metro (Itagüí) está a más de 3 km; se requiere transporte en bus o carro.",
+    "fecha": "2026-12-07T03:24-05:00"
    }
   },
   "m2-22372-M7275796": {
@@ -638677,7 +639303,7 @@
  },
  "uso_ia": {
   "fecha": "2026-12-07",
-  "n": 1
+  "n": 2
  },
  "sectores": {
   "Medellín|celda|6.216,-75.604": {
