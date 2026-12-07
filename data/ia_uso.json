@@ -1,15 +1,20 @@
 {
  "agotadas": [],
  "fecha": "2026-12-07",
- "groq": 0,
+ "groq": 8,
  "invalidas": [
   "o0w4"
  ],
  "uso": {
-  "gemini-2.5-flash|6TF0": 4,
-  "gemini-2.5-flash|9iaw": 7,
-  "gemini-2.5-flash|NAkE": 3,
-  "gemini-2.5-flash|R7Cc": 1,
-  "gemini-2.5-flash|yfLA": 1
+  "gemini-2.5-flash|6TF0": 12,
+  "gemini-2.5-flash|9iaw": 15,
+  "gemini-2.5-flash|NAkE": 11,
+  "gemini-2.5-flash|R7Cc": 9,
+  "gemini-2.5-flash|yfLA": 9,
+  "gemini-3.1-flash-lite|6TF0": 8,
+  "gemini-3.1-flash-lite|9iaw": 8,
+  "gemini-3.1-flash-lite|NAkE": 8,
+  "gemini-3.1-flash-lite|R7Cc": 8,
+  "gemini-3.1-flash-lite|yfLA": 8
  }
 }
