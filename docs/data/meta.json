@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T02:45:43-05:00",
- "total": 6637,
+ "generado": "2026-12-08T05:27:25-05:00",
+ "total": 6642,
  "presupuesto_defecto": 2000000,
  "precio_max": 2000000,
  "publicacion_max_dias": 60,
@@ -14,223 +14,6 @@
  ],
  "shards": 64,
  "corridas": [
-  {
-   "ts": "2026-12-04T11:24:37-05:00",
-   "seg": 1180,
-   "fuentes": {
-    "fincaraiz": {
-     "leidos": 742,
-     "nuevos": 10,
-     "bajaron": 1,
-     "retirados": 0,
-     "error": null
-    },
-    "rentola": {
-     "leidos": 2100,
-     "nuevos": 34,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "albertoalvarez": {
-     "leidos": 480,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "metrocuadrado": {
-     "leidos": 1005,
-     "nuevos": 12,
-     "bajaron": 1,
-     "retirados": 0,
-     "error": null
-    },
-    "ciencuadras": {
-     "leidos": 691,
-     "nuevos": 8,
-     "bajaron": 2,
-     "retirados": 0,
-     "error": null
-    },
-    "espaciourbano": {
-     "leidos": 390,
-     "nuevos": 17,
-     "bajaron": 1,
-     "retirados": 0,
-     "error": null
-    },
-    "arrendamientosenvigado": {
-     "leidos": 67,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "softin_livewire": {
-     "leidos": 213,
-     "nuevos": 9,
-     "bajaron": 1,
-     "retirados": 0,
-     "error": null
-    },
-    "escala": {
-     "leidos": 0,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "santafe": {
-     "leidos": 180,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "nutibara": {
-     "leidos": 83,
-     "nuevos": 0,
-     "bajaron": 1,
-     "retirados": 0,
-     "error": null
-    },
-    "doomos": {
-     "leidos": 22,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "softinm": {
-     "leidos": 105,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "duquegiraldo": {
-     "leidos": 23,
-     "nuevos": 0,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "wasi_sitios": {
-     "leidos": 176,
-     "nuevos": 2,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "vicasa": {
-     "leidos": 14,
-     "nuevos": 1,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    },
-    "viviendo": {
-     "leidos": 606,
-     "nuevos": 3,
-     "bajaron": 0,
-     "retirados": 0,
-     "error": null
-    }
-   },
-   "detalle": {
-    "Rentola": {
-     "detalles": 34,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Alberto Álvarez": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Ciencuadras": {
-     "detalles": 8,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Espacio Urbano": {
-     "detalles": 17,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos Santa Fe": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos Nutibara": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Doomos": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Inmobiliaria La Estrella": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos Villacruz": {
-     "detalles": 8,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos El Castillo": {
-     "detalles": 1,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Livin Inmobiliaria": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos Sukasa": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Mi Lugar Inmobiliario": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Arrendamientos La Aldea": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Survivienda": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Su Vivienda": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Duque Giraldo": {
-     "detalles": 0,
-     "retirados": 0,
-     "pendientes": 0
-    },
-    "Viviendo": {
-     "detalles": 3,
-     "retirados": 0,
-     "pendientes": 0
-    }
-   }
-  },
   {
    "ts": "2026-12-04T14:30:30-05:00",
    "seg": 1282,
@@ -6464,6 +6247,223 @@
     },
     "Doomos": {
      "detalles": 4,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Inmobiliaria La Estrella": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos Villacruz": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos El Castillo": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Livin Inmobiliaria": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos Sukasa": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Mi Lugar Inmobiliario": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos La Aldea": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Survivienda": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Su Vivienda": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Duque Giraldo": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Viviendo": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    }
+   }
+  },
+  {
+   "ts": "2026-12-08T05:27:25-05:00",
+   "seg": 1204,
+   "fuentes": {
+    "fincaraiz": {
+     "leidos": 743,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "rentola": {
+     "leidos": 2100,
+     "nuevos": 5,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "albertoalvarez": {
+     "leidos": 495,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "metrocuadrado": {
+     "leidos": 1014,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "ciencuadras": {
+     "leidos": 696,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "espaciourbano": {
+     "leidos": 403,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "arrendamientosenvigado": {
+     "leidos": 67,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "softin_livewire": {
+     "leidos": 227,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "escala": {
+     "leidos": 112,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "santafe": {
+     "leidos": 176,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "nutibara": {
+     "leidos": 83,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "doomos": {
+     "leidos": 22,
+     "nuevos": 2,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "softinm": {
+     "leidos": 92,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "duquegiraldo": {
+     "leidos": 24,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "wasi_sitios": {
+     "leidos": 170,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "vicasa": {
+     "leidos": 14,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    },
+    "viviendo": {
+     "leidos": 618,
+     "nuevos": 0,
+     "bajaron": 0,
+     "retirados": 0,
+     "error": null
+    }
+   },
+   "detalle": {
+    "Rentola": {
+     "detalles": 5,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Alberto Álvarez": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Ciencuadras": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Espacio Urbano": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos Santa Fe": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Arrendamientos Nutibara": {
+     "detalles": 0,
+     "retirados": 0,
+     "pendientes": 0
+    },
+    "Doomos": {
+     "detalles": 2,
      "retirados": 0,
      "pendientes": 0
     },
