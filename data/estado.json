@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 18,
+   "cursor": 33,
    "paginas": 32,
    "ciclos": 35
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 176
+   "ciclos": 177
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 176
+   "ciclos": 177
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 176
+   "ciclos": 177
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 176
+   "ciclos": 177
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 278,
    "ciclos": 59
   },
   "envigado": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 390,
    "ciclos": 59
   },
   "itagui": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 111,
    "ciclos": 59
   },
   "la-estrella": {
-   "cursor": 1,
+   "cursor": 26,
    "paginas": 59,
    "ciclos": 63
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 41,
+   "cursor": 61,
    "paginas": 118,
    "ciclos": 29
   },
   "sabaneta": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 36,
    "ciclos": 88
   },
   "envigado": {
-   "cursor": 41,
+   "cursor": 1,
    "paginas": 48,
-   "ciclos": 58
+   "ciclos": 59
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 177,
+   "ciclos": 178,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 177,
+   "ciclos": 178,
    "paginas": 8
   }
  },
@@ -383,7 +383,7 @@
   },
   "inicio": 0,
   "peticiones": 55,
-  "ciclos": 150
+  "ciclos": 151
  },
  "espaciourbano": {
   "listas": {
@@ -428,7 +428,7 @@
     "max": 1827117
    }
   },
-  "ciclos": 149,
+  "ciclos": 150,
   "cursor": [
    0,
    1
@@ -2795,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796748382,
+  "ultima_descarga": 1796758978,
   "inicializado": true
  },
  "doomos": {
@@ -2830,17 +2830,9 @@
    "2026-12-04": 62,
    "2026-12-05": 34,
    "2026-12-06": 14,
-   "2026-12-07": 37
+   "2026-12-07": 45
   },
   "ids_fecha": [
-   899958,
-   899960,
-   899964,
-   899965,
-   899966,
-   899967,
-   899969,
-   899970,
    899972,
    899973,
    899976,
@@ -3409,6 +3401,10 @@
    911087,
    911098,
    911111,
+   911112,
+   911115,
+   911125,
+   911127,
    911137,
    911146,
    911149,
@@ -3416,6 +3412,7 @@
    911160,
    911176,
    911183,
+   911197,
    911198,
    911200,
    911217,
@@ -3428,11 +3425,14 @@
    911298,
    911306,
    911319,
+   911332,
    911338,
    911370,
    911392,
+   911472,
    911489,
-   911504
+   911504,
+   911550
   ],
   "coords_genericas": [
    [
@@ -3484,6 +3484,10 @@
     "-75.5989846"
    ],
    [
+    "6.1846709",
+    "-75.5802622"
+   ],
+   [
     "6.1906357",
     "-75.6039863"
    ],
@@ -3504,7 +3508,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 152
+  "corridas": 153
  },
  "softinm": {
   "ok": true
