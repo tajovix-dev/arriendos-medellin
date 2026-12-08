@@ -1,77 +1,77 @@
 {
  "fincaraiz": {
   "medellin": {
-   "cursor": 33,
+   "cursor": 18,
    "paginas": 32,
    "ciclos": 35
   },
   "sabaneta": {
    "cursor": 1,
    "paginas": 8,
-   "ciclos": 171
+   "ciclos": 172
   },
   "envigado": {
    "cursor": 1,
    "paginas": 3,
-   "ciclos": 171
+   "ciclos": 172
   },
   "itagui": {
    "cursor": 1,
    "paginas": 4,
-   "ciclos": 171
+   "ciclos": 172
   },
   "la-estrella": {
    "cursor": 1,
    "paginas": 5,
-   "ciclos": 171
+   "ciclos": 172
   }
  },
  "rentola": {
   "sabaneta": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 280,
-   "ciclos": 57
+   "ciclos": 58
   },
   "envigado": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 393,
-   "ciclos": 57
+   "ciclos": 58
   },
   "itagui": {
-   "cursor": 51,
+   "cursor": 1,
    "paginas": 111,
-   "ciclos": 57
+   "ciclos": 58
   },
   "la-estrella": {
-   "cursor": 26,
+   "cursor": 51,
    "paginas": 58,
    "ciclos": 61
   }
  },
  "albertoalvarez": {
   "medellin": {
-   "cursor": 61,
+   "cursor": 81,
    "paginas": 118,
    "ciclos": 28
   },
   "sabaneta": {
-   "cursor": 21,
+   "cursor": 1,
    "paginas": 36,
-   "ciclos": 85
+   "ciclos": 86
   },
   "envigado": {
-   "cursor": 1,
+   "cursor": 21,
    "paginas": 48,
    "ciclos": 57
   },
   "itagui": {
    "cursor": 1,
-   "ciclos": 172,
+   "ciclos": 173,
    "paginas": 8
   },
   "la-estrella": {
    "cursor": 1,
-   "ciclos": 172,
+   "ciclos": 173,
    "paginas": 8
   }
  },
@@ -382,8 +382,8 @@
    ]
   },
   "inicio": 0,
-  "peticiones": 68,
-  "ciclos": 145
+  "peticiones": 55,
+  "ciclos": 146
  },
  "espaciourbano": {
   "listas": {
@@ -428,7 +428,7 @@
     "max": 1827117
    }
   },
-  "ciclos": 144,
+  "ciclos": 145,
   "cursor": [
    0,
    1
@@ -2795,7 +2795,7 @@
   "inicializado": true
  },
  "nutibara": {
-  "ultima_descarga": 1796695269,
+  "ultima_descarga": 1796705072,
   "inicializado": true
  },
  "doomos": {
@@ -3503,7 +3503,7 @@
     "-75.5912004"
    ]
   ],
-  "corridas": 147
+  "corridas": 148
  },
  "softinm": {
   "ok": true
@@ -7981,12 +7981,12 @@
      null
     ],
     "8979872": [
-     "2026-12-07T17:44:18.761Z",
+     "2026-12-08T01:44:17.506Z",
      "2025-04-09",
      null
     ],
     "8163635": [
-     "2026-12-07T17:44:18.056Z",
+     "2026-12-08T01:44:16.902Z",
      "2024-10-10",
      null
     ],
